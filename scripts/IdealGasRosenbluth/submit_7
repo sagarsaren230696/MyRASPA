@@ -1,0 +1,13 @@
+cd "210K/pentane"
+./run > out 2>&1&
+cd -
+cd "210K/heptane"
+./run > out 2>&1&
+cd -
+cd "210K/2-methylbutane"
+./run > out 2>&1&
+cd -
+cd "210K/2-methylpentane"
+./run > out 2>&1&
+cd -
+wait

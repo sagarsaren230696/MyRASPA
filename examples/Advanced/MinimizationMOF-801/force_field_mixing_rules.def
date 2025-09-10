@@ -1,0 +1,20 @@
+# general rule for shifted vs truncated
+shifted
+# general rule tailcorrections
+no
+# number of defined interactions
+11
+# type interaction, parameters.    IMPORTANT: define shortest matches first, so that more specific ones overwrites these
+C_             lennard-jones    47.8562   3.47299      // DREIDING
+O_             lennard-jones    48.1581   3.03315      // DREIDING S.L. Mayo et al., J. Phys. Chem. 1990, 94, 8897-8909.
+F_             lennard-jones    36.4834   3.0932       // DREIDING
+H_             lennard-jones     7.64893  2.84642      // DREIDING
+Zr_            lennard-jones    34.7221   2.78317      // UFF
+He             lennard-jones    10.9      2.64         // J.O. Hirschfelder et al., Molecular Theory of Gases and Liquids, Wiley, New York, 1954, p. 1114.
+Ow             lennard-jones    78.23    3.166      // S.W. Rick, J. Chem. Phys. 2004, 120 (13), 6085-6093. Tip5p: 80.5     3.12 SPCE: 78.23    3.166
+Lw             none                                      // idem
+Hw             none                                      // idem
+O_co2          lennard-jones    79       3.05        // https://www.sciencedirect.com/science/article/pii/S1359431116314867#b0140
+C_co2          lennard-jones    27       2.80        // idem
+# general mixing rule for Lennard-Jones
+Lorentz-Berthelot

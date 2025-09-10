@@ -1,0 +1,3379 @@
+Compiler and run-time data
+===========================================================================
+RASPA 2.0.47
+Compiled as a 64-bits application
+Compiler: gcc 9.4.0
+Compile Date = Apr 12 2022, Compile Time = 10:55:10
+
+Mon Jul  4 09:46:08 2022
+Simulation started on Monday, July 04.
+The start time was 09:46 AM.
+
+Hostname:    LAPTOP-PDALMQSI
+OS type:     Linux on x86_64
+OS release:  5.10.102.1-microsoft-standard-WSL2
+OS version:  #1 SMP Wed Mar 2 00:30:59 UTC 2022
+
+Simulation
+===========================================================================
+Dimensions: 3
+Random number seed: 1656895567
+RASPA directory set to: /home/ssaren/RASPA/simulations/
+String appended to output-files: 
+Number of cycles: 10000
+Number of initializing cycles: 0
+Number of equilibration cycles: 0
+Print every: 10
+Triclinic boundary condition applied
+Timestep: 0.000500
+	Degrees of freedom:                        0
+	Translational Degrees of freedom:          0
+	Rotational Degrees of freedom:             0
+	Degrees of freedom Framework:              0
+
+
+Mutual consistent basic set of units:
+======================================
+Unit of temperature: Kelvin
+Unit of length:      1e-10 [m]
+Unit of time:        1e-12 [s]
+Unit of mass:        1.66054e-27 [kg]
+Unit of charge:      1.60218e-19 [C/particle]
+
+Derived units and their conversion factors:
+===========================================
+Unit of energy:              1.66054e-23 [J]
+Unit of force:               1.66054e-13 [N]
+Unit of pressure:            1.66054e+07 [Pa]
+Unit of velocity:            100 [m/s]
+Unit of acceleration:        1e-08 [m^2/s]
+Unit of diffusion:           1e-08 [m^2/s]
+Unit of dipole moment:       1.60218e-29 [C.m]
+Unit of electric potential:  0.000103643 [V]
+Unit of electric field:      1.03643e+06 [V]
+Unit of polarizability:      1.54587e-35 [-]
+Unit of Coulomb potential:   167101.0800066561  [K]
+Unit of dielectric constant: 0.0000154587       [s^2 C^2/(kg m^3)]
+Unit of wave vectors:        5.3088374589       [cm^1]
+Boltzmann constant:          0.8314464919       [-]
+
+Internal conversion factors:
+===========================================
+Energy to Kelvin:                                    1.2027242847
+FH correction factor                                 2.0211930949
+Heat capacity conversion factor:                    10.0000088723
+From Debye to internal units:                        4.8032067991
+Isothermal compressibility conversion factor:        0.0000000602
+
+Energy conversion factors:
+===========================================
+From mdyne/A to kcal/mol/A^2:           143.933
+From mdyne/A to kj/mol/A^2:             602.214
+From mdyne/A to K/A^2:                  72429.7
+From mdyne A/rad^2 to kcal/mol/deg^2:   0.0438444
+
+
+Properties computed
+===========================================================================
+Movies: no
+Radial Distribution Function: no
+Number of molecules GCMC histogram: no
+Histogram of the molecule positions: no
+Free energy profiles: no
+Pore Size Distribution Function: yes
+	PSD is written to file every 100 cycles
+	PSD probe distance:       1.0000000000
+	PSD maximum range:      10.0000000000
+	PSD number of elements: 1000
+End-to-end distance: no
+Histogram of the energy of the system: no
+Compute thermodynamic factors: no
+Framework spacing histograms: no
+Residence times histograms: no
+Distance histograms: no
+Bend Angle histograms: no
+Dihedral angle histograms: no
+Angle between planes histograms: no
+Molecule properties: no
+Infra-red spectra: no
+Mean-squared displacement using modified order-N algorithm: no
+Velocity-autocorrelation function modified order-N algorithm: no
+Rotational velocity-autocorrelation function modified order-N algorithm: no
+Molecular orientation-autocorrelation function modified order-N algorithm: no
+Bond orientation-autocorrelation function modified order-N algorithm: no
+Mean-squared displacement (conventional algorithm): no
+Velocity-autocorrelation function (conventional algorithm): no
+3D density grid for adsorbates: no
+Compute cation an/or adsorption sites: no
+dcTST snapshots: no
+Compute pressure and stress: no
+
+
+VTK
+===========================================================================
+VTK fractional-range position framework atoms: [-0.001000,1.001000] [-0.001000,1.001000] [-0.001000,1.001000]
+VTK fractional-range position framework bonds: [-0.151000,1.151000] [-0.151000,1.151000] [-0.151000,1.151000]
+VTK fractional-range com-position adsorbate molecules: [-0.101000,1.101000] [-0.101000,1.101000] [-0.101000,1.101000]
+VTK fractional-range com-position cation molecules: [-0.101000,1.101000] [-0.101000,1.101000] [-0.101000,1.101000]
+	3D free energy grid made for the full simulation-cell
+
+
+Thermo/Baro-stat NHC parameters
+===========================================================================
+External temperature: 300 [K]
+Beta: 0.00400908 [energy unit]
+External Pressure: 0 [Pa]
+
+
+Thermostat chain-length: 3
+Timescale parameter for thermostat: 0.150000 [ps]
+Barostat chain-length:   3
+Timescale parameter for barostat:   0.150000 [ps]
+
+Number of Yoshida-Suzuki decomposition steps: 5
+Number of respa steps: 5
+
+
+Method and settings for electrostatics
+===============================================================================
+Dielectric constant of the medium : 1.000000
+Charge from charge-equilibration: no
+Ewald summation is used (exact solution of a periodic system)
+Relative precision                : 1e-06
+Alpha convergence parameter       : 0.265058
+kvec (x,y,z)                      : 7 7 7
+
+
+CFC-RXMC parameters
+===========================================================================
+Number of reactions: 0
+
+
+Rattle parameters
+===========================================================================
+Distance constraint type: r^2-r^2_0
+Bend angle constraint type: theta-theta_0
+Dihedral angle constraint type: phi-phi_0
+Inversion-bend angle constraint type: chi-chi_0
+Out-of-plane distance constraint type: r-r_0
+
+
+Spectra parameters
+===========================================================================
+Compute normal modes: no
+
+
+Minimization parameters
+===========================================================================
+Generalized coordinates are: Cartesian center-of-mass, elements of the orientational matrix p1,p2,p3 and strain
+Potential derivatives are evaluated: analytically
+Translation of the system is removed from the generalized Hessian: no
+Rotation of the system is removed from the generalized Hessian: no
+Maximum step-length: 0.3
+Convergence factor: 1
+Maximum number of minimization steps: 10000
+Use gradients in the line-minimizations: yes
+RMS gradient tolerance: 1e-06
+Maximum gradient tolerance: 1e-06
+
+Distance constraints: 0
+Angle constraints: 0
+Dihedral constraints: 0
+
+Improper dihedral constraints: 0
+
+Inversion-bend constraints: 0
+
+Out-of-plane constraints: 0
+
+Harmonic distance constraints: 0
+Harmonic angle constraints: 0
+Harmonic dihedral constraints: 0
+
+Dihedral mid-point measurements: 0
+
+All framework atoms are fixed
+
+Fixed adsorbate atoms:  
+Fixed adsorbate groups (center-of-mass):  
+Fixed adsorbate groups (orientation):  
+
+Fixed cation atoms:  
+Fixed cation groups (center-of-mass):  
+Fixed cation groups (orientation):  
+
+
+dcTST parameters
+===========================================================================
+Free energy profiles computed: no
+Free energy profiles written every 5000 cycles
+Free energy mapping: mapped to a,b,c-coordinates
+BarrierPosition:       0.0000000000       0.0000000000       0.0000000000
+BarrierNormal:         0.0000000000       0.0000000000       0.0000000000
+Start with a molecule on top of the barrier: no
+Maximum distance to barrier (e.g. distance to minumum free energy):       0.0000000000 [A]
+Maximum trajectory time:      10.0000000000 [ps]
+Each configuration is used with 5 different initial velocities
+
+
+Cbmc parameters
+===========================================================================
+Biasing method: using only the VDW part
+Number of trial positions:                                       10
+Number of trial positions (reinsertion):                         10
+Number of trial positions (partial reinsertion):                 10
+Number of trial positions (identity-change):                     10
+Number of trial positions (Gibbs particle transfer):             10
+Number of trial positions (insertion/deletion):                  10
+Number of trial positions (Widom insertion):                     10
+Number of trial positions coupled Torsion-selection:             100
+Number of trial positions first bead:                            10
+Number of trial positions first bead (reinsertion):              10
+Number of trial positions first bead (partial reinsertion):      10
+Number of trial positions first bead (identity-change):          10
+Number of trial positions first bead (Gibbs particle transfer):  10
+Number of trial positions first bead (insertion/deletion):       10
+Number of trial positions first bead (Widom insertion):          10
+Number of trial moves per open bead:                             150
+Target acceptance ratio small-mc scheme:                         0.400000
+Energy overlap criteria:                                         1e+07
+Minimal Rosenbluth factor:                                       1e-150
+
+
+Pseudo atoms: 20
+===========================================================================
+Pseudo Atom[   0] Name UNIT     Oxidation:          Element: H    pdb-name: H    Scat. Types:   1   1 Mass=1.000000000  B-factor:0.000   
+                 Charge=1.000000000          Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    1.000 [A], Framework-atom:  no
+Pseudo Atom[   1] Name He       Oxidation: +0       Element: He   pdb-name: He   Scat. Types:   3   2 Mass=4.002602000  B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    1.000 [A], Framework-atom:  no
+Pseudo Atom[   2] Name C_co2    Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.000000000 B-factor:1.000   
+                 Charge=0.651200000          Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    0.720 [A], Framework-atom:  no
+Pseudo Atom[   3] Name O_co2    Oxidation: +0       Element: O    pdb-name: O    Scat. Types:   9   8 Mass=15.999400000 B-factor:1.000   
+                 Charge=-0.325600000         Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    0.680 [A], Framework-atom:  no
+Pseudo Atom[   4] Name O_o2     Oxidation: +0       Element: O    pdb-name: O    Scat. Types:   9   8 Mass=15.999400000 B-factor:1.000   
+                 Charge=-0.112000000         Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    0.700 [A], Framework-atom:  no
+Pseudo Atom[   5] Name O_com    Oxidation: +0       Element: -    pdb-name: O    Scat. Types:   0   8 Mass=0.000000000  B-factor:1.000   
+                 Charge=0.224000000          Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    0.700 [A], Framework-atom:  no
+Pseudo Atom[   6] Name N_n2     Oxidation: +0       Element: N    pdb-name: N    Scat. Types:   8   7 Mass=14.006740000 B-factor:1.000   
+                 Charge=-0.405000000         Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    0.700 [A], Framework-atom:  no
+Pseudo Atom[   7] Name N_com    Oxidation: +0       Element: -    pdb-name: N    Scat. Types:   0   7 Mass=0.000000000  B-factor:1.000   
+                 Charge=0.810000000          Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    0.700 [A], Framework-atom:  no
+Pseudo Atom[   8] Name Ar       Oxidation: +0       Element: Ar   pdb-name: Ar   Scat. Types:  19  18 Mass=39.948000000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    0.700 [A], Framework-atom:  no
+Pseudo Atom[   9] Name CH4      Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=16.042460000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    1.000 [A], Framework-atom:  no
+Pseudo Atom[  10] Name CH3      Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=15.034520000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    1.000 [A], Framework-atom:  no
+Pseudo Atom[  11] Name CH2      Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=14.026580000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    1.000 [A], Framework-atom:  no
+Pseudo Atom[  12] Name CH       Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=13.018640000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    1.000 [A], Framework-atom:  no
+Pseudo Atom[  13] Name C        Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.000000000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Relative), Radius:    1.000 [A], Framework-atom:  no
+Pseudo Atom[  14] Name Cu1      Oxidation:          Element: Cu   pdb-name: Cu   Scat. Types:  30  29 Mass=63.546039732 B-factor:0.000   
+                 Charge=0.000000000  (-na-)  Polarization=6.200000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    1.220 [A], Framework-atom: yes (charge definition not found)
+Pseudo Atom[  15] Name O1       Oxidation:          Element: O    pdb-name: O    Scat. Types:   9   8 Mass=15.999404927 B-factor:0.000   
+                 Charge=0.000000000  (-na-)  Polarization=0.802000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.640 [A], Framework-atom: yes (charge definition not found)
+Pseudo Atom[  16] Name C1       Oxidation:          Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010735897 B-factor:0.000   
+                 Charge=0.000000000  (-na-)  Polarization=1.760000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.750 [A], Framework-atom: yes (charge definition not found)
+Pseudo Atom[  17] Name C2       Oxidation:          Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010735897 B-factor:0.000   
+                 Charge=0.000000000  (-na-)  Polarization=1.760000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.750 [A], Framework-atom: yes (charge definition not found)
+Pseudo Atom[  18] Name C3       Oxidation:          Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010735897 B-factor:0.000   
+                 Charge=0.000000000  (-na-)  Polarization=1.760000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.750 [A], Framework-atom: yes (charge definition not found)
+Pseudo Atom[  19] Name H1       Oxidation:          Element: H    pdb-name: H    Scat. Types:   1   1 Mass=1.007940754  B-factor:0.000   
+                 Charge=0.000000000  (-na-)  Polarization=0.666793000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.320 [A], Framework-atom: yes (charge definition not found)
+
+
+Forcefield: ExampleMOFsForceField
+===========================================================================
+Minimal distance: 1
+CutOff VDW : 12.000000 (144.000000)
+CutOff VDW switching on: 10.800000 (116.640000)
+CutOff charge-charge : 12.000000 (144.000000)
+CutOff charge-charge switching on: 7.800000 (60.840000)
+CutOff charge-bonddipole : 12.000000 (144.000000)
+CutOff charge-bondipole switching on: 8.400000 (70.560000)
+CutOff bonddipole-bonddipole : 12.000000 (144.000000)
+CutOff bonddipole-bondipole switching on: 9.000000 (81.000000)
+Polarization is neglected
+All potentials are shifted to zero at the Cutoff
+
+General mixing rule: Lorentz-Berthelot mixing rules are used FIRST for cross terms
+0 cross terms are overwritten using the individual mixing rules from the file 'force_field_mixing_rules.def'
+and then 0 terms are overwritten using the specific interactions from the file 'force_field.def'
+
+The force field and all the interactions:
+     He -      He [LENNARD_JONES] p_0/k_B:  10.90000 [K], p_1: 2.64000 [A], shift/k_B:  -0.00494280 [K], tailcorrection: no
+     He -   C_co2 [LENNARD_JONES] p_0/k_B:  18.06294 [K], p_1: 2.69250 [A], shift/k_B:  -0.00921806 [K], tailcorrection: no
+     He -   O_co2 [LENNARD_JONES] p_0/k_B:  30.55837 [K], p_1: 2.82850 [A], shift/k_B:  -0.02095875 [K], tailcorrection: no
+     He -    O_o2 [LENNARD_JONES] p_0/k_B:  24.04061 [K], p_1: 2.84250 [A], shift/k_B:  -0.01698416 [K], tailcorrection: no
+     He -   O_com [ZERO_POTENTIAL]
+     He -    N_n2 [LENNARD_JONES] p_0/k_B:  20.43155 [K], p_1: 2.97300 [A], shift/k_B:  -0.01889482 [K], tailcorrection: no
+     He -   N_com [ZERO_POTENTIAL]
+     He -      Ar [LENNARD_JONES] p_0/k_B:  36.77449 [K], p_1: 3.01000 [A], shift/k_B:  -0.03662773 [K], tailcorrection: no
+     He -     CH4 [LENNARD_JONES] p_0/k_B:  41.56501 [K], p_1: 3.18000 [A], shift/k_B:  -0.05755893 [K], tailcorrection: no
+     He -     CH3 [LENNARD_JONES] p_0/k_B:  34.31035 [K], p_1: 3.20000 [A], shift/k_B:  -0.04933343 [K], tailcorrection: no
+     He -     CH2 [LENNARD_JONES] p_0/k_B:  24.70627 [K], p_1: 3.30000 [A], shift/k_B:  -0.04272436 [K], tailcorrection: no
+     He -      CH [LENNARD_JONES] p_0/k_B:  13.61249 [K], p_1: 3.65500 [A], shift/k_B:  -0.04343978 [K], tailcorrection: no
+     He -       C [LENNARD_JONES] p_0/k_B:  22.83928 [K], p_1: 3.05649 [A], shift/k_B:  -0.02493896 [K], tailcorrection: no
+     He -     Cu1 [LENNARD_JONES] p_0/k_B:   5.23694 [K], p_1: 2.87685 [A], shift/k_B:  -0.00397618 [K], tailcorrection: no
+     He -      O1 [LENNARD_JONES] p_0/k_B:  22.91120 [K], p_1: 2.83657 [A], shift/k_B:  -0.01598491 [K], tailcorrection: no
+     He -      C1 [LENNARD_JONES] p_0/k_B:  22.83928 [K], p_1: 3.05649 [A], shift/k_B:  -0.02493896 [K], tailcorrection: no
+     He -      C2 [LENNARD_JONES] p_0/k_B:  22.83928 [K], p_1: 3.05649 [A], shift/k_B:  -0.02493896 [K], tailcorrection: no
+     He -      C3 [LENNARD_JONES] p_0/k_B:  22.83928 [K], p_1: 3.05649 [A], shift/k_B:  -0.02493896 [K], tailcorrection: no
+     He -      H1 [LENNARD_JONES] p_0/k_B:   9.13090 [K], p_1: 2.74321 [A], shift/k_B:  -0.00521169 [K], tailcorrection: no
+  C_co2 -   C_co2 [LENNARD_JONES] p_0/k_B:  29.93300 [K], p_1: 2.74500 [A], shift/k_B:  -0.01715199 [K], tailcorrection: no
+  C_co2 -   O_co2 [LENNARD_JONES] p_0/k_B:  50.63981 [K], p_1: 2.88100 [A], shift/k_B:  -0.03878296 [K], tailcorrection: no
+  C_co2 -    O_o2 [LENNARD_JONES] p_0/k_B:  39.83889 [K], p_1: 2.89500 [A], shift/k_B:  -0.03141127 [K], tailcorrection: no
+  C_co2 -   O_com [ZERO_POTENTIAL]
+  C_co2 -    N_n2 [LENNARD_JONES] p_0/k_B:  33.85815 [K], p_1: 3.02550 [A], shift/k_B:  -0.03477820 [K], tailcorrection: no
+  C_co2 -   N_com [ZERO_POTENTIAL]
+  C_co2 -      Ar [LENNARD_JONES] p_0/k_B:  60.94085 [K], p_1: 3.06250 [A], shift/k_B:  -0.06733139 [K], tailcorrection: no
+  C_co2 -     CH4 [LENNARD_JONES] p_0/k_B:  68.87946 [K], p_1: 3.23250 [A], shift/k_B:  -0.10522708 [K], tailcorrection: no
+  C_co2 -     CH3 [LENNARD_JONES] p_0/k_B:  56.85740 [K], p_1: 3.25250 [A], shift/k_B:  -0.09013451 [K], tailcorrection: no
+  C_co2 -     CH2 [LENNARD_JONES] p_0/k_B:  40.94201 [K], p_1: 3.35250 [A], shift/k_B:  -0.07783014 [K], tailcorrection: no
+  C_co2 -      CH [LENNARD_JONES] p_0/k_B:  22.55795 [K], p_1: 3.70750 [A], shift/k_B:  -0.07841175 [K], tailcorrection: no
+  C_co2 -       C [LENNARD_JONES] p_0/k_B:  37.84811 [K], p_1: 3.10900 [A], shift/k_B:  -0.04577259 [K], tailcorrection: no
+  C_co2 -     Cu1 [LENNARD_JONES] p_0/k_B:   8.67839 [K], p_1: 2.92935 [A], shift/k_B:  -0.00734417 [K], tailcorrection: no
+  C_co2 -      O1 [LENNARD_JONES] p_0/k_B:  37.96731 [K], p_1: 2.88908 [A], shift/k_B:  -0.02956995 [K], tailcorrection: no
+  C_co2 -      C1 [LENNARD_JONES] p_0/k_B:  37.84811 [K], p_1: 3.10900 [A], shift/k_B:  -0.04577259 [K], tailcorrection: no
+  C_co2 -      C2 [LENNARD_JONES] p_0/k_B:  37.84811 [K], p_1: 3.10900 [A], shift/k_B:  -0.04577259 [K], tailcorrection: no
+  C_co2 -      C3 [LENNARD_JONES] p_0/k_B:  37.84811 [K], p_1: 3.10900 [A], shift/k_B:  -0.04577259 [K], tailcorrection: no
+  C_co2 -      H1 [LENNARD_JONES] p_0/k_B:  15.13127 [K], p_1: 2.79571 [A], shift/k_B:  -0.00967679 [K], tailcorrection: no
+  O_co2 -   O_co2 [LENNARD_JONES] p_0/k_B:  85.67100 [K], p_1: 3.01700 [A], shift/k_B:  -0.08652638 [K], tailcorrection: no
+  O_co2 -    O_o2 [LENNARD_JONES] p_0/k_B:  67.39832 [K], p_1: 3.03100 [A], shift/k_B:  -0.06998813 [K], tailcorrection: no
+  O_co2 -   O_com [ZERO_POTENTIAL]
+  O_co2 -    N_n2 [LENNARD_JONES] p_0/k_B:  57.28026 [K], p_1: 3.16150 [A], shift/k_B:  -0.07659340 [K], tailcorrection: no
+  O_co2 -   N_com [ZERO_POTENTIAL]
+  O_co2 -      Ar [LENNARD_JONES] p_0/k_B: 103.09802 [K], p_1: 3.19850 [A], shift/k_B:  -0.14782408 [K], tailcorrection: no
+  O_co2 -     CH4 [LENNARD_JONES] p_0/k_B: 116.52834 [K], p_1: 3.36850 [A], shift/k_B:  -0.22793491 [K], tailcorrection: no
+  O_co2 -     CH3 [LENNARD_JONES] p_0/k_B:  96.18975 [K], p_1: 3.38850 [A], shift/k_B:  -0.19495125 [K], tailcorrection: no
+  O_co2 -     CH2 [LENNARD_JONES] p_0/k_B:  69.26454 [K], p_1: 3.48850 [A], shift/k_B:  -0.16712968 [K], tailcorrection: no
+  O_co2 -      CH [LENNARD_JONES] p_0/k_B:  38.16290 [K], p_1: 3.84350 [A], shift/k_B:  -0.16462890 [K], tailcorrection: no
+  O_co2 -       C [LENNARD_JONES] p_0/k_B:  64.03037 [K], p_1: 3.24499 [A], shift/k_B:  -0.10010894 [K], tailcorrection: no
+  O_co2 -     Cu1 [LENNARD_JONES] p_0/k_B:  14.68185 [K], p_1: 3.06534 [A], shift/k_B:  -0.01631206 [K], tailcorrection: no
+  O_co2 -      O1 [LENNARD_JONES] p_0/k_B:  64.23202 [K], p_1: 3.02508 [A], shift/k_B:  -0.06592187 [K], tailcorrection: no
+  O_co2 -      C1 [LENNARD_JONES] p_0/k_B:  64.03037 [K], p_1: 3.24499 [A], shift/k_B:  -0.10010894 [K], tailcorrection: no
+  O_co2 -      C2 [LENNARD_JONES] p_0/k_B:  64.03037 [K], p_1: 3.24499 [A], shift/k_B:  -0.10010894 [K], tailcorrection: no
+  O_co2 -      C3 [LENNARD_JONES] p_0/k_B:  64.03037 [K], p_1: 3.24499 [A], shift/k_B:  -0.10010894 [K], tailcorrection: no
+  O_co2 -      H1 [LENNARD_JONES] p_0/k_B:  25.59866 [K], p_1: 2.93171 [A], shift/k_B:  -0.02176825 [K], tailcorrection: no
+   O_o2 -    O_o2 [LENNARD_JONES] p_0/k_B:  53.02300 [K], p_1: 3.04500 [A], shift/k_B:  -0.05660368 [K], tailcorrection: no
+   O_o2 -   O_com [ZERO_POTENTIAL]
+   O_o2 -    N_n2 [LENNARD_JONES] p_0/k_B:  45.06301 [K], p_1: 3.17550 [A], shift/k_B:  -0.06187515 [K], tailcorrection: no
+   O_o2 -   N_com [ZERO_POTENTIAL]
+   O_o2 -      Ar [LENNARD_JONES] p_0/k_B:  81.10834 [K], p_1: 3.21250 [A], shift/k_B:  -0.11938149 [K], tailcorrection: no
+   O_o2 -     CH4 [LENNARD_JONES] p_0/k_B:  91.67413 [K], p_1: 3.38250 [A], shift/k_B:  -0.18383502 [K], tailcorrection: no
+   O_o2 -     CH3 [LENNARD_JONES] p_0/k_B:  75.67354 [K], p_1: 3.40250 [A], shift/k_B:  -0.15720980 [K], tailcorrection: no
+   O_o2 -     CH2 [LENNARD_JONES] p_0/k_B:  54.49117 [K], p_1: 3.50250 [A], shift/k_B:  -0.13467871 [K], tailcorrection: no
+   O_o2 -      CH [LENNARD_JONES] p_0/k_B:  30.02317 [K], p_1: 3.85750 [A], shift/k_B:  -0.13236868 [K], tailcorrection: no
+   O_o2 -       C [LENNARD_JONES] p_0/k_B:  50.37340 [K], p_1: 3.25899 [A], shift/k_B:  -0.08081680 [K], tailcorrection: no
+   O_o2 -     Cu1 [LENNARD_JONES] p_0/k_B:  11.55038 [K], p_1: 3.07934 [A], shift/k_B:  -0.01318848 [K], tailcorrection: no
+   O_o2 -      O1 [LENNARD_JONES] p_0/k_B:  50.53204 [K], p_1: 3.03907 [A], shift/k_B:  -0.05331792 [K], tailcorrection: no
+   O_o2 -      C1 [LENNARD_JONES] p_0/k_B:  50.37340 [K], p_1: 3.25899 [A], shift/k_B:  -0.08081680 [K], tailcorrection: no
+   O_o2 -      C2 [LENNARD_JONES] p_0/k_B:  50.37340 [K], p_1: 3.25899 [A], shift/k_B:  -0.08081680 [K], tailcorrection: no
+   O_o2 -      C3 [LENNARD_JONES] p_0/k_B:  50.37340 [K], p_1: 3.25899 [A], shift/k_B:  -0.08081680 [K], tailcorrection: no
+   O_o2 -      H1 [LENNARD_JONES] p_0/k_B:  20.13875 [K], p_1: 2.94571 [A], shift/k_B:  -0.01762179 [K], tailcorrection: no
+  O_com -   O_com [ZERO_POTENTIAL]
+  O_com -    N_n2 [ZERO_POTENTIAL]
+  O_com -   N_com [ZERO_POTENTIAL]
+  O_com -      Ar [ZERO_POTENTIAL]
+  O_com -     CH4 [ZERO_POTENTIAL]
+  O_com -     CH3 [ZERO_POTENTIAL]
+  O_com -     CH2 [ZERO_POTENTIAL]
+  O_com -      CH [ZERO_POTENTIAL]
+  O_com -       C [ZERO_POTENTIAL]
+  O_com -     Cu1 [ZERO_POTENTIAL]
+  O_com -      O1 [ZERO_POTENTIAL]
+  O_com -      C1 [ZERO_POTENTIAL]
+  O_com -      C2 [ZERO_POTENTIAL]
+  O_com -      C3 [ZERO_POTENTIAL]
+  O_com -      H1 [ZERO_POTENTIAL]
+   N_n2 -    N_n2 [LENNARD_JONES] p_0/k_B:  38.29800 [K], p_1: 3.30600 [A], shift/k_B:  -0.06695388 [K], tailcorrection: no
+   N_n2 -   N_com [ZERO_POTENTIAL]
+   N_n2 -      Ar [LENNARD_JONES] p_0/k_B:  68.93209 [K], p_1: 3.34300 [A], shift/k_B:  -0.12882767 [K], tailcorrection: no
+   N_n2 -     CH4 [LENNARD_JONES] p_0/k_B:  77.91170 [K], p_1: 3.51300 [A], shift/k_B:  -0.19605171 [K], tailcorrection: no
+   N_n2 -     CH3 [LENNARD_JONES] p_0/k_B:  64.31317 [K], p_1: 3.53300 [A], shift/k_B:  -0.16743696 [K], tailcorrection: no
+   N_n2 -     CH2 [LENNARD_JONES] p_0/k_B:  46.31078 [K], p_1: 3.63300 [A], shift/k_B:  -0.14253201 [K], tailcorrection: no
+   N_n2 -      CH [LENNARD_JONES] p_0/k_B:  25.51599 [K], p_1: 3.98800 [A], shift/k_B:  -0.13731894 [K], tailcorrection: no
+   N_n2 -       C [LENNARD_JONES] p_0/k_B:  42.81118 [K], p_1: 3.38950 [A], shift/k_B:  -0.08691987 [K], tailcorrection: no
+   N_n2 -     Cu1 [LENNARD_JONES] p_0/k_B:   9.81639 [K], p_1: 3.20985 [A], shift/k_B:  -0.01437705 [K], tailcorrection: no
+   N_n2 -      O1 [LENNARD_JONES] p_0/k_B:  42.94600 [K], p_1: 3.16958 [A], shift/k_B:  -0.05831146 [K], tailcorrection: no
+   N_n2 -      C1 [LENNARD_JONES] p_0/k_B:  42.81118 [K], p_1: 3.38950 [A], shift/k_B:  -0.08691987 [K], tailcorrection: no
+   N_n2 -      C2 [LENNARD_JONES] p_0/k_B:  42.81118 [K], p_1: 3.38950 [A], shift/k_B:  -0.08691987 [K], tailcorrection: no
+   N_n2 -      C3 [LENNARD_JONES] p_0/k_B:  42.81118 [K], p_1: 3.38950 [A], shift/k_B:  -0.08691987 [K], tailcorrection: no
+   N_n2 -      H1 [LENNARD_JONES] p_0/k_B:  17.11545 [K], p_1: 3.07621 [A], shift/k_B:  -0.01942377 [K], tailcorrection: no
+  N_com -   N_com [ZERO_POTENTIAL]
+  N_com -      Ar [ZERO_POTENTIAL]
+  N_com -     CH4 [ZERO_POTENTIAL]
+  N_com -     CH3 [ZERO_POTENTIAL]
+  N_com -     CH2 [ZERO_POTENTIAL]
+  N_com -      CH [ZERO_POTENTIAL]
+  N_com -       C [ZERO_POTENTIAL]
+  N_com -     Cu1 [ZERO_POTENTIAL]
+  N_com -      O1 [ZERO_POTENTIAL]
+  N_com -      C1 [ZERO_POTENTIAL]
+  N_com -      C2 [ZERO_POTENTIAL]
+  N_com -      C3 [ZERO_POTENTIAL]
+  N_com -      H1 [ZERO_POTENTIAL]
+     Ar -      Ar [LENNARD_JONES] p_0/k_B: 124.07000 [K], p_1: 3.38000 [A], shift/k_B:  -0.24769804 [K], tailcorrection: no
+     Ar -     CH4 [LENNARD_JONES] p_0/k_B: 140.23229 [K], p_1: 3.55000 [A], shift/k_B:  -0.37575039 [K], tailcorrection: no
+     Ar -     CH3 [LENNARD_JONES] p_0/k_B: 115.75647 [K], p_1: 3.57000 [A], shift/k_B:  -0.32079374 [K], tailcorrection: no
+     Ar -     CH2 [LENNARD_JONES] p_0/k_B:  83.35418 [K], p_1: 3.67000 [A], shift/k_B:  -0.27260937 [K], tailcorrection: no
+     Ar -      CH [LENNARD_JONES] p_0/k_B:  45.92592 [K], p_1: 4.02500 [A], shift/k_B:  -0.26122023 [K], tailcorrection: no
+     Ar -       C [LENNARD_JONES] p_0/k_B:  77.05530 [K], p_1: 3.42650 [A], shift/k_B:  -0.16697066 [K], tailcorrection: no
+     Ar -     Cu1 [LENNARD_JONES] p_0/k_B:  17.66840 [K], p_1: 3.24684 [A], shift/k_B:  -0.02771844 [K], tailcorrection: no
+     Ar -      O1 [LENNARD_JONES] p_0/k_B:  77.29797 [K], p_1: 3.20657 [A], shift/k_B:  -0.11252029 [K], tailcorrection: no
+     Ar -      C1 [LENNARD_JONES] p_0/k_B:  77.05530 [K], p_1: 3.42650 [A], shift/k_B:  -0.16697066 [K], tailcorrection: no
+     Ar -      C2 [LENNARD_JONES] p_0/k_B:  77.05530 [K], p_1: 3.42650 [A], shift/k_B:  -0.16697066 [K], tailcorrection: no
+     Ar -      C3 [LENNARD_JONES] p_0/k_B:  77.05530 [K], p_1: 3.42650 [A], shift/k_B:  -0.16697066 [K], tailcorrection: no
+     Ar -      H1 [LENNARD_JONES] p_0/k_B:  30.80589 [K], p_1: 3.11321 [A], shift/k_B:  -0.03755989 [K], tailcorrection: no
+    CH4 -     CH4 [LENNARD_JONES] p_0/k_B: 158.50000 [K], p_1: 3.72000 [A], shift/k_B:  -0.56217796 [K], tailcorrection: no
+    CH4 -     CH3 [LENNARD_JONES] p_0/k_B: 130.83577 [K], p_1: 3.74000 [A], shift/k_B:  -0.47921501 [K], tailcorrection: no
+    CH4 -     CH2 [LENNARD_JONES] p_0/k_B:  94.21253 [K], p_1: 3.84000 [A], shift/k_B:  -0.40420524 [K], tailcorrection: no
+    CH4 -      CH [LENNARD_JONES] p_0/k_B:  51.90857 [K], p_1: 4.19500 [A], shift/k_B:  -0.37827707 [K], tailcorrection: no
+    CH4 -       C [LENNARD_JONES] p_0/k_B:  87.09310 [K], p_1: 3.59649 [A], shift/k_B:  -0.25230052 [K], tailcorrection: no
+    CH4 -     Cu1 [LENNARD_JONES] p_0/k_B:  19.97002 [K], p_1: 3.41685 [A], shift/k_B:  -0.04254723 [K], tailcorrection: no
+    CH4 -      O1 [LENNARD_JONES] p_0/k_B:  87.36738 [K], p_1: 3.37657 [A], shift/k_B:  -0.17336627 [K], tailcorrection: no
+    CH4 -      C1 [LENNARD_JONES] p_0/k_B:  87.09310 [K], p_1: 3.59649 [A], shift/k_B:  -0.25230052 [K], tailcorrection: no
+    CH4 -      C2 [LENNARD_JONES] p_0/k_B:  87.09310 [K], p_1: 3.59649 [A], shift/k_B:  -0.25230052 [K], tailcorrection: no
+    CH4 -      C3 [LENNARD_JONES] p_0/k_B:  87.09310 [K], p_1: 3.59649 [A], shift/k_B:  -0.25230052 [K], tailcorrection: no
+    CH4 -      H1 [LENNARD_JONES] p_0/k_B:  34.81889 [K], p_1: 3.28321 [A], shift/k_B:  -0.05839790 [K], tailcorrection: no
+    CH3 -     CH3 [LENNARD_JONES] p_0/k_B: 108.00000 [K], p_1: 3.76000 [A], shift/k_B:  -0.40842485 [K], tailcorrection: no
+    CH3 -     CH2 [LENNARD_JONES] p_0/k_B:  77.76889 [K], p_1: 3.86000 [A], shift/k_B:  -0.34420794 [K], tailcorrection: no
+    CH3 -      CH [LENNARD_JONES] p_0/k_B:  42.84857 [K], p_1: 4.21500 [A], shift/k_B:  -0.32127575 [K], tailcorrection: no
+    CH3 -       C [LENNARD_JONES] p_0/k_B:  71.89207 [K], p_1: 3.61649 [A], shift/k_B:  -0.21530553 [K], tailcorrection: no
+    CH3 -     Cu1 [LENNARD_JONES] p_0/k_B:  16.48450 [K], p_1: 3.43684 [A], shift/k_B:  -0.03637209 [K], tailcorrection: no
+    CH3 -      O1 [LENNARD_JONES] p_0/k_B:  72.11848 [K], p_1: 3.39657 [A], shift/k_B:  -0.14826646 [K], tailcorrection: no
+    CH3 -      C1 [LENNARD_JONES] p_0/k_B:  71.89207 [K], p_1: 3.61649 [A], shift/k_B:  -0.21530553 [K], tailcorrection: no
+    CH3 -      C2 [LENNARD_JONES] p_0/k_B:  71.89207 [K], p_1: 3.61649 [A], shift/k_B:  -0.21530553 [K], tailcorrection: no
+    CH3 -      C3 [LENNARD_JONES] p_0/k_B:  71.89207 [K], p_1: 3.61649 [A], shift/k_B:  -0.21530553 [K], tailcorrection: no
+    CH3 -      H1 [LENNARD_JONES] p_0/k_B:  28.74168 [K], p_1: 3.30321 [A], shift/k_B:  -0.04999342 [K], tailcorrection: no
+    CH2 -     CH2 [LENNARD_JONES] p_0/k_B:  56.00000 [K], p_1: 3.96000 [A], shift/k_B:  -0.28891522 [K], tailcorrection: no
+    CH2 -      CH [LENNARD_JONES] p_0/k_B:  30.85450 [K], p_1: 4.31500 [A], shift/k_B:  -0.26621710 [K], tailcorrection: no
+    CH2 -       C [LENNARD_JONES] p_0/k_B:  51.76821 [K], p_1: 3.71650 [A], shift/k_B:  -0.18258013 [K], tailcorrection: no
+    CH2 -     Cu1 [LENNARD_JONES] p_0/k_B:  11.87020 [K], p_1: 3.53685 [A], shift/k_B:  -0.03110583 [K], tailcorrection: no
+    CH2 -      O1 [LENNARD_JONES] p_0/k_B:  51.93124 [K], p_1: 3.49657 [A], shift/k_B:  -0.12705519 [K], tailcorrection: no
+    CH2 -      C1 [LENNARD_JONES] p_0/k_B:  51.76821 [K], p_1: 3.71650 [A], shift/k_B:  -0.18258013 [K], tailcorrection: no
+    CH2 -      C2 [LENNARD_JONES] p_0/k_B:  51.76821 [K], p_1: 3.71650 [A], shift/k_B:  -0.18258013 [K], tailcorrection: no
+    CH2 -      C3 [LENNARD_JONES] p_0/k_B:  51.76821 [K], p_1: 3.71650 [A], shift/k_B:  -0.18258013 [K], tailcorrection: no
+    CH2 -      H1 [LENNARD_JONES] p_0/k_B:  20.69638 [K], p_1: 3.40321 [A], shift/k_B:  -0.04305002 [K], tailcorrection: no
+     CH -      CH [LENNARD_JONES] p_0/k_B:  17.00000 [K], p_1: 4.67000 [A], shift/k_B:  -0.23540268 [K], tailcorrection: no
+     CH -       C [LENNARD_JONES] p_0/k_B:  28.52289 [K], p_1: 4.07149 [A], shift/k_B:  -0.17379067 [K], tailcorrection: no
+     CH -     Cu1 [LENNARD_JONES] p_0/k_B:   6.54016 [K], p_1: 3.89184 [A], shift/k_B:  -0.03040804 [K], tailcorrection: no
+     CH -      O1 [LENNARD_JONES] p_0/k_B:  28.61272 [K], p_1: 3.85157 [A], shift/k_B:  -0.12499330 [K], tailcorrection: no
+     CH -      C1 [LENNARD_JONES] p_0/k_B:  28.52289 [K], p_1: 4.07149 [A], shift/k_B:  -0.17379067 [K], tailcorrection: no
+     CH -      C2 [LENNARD_JONES] p_0/k_B:  28.52289 [K], p_1: 4.07149 [A], shift/k_B:  -0.17379067 [K], tailcorrection: no
+     CH -      C3 [LENNARD_JONES] p_0/k_B:  28.52289 [K], p_1: 4.07149 [A], shift/k_B:  -0.17379067 [K], tailcorrection: no
+     CH -      H1 [LENNARD_JONES] p_0/k_B:  11.40315 [K], p_1: 3.75821 [A], shift/k_B:  -0.04300051 [K], tailcorrection: no
+      C -       C [LENNARD_JONES] p_0/k_B:  47.85620 [K], p_1: 3.47299 [A], shift/k_B:  -0.11242855 [K], tailcorrection: no
+      C -     Cu1 [LENNARD_JONES] p_0/k_B:  10.97319 [K], p_1: 3.29334 [A], shift/k_B:  -0.01874733 [K], tailcorrection: no
+      C -      O1 [LENNARD_JONES] p_0/k_B:  48.00691 [K], p_1: 3.25307 [A], shift/k_B:  -0.07618410 [K], tailcorrection: no
+      C -      C1 [LENNARD_JONES] p_0/k_B:  47.85620 [K], p_1: 3.47299 [A], shift/k_B:  -0.11242855 [K], tailcorrection: no
+      C -      C2 [LENNARD_JONES] p_0/k_B:  47.85620 [K], p_1: 3.47299 [A], shift/k_B:  -0.11242855 [K], tailcorrection: no
+      C -      C3 [LENNARD_JONES] p_0/k_B:  47.85620 [K], p_1: 3.47299 [A], shift/k_B:  -0.11242855 [K], tailcorrection: no
+      C -      H1 [LENNARD_JONES] p_0/k_B:  19.13240 [K], p_1: 3.15970 [A], shift/k_B:  -0.02549626 [K], tailcorrection: no
+    Cu1 -     Cu1 [LENNARD_JONES] p_0/k_B:   2.51610 [K], p_1: 3.11369 [A], shift/k_B:  -0.00307058 [K], tailcorrection: no
+    Cu1 -      O1 [LENNARD_JONES] p_0/k_B:  11.00775 [K], p_1: 3.07342 [A], shift/k_B:  -0.01242453 [K], tailcorrection: no
+    Cu1 -      C1 [LENNARD_JONES] p_0/k_B:  10.97319 [K], p_1: 3.29334 [A], shift/k_B:  -0.01874733 [K], tailcorrection: no
+    Cu1 -      C2 [LENNARD_JONES] p_0/k_B:  10.97319 [K], p_1: 3.29334 [A], shift/k_B:  -0.01874733 [K], tailcorrection: no
+    Cu1 -      C3 [LENNARD_JONES] p_0/k_B:  10.97319 [K], p_1: 3.29334 [A], shift/k_B:  -0.01874733 [K], tailcorrection: no
+    Cu1 -      H1 [LENNARD_JONES] p_0/k_B:   4.38697 [K], p_1: 2.98006 [A], shift/k_B:  -0.00411510 [K], tailcorrection: no
+     O1 -      O1 [LENNARD_JONES] p_0/k_B:  48.15810 [K], p_1: 3.03315 [A], shift/k_B:  -0.05022176 [K], tailcorrection: no
+     O1 -      C1 [LENNARD_JONES] p_0/k_B:  48.00691 [K], p_1: 3.25307 [A], shift/k_B:  -0.07618410 [K], tailcorrection: no
+     O1 -      C2 [LENNARD_JONES] p_0/k_B:  48.00691 [K], p_1: 3.25307 [A], shift/k_B:  -0.07618410 [K], tailcorrection: no
+     O1 -      C3 [LENNARD_JONES] p_0/k_B:  48.00691 [K], p_1: 3.25307 [A], shift/k_B:  -0.07618410 [K], tailcorrection: no
+     O1 -      H1 [LENNARD_JONES] p_0/k_B:  19.19265 [K], p_1: 2.93979 [A], shift/k_B:  -0.01659232 [K], tailcorrection: no
+     C1 -      C1 [LENNARD_JONES] p_0/k_B:  47.85620 [K], p_1: 3.47299 [A], shift/k_B:  -0.11242855 [K], tailcorrection: no
+     C1 -      C2 [LENNARD_JONES] p_0/k_B:  47.85620 [K], p_1: 3.47299 [A], shift/k_B:  -0.11242855 [K], tailcorrection: no
+     C1 -      C3 [LENNARD_JONES] p_0/k_B:  47.85620 [K], p_1: 3.47299 [A], shift/k_B:  -0.11242855 [K], tailcorrection: no
+     C1 -      H1 [LENNARD_JONES] p_0/k_B:  19.13240 [K], p_1: 3.15970 [A], shift/k_B:  -0.02549626 [K], tailcorrection: no
+     C2 -      C2 [LENNARD_JONES] p_0/k_B:  47.85620 [K], p_1: 3.47299 [A], shift/k_B:  -0.11242855 [K], tailcorrection: no
+     C2 -      C3 [LENNARD_JONES] p_0/k_B:  47.85620 [K], p_1: 3.47299 [A], shift/k_B:  -0.11242855 [K], tailcorrection: no
+     C2 -      H1 [LENNARD_JONES] p_0/k_B:  19.13240 [K], p_1: 3.15970 [A], shift/k_B:  -0.02549626 [K], tailcorrection: no
+     C3 -      C3 [LENNARD_JONES] p_0/k_B:  47.85620 [K], p_1: 3.47299 [A], shift/k_B:  -0.11242855 [K], tailcorrection: no
+     C3 -      H1 [LENNARD_JONES] p_0/k_B:  19.13240 [K], p_1: 3.15970 [A], shift/k_B:  -0.02549626 [K], tailcorrection: no
+     H1 -      H1 [LENNARD_JONES] p_0/k_B:   7.64893 [K], p_1: 2.84642 [A], shift/k_B:  -0.00544866 [K], tailcorrection: no
+
+
+MoleculeDefinitions:
+===========================================================================
+No components defined in 'simulation.input'
+
+
+Framework Status
+===========================================================================
+Lowenstein's rule obeyed by framework
+	Framework is modelled as: rigid
+
+	Number of charges:                               0
+	Number of bonddipoles:                           0
+
+
+System Properties
+===========================================================================
+Unit cell size: 26.343000 26.343000 26.343000
+Cell angles (radians)  alpha: 1.570796 beta: 1.570796 gamma: 1.570796
+Cell angles (degrees)  alpha: 90.000000 beta: 90.000000 gamma: 90.000000
+Number of unitcells [a]: 1
+Number of unitcells [b]: 1
+Number of unitcells [c]: 1
+
+TRICLINIC Boundary conditions: alpha!=90 or beta!=90 or gamma!=90
+
+Cartesian axis A is collinear with crystallographic axis a
+Cartesian axis B is collinear with (axb)xA
+Cartesian axis C is collinear with (axb)
+
+lengths of cell vectors:
+ 26.34300  26.34300  26.34300
+cosines of cell angles:
+  0.00000   0.00000   0.00000
+perpendicular cell widths:
+ 26.34300  26.34300  26.34300
+volume of the cell: 18280.820975607003 (A^3)
+
+Orthogonalization matrix Box
+Transforms fractional coordinates abc into orthonormal Cartesian coordinates xyz
+Deorthogonalization matrix InverseBox
+Transforms orthonormal Cartesian coordinates xyz into fractional coordinates xyz
+
+Box[0]:
+	   26.343000000000     0.000000000000     0.000000000000
+	    0.000000000000    26.343000000000     0.000000000000
+	    0.000000000000     0.000000000000    26.343000000000
+
+Inverse box[0]:
+	    0.037960748586    -0.000000000000    -0.000000000000
+	    0.000000000000     0.037960748586    -0.000000000000
+	    0.000000000000     0.000000000000     0.037960748586
+
+
+Unitcell box[0]:
+	   26.343000000000     0.000000000000     0.000000000000
+	    0.000000000000    26.343000000000     0.000000000000
+	    0.000000000000     0.000000000000    26.343000000000
+
+Unitcell inverse box[0]:
+	    0.037960748586    -0.000000000000    -0.000000000000
+	    0.000000000000     0.037960748586    -0.000000000000
+	    0.000000000000     0.000000000000     0.037960748586
+
+lengths of cell vectors (inverse box):
+  0.03796   0.03796   0.03796
+cosines of cell angles (inverse box):
+ -0.00000  -0.00000  -0.00000
+perpendicular cell widths (inverse):
+  0.03796   0.03796   0.03796
+volume of the cell: 18280.820975607003 (A^3)
+
+No replicas are used
+Framework is simulated as 'rigid'
+Number of framework atoms: 624
+Number of framework atoms in the unit cell: 624
+Framework Mass:  9677.949903787206 [g/mol]
+Framework Density:   879.096766601928 [kg/m^3]    1.1375312001947 [cm^3/g]
+Helium void fraction:    0.00000000
+Available pore volume:    0.00000000 [A^3]    0.00000000 [cm^3/g]
+Conversion factor from molecule/unit cell -> kmol/m^3: 0.090835, kmol/m^3 accesible pore volume: inf
+
+Number Of Frameworks (per system): 1
+----------------------------------------------------------------------
+Framework name: Cu-BTC
+Citation:
+	author name:        'S.S.Y. Chui, S.M.F. Lo, J.P.H. Charmant, A.G. Orpen, I.D. Williams'
+	title:              'A chemically functionalizable nanoporous material [Cu-3(TMA)(2)(H2O)(3)](n)'
+	journal abbrev.:    'Science'
+	journal volume:     283
+	first page:         1148
+	last page:          1150
+	year:               1999
+Space group: 225
+	Identifier: 523
+	short international Hermann-Mauguin symbol: F m -3 m
+	long international Hermann-Mauguin symbol: F 4/m -3 2/m
+	Hall symbol: -F 4 2 3
+	Number of lattice translations: 4 [ (0,0,0) (0,0.5,0.5) (0.5,0,0.5) (0.5,0.5,0) ]
+	acentric/centric: acentric
+	chiral: yes
+	enantiomorphic: no
+	number of operators: 192
+		'x,y,z'
+		'-x,-y,z'
+		'-x,y,-z'
+		'x,-y,-z'
+		'z,x,y'
+		'z,-x,-y'
+		'-z,-x,y'
+		'-z,x,-y'
+		'y,z,x'
+		'-y,z,-x'
+		'y,-z,-x'
+		'-y,-z,x'
+		'y,x,-z'
+		'-y,-x,-z'
+		'y,-x,z'
+		'-y,x,z'
+		'x,z,-y'
+		'-x,z,y'
+		'-x,-z,-y'
+		'x,-z,y'
+		'z,y,-x'
+		'z,-y,x'
+		'-z,y,x'
+		'-z,-y,-x'
+		'-x,-y,-z'
+		'x,y,-z'
+		'x,-y,z'
+		'-x,y,z'
+		'-z,-x,-y'
+		'-z,x,y'
+		'z,x,-y'
+		'z,-x,y'
+		'-y,-z,-x'
+		'y,-z,x'
+		'-y,z,x'
+		'y,z,-x'
+		'-y,-x,z'
+		'y,x,z'
+		'-y,x,-z'
+		'y,-x,-z'
+		'-x,-z,y'
+		'x,-z,-y'
+		'x,z,y'
+		'-x,z,-y'
+		'-z,-y,x'
+		'-z,y,-x'
+		'z,-y,-x'
+		'z,y,x'
+		'x,y+1/2,z+1/2'
+		'-x,-y+1/2,z+1/2'
+		'-x,y+1/2,-z+1/2'
+		'x,-y+1/2,-z+1/2'
+		'z,x+1/2,y+1/2'
+		'z,-x+1/2,-y+1/2'
+		'-z,-x+1/2,y+1/2'
+		'-z,x+1/2,-y+1/2'
+		'y,z+1/2,x+1/2'
+		'-y,z+1/2,-x+1/2'
+		'y,-z+1/2,-x+1/2'
+		'-y,-z+1/2,x+1/2'
+		'y,x+1/2,-z+1/2'
+		'-y,-x+1/2,-z+1/2'
+		'y,-x+1/2,z+1/2'
+		'-y,x+1/2,z+1/2'
+		'x,z+1/2,-y+1/2'
+		'-x,z+1/2,y+1/2'
+		'-x,-z+1/2,-y+1/2'
+		'x,-z+1/2,y+1/2'
+		'z,y+1/2,-x+1/2'
+		'z,-y+1/2,x+1/2'
+		'-z,y+1/2,x+1/2'
+		'-z,-y+1/2,-x+1/2'
+		'-x,-y+1/2,-z+1/2'
+		'x,y+1/2,-z+1/2'
+		'x,-y+1/2,z+1/2'
+		'-x,y+1/2,z+1/2'
+		'-z,-x+1/2,-y+1/2'
+		'-z,x+1/2,y+1/2'
+		'z,x+1/2,-y+1/2'
+		'z,-x+1/2,y+1/2'
+		'-y,-z+1/2,-x+1/2'
+		'y,-z+1/2,x+1/2'
+		'-y,z+1/2,x+1/2'
+		'y,z+1/2,-x+1/2'
+		'-y,-x+1/2,z+1/2'
+		'y,x+1/2,z+1/2'
+		'-y,x+1/2,-z+1/2'
+		'y,-x+1/2,-z+1/2'
+		'-x,-z+1/2,y+1/2'
+		'x,-z+1/2,-y+1/2'
+		'x,z+1/2,y+1/2'
+		'-x,z+1/2,-y+1/2'
+		'-z,-y+1/2,x+1/2'
+		'-z,y+1/2,-x+1/2'
+		'z,-y+1/2,-x+1/2'
+		'z,y+1/2,x+1/2'
+		'x+1/2,y,z+1/2'
+		'-x+1/2,-y,z+1/2'
+		'-x+1/2,y,-z+1/2'
+		'x+1/2,-y,-z+1/2'
+		'z+1/2,x,y+1/2'
+		'z+1/2,-x,-y+1/2'
+		'-z+1/2,-x,y+1/2'
+		'-z+1/2,x,-y+1/2'
+		'y+1/2,z,x+1/2'
+		'-y+1/2,z,-x+1/2'
+		'y+1/2,-z,-x+1/2'
+		'-y+1/2,-z,x+1/2'
+		'y+1/2,x,-z+1/2'
+		'-y+1/2,-x,-z+1/2'
+		'y+1/2,-x,z+1/2'
+		'-y+1/2,x,z+1/2'
+		'x+1/2,z,-y+1/2'
+		'-x+1/2,z,y+1/2'
+		'-x+1/2,-z,-y+1/2'
+		'x+1/2,-z,y+1/2'
+		'z+1/2,y,-x+1/2'
+		'z+1/2,-y,x+1/2'
+		'-z+1/2,y,x+1/2'
+		'-z+1/2,-y,-x+1/2'
+		'-x+1/2,-y,-z+1/2'
+		'x+1/2,y,-z+1/2'
+		'x+1/2,-y,z+1/2'
+		'-x+1/2,y,z+1/2'
+		'-z+1/2,-x,-y+1/2'
+		'-z+1/2,x,y+1/2'
+		'z+1/2,x,-y+1/2'
+		'z+1/2,-x,y+1/2'
+		'-y+1/2,-z,-x+1/2'
+		'y+1/2,-z,x+1/2'
+		'-y+1/2,z,x+1/2'
+		'y+1/2,z,-x+1/2'
+		'-y+1/2,-x,z+1/2'
+		'y+1/2,x,z+1/2'
+		'-y+1/2,x,-z+1/2'
+		'y+1/2,-x,-z+1/2'
+		'-x+1/2,-z,y+1/2'
+		'x+1/2,-z,-y+1/2'
+		'x+1/2,z,y+1/2'
+		'-x+1/2,z,-y+1/2'
+		'-z+1/2,-y,x+1/2'
+		'-z+1/2,y,-x+1/2'
+		'z+1/2,-y,-x+1/2'
+		'z+1/2,y,x+1/2'
+		'x+1/2,y+1/2,z'
+		'-x+1/2,-y+1/2,z'
+		'-x+1/2,y+1/2,-z'
+		'x+1/2,-y+1/2,-z'
+		'z+1/2,x+1/2,y'
+		'z+1/2,-x+1/2,-y'
+		'-z+1/2,-x+1/2,y'
+		'-z+1/2,x+1/2,-y'
+		'y+1/2,z+1/2,x'
+		'-y+1/2,z+1/2,-x'
+		'y+1/2,-z+1/2,-x'
+		'-y+1/2,-z+1/2,x'
+		'y+1/2,x+1/2,-z'
+		'-y+1/2,-x+1/2,-z'
+		'y+1/2,-x+1/2,z'
+		'-y+1/2,x+1/2,z'
+		'x+1/2,z+1/2,-y'
+		'-x+1/2,z+1/2,y'
+		'-x+1/2,-z+1/2,-y'
+		'x+1/2,-z+1/2,y'
+		'z+1/2,y+1/2,-x'
+		'z+1/2,-y+1/2,x'
+		'-z+1/2,y+1/2,x'
+		'-z+1/2,-y+1/2,-x'
+		'-x+1/2,-y+1/2,-z'
+		'x+1/2,y+1/2,-z'
+		'x+1/2,-y+1/2,z'
+		'-x+1/2,y+1/2,z'
+		'-z+1/2,-x+1/2,-y'
+		'-z+1/2,x+1/2,y'
+		'z+1/2,x+1/2,-y'
+		'z+1/2,-x+1/2,y'
+		'-y+1/2,-z+1/2,-x'
+		'y+1/2,-z+1/2,x'
+		'-y+1/2,z+1/2,x'
+		'y+1/2,z+1/2,-x'
+		'-y+1/2,-x+1/2,z'
+		'y+1/2,x+1/2,z'
+		'-y+1/2,x+1/2,-z'
+		'y+1/2,-x+1/2,-z'
+		'-x+1/2,-z+1/2,y'
+		'x+1/2,-z+1/2,-y'
+		'x+1/2,z+1/2,y'
+		'-x+1/2,z+1/2,-y'
+		'-z+1/2,-y+1/2,x'
+		'-z+1/2,y+1/2,-x'
+		'z+1/2,-y+1/2,-x'
+		'z+1/2,y+1/2,x'
+Framework is simulated as 'rigid'
+Shift: 0.000000 0.000000 0.000000
+Number of framework atoms: 624
+Number of asymmetric atoms: 6
+Number of free framework atoms: 0
+Number of fixed framework atoms: 624
+Number of framework atoms in the unit cell: 624
+Framework Mass:  9677.949903787206 [g/mol]
+Framework Density:   879.096766601928 [kg/m^3]
+Framework has net charge: 0.000000
+         largest charge : 0.000000
+         smallest charge: 0.000000
+
+Using FULL Host-guest interaction calculation (for testing purposes)
+
+Current Atom Status
+===========================================================================
+Number of framework atoms        : 624
+Number of cations molecules      : 0
+Number of adsorbate molecules    : 0
+Pseudo Atoms    0 [    UNIT]:    0 atoms
+Pseudo Atoms    1 [      He]:    0 atoms
+Pseudo Atoms    2 [   C_co2]:    0 atoms
+Pseudo Atoms    3 [   O_co2]:    0 atoms
+Pseudo Atoms    4 [    O_o2]:    0 atoms
+Pseudo Atoms    5 [   O_com]:    0 atoms
+Pseudo Atoms    6 [    N_n2]:    0 atoms
+Pseudo Atoms    7 [   N_com]:    0 atoms
+Pseudo Atoms    8 [      Ar]:    0 atoms
+Pseudo Atoms    9 [     CH4]:    0 atoms
+Pseudo Atoms   10 [     CH3]:    0 atoms
+Pseudo Atoms   11 [     CH2]:    0 atoms
+Pseudo Atoms   12 [      CH]:    0 atoms
+Pseudo Atoms   13 [       C]:    0 atoms
+Pseudo Atoms   14 [     Cu1]:   48 atoms
+Pseudo Atoms   15 [      O1]:  192 atoms
+Pseudo Atoms   16 [      C1]:   96 atoms
+Pseudo Atoms   17 [      C2]:   96 atoms
+Pseudo Atoms   18 [      C3]:   96 atoms
+Pseudo Atoms   19 [      H1]:   96 atoms
+
+
+Current (initial full energy) Energy Status
+===========================================================================
+
+Internal energy:
+Host stretch energy:                                            0.00000000
+Host UreyBradley energy:                                        0.00000000
+Host bend energy:                                               0.00000000
+Host inversion-bend energy:                                     0.00000000
+Host torsion energy:                                            0.00000000
+Host improper torsion energy:                                   0.00000000
+Host out-of-plane energy:                                       0.00000000
+Host stretch/stretch energy:                                    0.00000000
+Host bend/bend energy:                                          0.00000000
+Host stretch/bend energy:                                       0.00000000
+Host stretch/torsion energy:                                    0.00000000
+Host bend/torsion energy:                                       0.00000000
+
+Adsorbate stretch energy:                                       0.00000000
+Adsorbate UreyBradley energy:                                   0.00000000
+Adsorbate bend energy:                                          0.00000000
+Adsorbate inversion-bend energy:                                0.00000000
+Adsorbate torsion energy:                                       0.00000000
+Adsorbate improper torsion energy:                              0.00000000
+Adsorbate out-of-plane energy:                                  0.00000000
+Adsorbate stretch/stretch energy:                               0.00000000
+Adsorbate bend/bend energy:                                     0.00000000
+Adsorbate stretch/bend energy:                                  0.00000000
+Adsorbate stretch/torsion energy:                               0.00000000
+Adsorbate bend/torsion energy:                                  0.00000000
+Adsorbate intra VDW energy:                                     0.00000000
+Adsorbate intra charge-charge Coulomb energy:                   0.00000000
+Adsorbate intra charge-bonddipole Coulomb energy:               0.00000000
+Adsorbate intra bonddipole-bonddipole Coulomb energy:           0.00000000
+
+Cation stretch energy:                                          0.00000000
+Cation UreyBradley energy:                                      0.00000000
+Cation bend energy:                                             0.00000000
+Cation inversion-bend energy:                                   0.00000000
+Cation torsion energy:                                          0.00000000
+Cation improper torsion energy:                                 0.00000000
+Cation out-of-plane energy:                                     0.00000000
+Cation stretch/stretch energy:                                  0.00000000
+Cation bend/bend energy:                                        0.00000000
+Cation stretch/bend energy:                                     0.00000000
+Cation stretch/torsion energy:                                  0.00000000
+Cation bend/torsion energy:                                     0.00000000
+Cation intra VDW energy:                                        0.00000000
+Cation intra charge-charge Coulomb energy:                      0.00000000
+Cation intra charge-bonddipole Coulomb energy:                  0.00000000
+Cation intra bonddipole-bonddipole Coulomb energy:              0.00000000
+
+Host/Host energy:                                             0.00000000
+	Host/Host VDW energy:                                         0.00000000
+	Host/Host Coulomb energy:                                     0.00000000
+	Host/Host charge-charge Real energy:                          0.00000000
+	Host/Host charge-charge Fourier energy:                       0.00000000
+	Host/Host charge-bonddipole Real energy:                      0.00000000
+	Host/Host charge-bonddipole Fourier energy:                   0.00000000
+	Host/Host bondipole-bonddipole Real energy:                   0.00000000
+	Host/Host bondipole-bonddipole Fourier energy:                0.00000000
+
+Host/Adsorbate energy:                                        0.00000000
+	Host/Adsorbate VDW energy:                                    0.00000000
+	Host/Adsorbate Coulomb energy:                                0.00000000
+	Host/Adsorbate charge-charge Real energy:                     0.00000000
+	Host/Adsorbate charge-charge Fourier energy:                  0.00000000
+	Host/Adsorbate charge-bonddipole Real energy:                 0.00000000
+	Host/Adsorbate charge-bonddipole Fourier energy:              0.00000000
+	Host/Adsorbate bondipole-bonddipole Real energy:              0.00000000
+	Host/Adsorbate bondipole-bonddipole Fourier energy:           0.00000000
+
+Host/Cation energy:                                           0.00000000
+	Host/Cation VDW energy:                                       0.00000000
+	Host/Cation Coulomb energy:                                   0.00000000
+	Host/Cation charge-charge Real energy:                        0.00000000
+	Host/Cation charge-charge Fourier energy:                     0.00000000
+	Host/Cation charge-bonddipole Real energy:                    0.00000000
+	Host/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Host/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Host/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Adsorbate/Adsorbate energy:                                        0.00000000
+	Adsorbate/Adsorbate VDW energy:                                    0.00000000
+	Adsorbate/Adsorbate Coulomb energy:                                0.00000000
+	Adsorbate/Adsorbate charge-charge Real energy:                     0.00000000
+	Adsorbate/Adsorbate charge-charge Fourier energy:                  0.00000000
+	Adsorbate/Adsorbate charge-bonddipole Real energy:                 0.00000000
+	Adsorbate/Adsorbate charge-bonddipole Fourier energy:              0.00000000
+	Adsorbate/Adsorbate bondipole-bonddipole Real energy:              0.00000000
+	Adsorbate/Adsorbate bondipole-bonddipole Fourier energy:           0.00000000
+
+Adsorbate/Cation energy:                                           0.00000000
+	Adsorbate/Cation VDW energy:                                       0.00000000
+	Adsorbate/Cation Coulomb energy:                                   0.00000000
+	Adsorbate/Cation charge-charge Real energy:                        0.00000000
+	Adsorbate/Cation charge-charge Fourier energy:                     0.00000000
+	Adsorbate/Cation charge-bonddipole Real energy:                    0.00000000
+	Adsorbate/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Adsorbate/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Adsorbate/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Cation/Cation energy:                                           0.00000000
+	Cation/Cation VDW energy:                                       0.00000000
+	Cation/Cation Coulomb energy:                                   0.00000000
+	Cation/Cation charge-charge Real energy:                        0.00000000
+	Cation/Cation charge-charge Fourier energy:                     0.00000000
+	Cation/Cation charge-bonddipole Real energy:                    0.00000000
+	Cation/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Cation/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Cation/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Polarization energy:
+	Host polarization energy:                                     0.00000000
+	Adsorbate polarization energy:                                0.00000000
+	Cation polarization energy:                                   0.00000000
+	Host back-polarization energy:                                     0.00000000
+	Adsorbate back-polarization energy:                                0.00000000
+	Cation back-polarization energy:                                   0.00000000
+
+Tail-correction energy:                                       0.00000000
+
+Distance constraints energy:                                  0.00000000
+Angle constraints energy:                                     0.00000000
+Dihedral constraints energy:                                  0.00000000
+Inversion-bend constraints energy:                            0.00000000
+Out-of-plane distance constraints energy:                     0.00000000
+Exclusion constraints energy:                                 0.00000000
+
+===================================================================
+Total energy:     0.000000000000
+	Total Van der Waals: 0.000000
+	Total Coulomb: 0.000000
+
+	Total Polarization: 0.000000
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Starting simulation
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Iteration: 0
+Iteration: 10
+Iteration: 20
+Iteration: 30
+Iteration: 40
+Iteration: 50
+Iteration: 60
+Iteration: 70
+Iteration: 80
+Iteration: 90
+Iteration: 100
+Iteration: 110
+Iteration: 120
+Iteration: 130
+Iteration: 140
+Iteration: 150
+Iteration: 160
+Iteration: 170
+Iteration: 180
+Iteration: 190
+Iteration: 200
+Iteration: 210
+Iteration: 220
+Iteration: 230
+Iteration: 240
+Iteration: 250
+Iteration: 260
+Iteration: 270
+Iteration: 280
+Iteration: 290
+Iteration: 300
+Iteration: 310
+Iteration: 320
+Iteration: 330
+Iteration: 340
+Iteration: 350
+Iteration: 360
+Iteration: 370
+Iteration: 380
+Iteration: 390
+Iteration: 400
+Iteration: 410
+Iteration: 420
+Iteration: 430
+Iteration: 440
+Iteration: 450
+Iteration: 460
+Iteration: 470
+Iteration: 480
+Iteration: 490
+Iteration: 500
+Iteration: 510
+Iteration: 520
+Iteration: 530
+Iteration: 540
+Iteration: 550
+Iteration: 560
+Iteration: 570
+Iteration: 580
+Iteration: 590
+Iteration: 600
+Iteration: 610
+Iteration: 620
+Iteration: 630
+Iteration: 640
+Iteration: 650
+Iteration: 660
+Iteration: 670
+Iteration: 680
+Iteration: 690
+Iteration: 700
+Iteration: 710
+Iteration: 720
+Iteration: 730
+Iteration: 740
+Iteration: 750
+Iteration: 760
+Iteration: 770
+Iteration: 780
+Iteration: 790
+Iteration: 800
+Iteration: 810
+Iteration: 820
+Iteration: 830
+Iteration: 840
+Iteration: 850
+Iteration: 860
+Iteration: 870
+Iteration: 880
+Iteration: 890
+Iteration: 900
+Iteration: 910
+Iteration: 920
+Iteration: 930
+Iteration: 940
+Iteration: 950
+Iteration: 960
+Iteration: 970
+Iteration: 980
+Iteration: 990
+Iteration: 1000
+Iteration: 1010
+Iteration: 1020
+Iteration: 1030
+Iteration: 1040
+Iteration: 1050
+Iteration: 1060
+Iteration: 1070
+Iteration: 1080
+Iteration: 1090
+Iteration: 1100
+Iteration: 1110
+Iteration: 1120
+Iteration: 1130
+Iteration: 1140
+Iteration: 1150
+Iteration: 1160
+Iteration: 1170
+Iteration: 1180
+Iteration: 1190
+Iteration: 1200
+Iteration: 1210
+Iteration: 1220
+Iteration: 1230
+Iteration: 1240
+Iteration: 1250
+Iteration: 1260
+Iteration: 1270
+Iteration: 1280
+Iteration: 1290
+Iteration: 1300
+Iteration: 1310
+Iteration: 1320
+Iteration: 1330
+Iteration: 1340
+Iteration: 1350
+Iteration: 1360
+Iteration: 1370
+Iteration: 1380
+Iteration: 1390
+Iteration: 1400
+Iteration: 1410
+Iteration: 1420
+Iteration: 1430
+Iteration: 1440
+Iteration: 1450
+Iteration: 1460
+Iteration: 1470
+Iteration: 1480
+Iteration: 1490
+Iteration: 1500
+Iteration: 1510
+Iteration: 1520
+Iteration: 1530
+Iteration: 1540
+Iteration: 1550
+Iteration: 1560
+Iteration: 1570
+Iteration: 1580
+Iteration: 1590
+Iteration: 1600
+Iteration: 1610
+Iteration: 1620
+Iteration: 1630
+Iteration: 1640
+Iteration: 1650
+Iteration: 1660
+Iteration: 1670
+Iteration: 1680
+Iteration: 1690
+Iteration: 1700
+Iteration: 1710
+Iteration: 1720
+Iteration: 1730
+Iteration: 1740
+Iteration: 1750
+Iteration: 1760
+Iteration: 1770
+Iteration: 1780
+Iteration: 1790
+Iteration: 1800
+Iteration: 1810
+Iteration: 1820
+Iteration: 1830
+Iteration: 1840
+Iteration: 1850
+Iteration: 1860
+Iteration: 1870
+Iteration: 1880
+Iteration: 1890
+Iteration: 1900
+Iteration: 1910
+Iteration: 1920
+Iteration: 1930
+Iteration: 1940
+Iteration: 1950
+Iteration: 1960
+Iteration: 1970
+Iteration: 1980
+Iteration: 1990
+Iteration: 2000
+Iteration: 2010
+Iteration: 2020
+Iteration: 2030
+Iteration: 2040
+Iteration: 2050
+Iteration: 2060
+Iteration: 2070
+Iteration: 2080
+Iteration: 2090
+Iteration: 2100
+Iteration: 2110
+Iteration: 2120
+Iteration: 2130
+Iteration: 2140
+Iteration: 2150
+Iteration: 2160
+Iteration: 2170
+Iteration: 2180
+Iteration: 2190
+Iteration: 2200
+Iteration: 2210
+Iteration: 2220
+Iteration: 2230
+Iteration: 2240
+Iteration: 2250
+Iteration: 2260
+Iteration: 2270
+Iteration: 2280
+Iteration: 2290
+Iteration: 2300
+Iteration: 2310
+Iteration: 2320
+Iteration: 2330
+Iteration: 2340
+Iteration: 2350
+Iteration: 2360
+Iteration: 2370
+Iteration: 2380
+Iteration: 2390
+Iteration: 2400
+Iteration: 2410
+Iteration: 2420
+Iteration: 2430
+Iteration: 2440
+Iteration: 2450
+Iteration: 2460
+Iteration: 2470
+Iteration: 2480
+Iteration: 2490
+Iteration: 2500
+Iteration: 2510
+Iteration: 2520
+Iteration: 2530
+Iteration: 2540
+Iteration: 2550
+Iteration: 2560
+Iteration: 2570
+Iteration: 2580
+Iteration: 2590
+Iteration: 2600
+Iteration: 2610
+Iteration: 2620
+Iteration: 2630
+Iteration: 2640
+Iteration: 2650
+Iteration: 2660
+Iteration: 2670
+Iteration: 2680
+Iteration: 2690
+Iteration: 2700
+Iteration: 2710
+Iteration: 2720
+Iteration: 2730
+Iteration: 2740
+Iteration: 2750
+Iteration: 2760
+Iteration: 2770
+Iteration: 2780
+Iteration: 2790
+Iteration: 2800
+Iteration: 2810
+Iteration: 2820
+Iteration: 2830
+Iteration: 2840
+Iteration: 2850
+Iteration: 2860
+Iteration: 2870
+Iteration: 2880
+Iteration: 2890
+Iteration: 2900
+Iteration: 2910
+Iteration: 2920
+Iteration: 2930
+Iteration: 2940
+Iteration: 2950
+Iteration: 2960
+Iteration: 2970
+Iteration: 2980
+Iteration: 2990
+Iteration: 3000
+Iteration: 3010
+Iteration: 3020
+Iteration: 3030
+Iteration: 3040
+Iteration: 3050
+Iteration: 3060
+Iteration: 3070
+Iteration: 3080
+Iteration: 3090
+Iteration: 3100
+Iteration: 3110
+Iteration: 3120
+Iteration: 3130
+Iteration: 3140
+Iteration: 3150
+Iteration: 3160
+Iteration: 3170
+Iteration: 3180
+Iteration: 3190
+Iteration: 3200
+Iteration: 3210
+Iteration: 3220
+Iteration: 3230
+Iteration: 3240
+Iteration: 3250
+Iteration: 3260
+Iteration: 3270
+Iteration: 3280
+Iteration: 3290
+Iteration: 3300
+Iteration: 3310
+Iteration: 3320
+Iteration: 3330
+Iteration: 3340
+Iteration: 3350
+Iteration: 3360
+Iteration: 3370
+Iteration: 3380
+Iteration: 3390
+Iteration: 3400
+Iteration: 3410
+Iteration: 3420
+Iteration: 3430
+Iteration: 3440
+Iteration: 3450
+Iteration: 3460
+Iteration: 3470
+Iteration: 3480
+Iteration: 3490
+Iteration: 3500
+Iteration: 3510
+Iteration: 3520
+Iteration: 3530
+Iteration: 3540
+Iteration: 3550
+Iteration: 3560
+Iteration: 3570
+Iteration: 3580
+Iteration: 3590
+Iteration: 3600
+Iteration: 3610
+Iteration: 3620
+Iteration: 3630
+Iteration: 3640
+Iteration: 3650
+Iteration: 3660
+Iteration: 3670
+Iteration: 3680
+Iteration: 3690
+Iteration: 3700
+Iteration: 3710
+Iteration: 3720
+Iteration: 3730
+Iteration: 3740
+Iteration: 3750
+Iteration: 3760
+Iteration: 3770
+Iteration: 3780
+Iteration: 3790
+Iteration: 3800
+Iteration: 3810
+Iteration: 3820
+Iteration: 3830
+Iteration: 3840
+Iteration: 3850
+Iteration: 3860
+Iteration: 3870
+Iteration: 3880
+Iteration: 3890
+Iteration: 3900
+Iteration: 3910
+Iteration: 3920
+Iteration: 3930
+Iteration: 3940
+Iteration: 3950
+Iteration: 3960
+Iteration: 3970
+Iteration: 3980
+Iteration: 3990
+Iteration: 4000
+Iteration: 4010
+Iteration: 4020
+Iteration: 4030
+Iteration: 4040
+Iteration: 4050
+Iteration: 4060
+Iteration: 4070
+Iteration: 4080
+Iteration: 4090
+Iteration: 4100
+Iteration: 4110
+Iteration: 4120
+Iteration: 4130
+Iteration: 4140
+Iteration: 4150
+Iteration: 4160
+Iteration: 4170
+Iteration: 4180
+Iteration: 4190
+Iteration: 4200
+Iteration: 4210
+Iteration: 4220
+Iteration: 4230
+Iteration: 4240
+Iteration: 4250
+Iteration: 4260
+Iteration: 4270
+Iteration: 4280
+Iteration: 4290
+Iteration: 4300
+Iteration: 4310
+Iteration: 4320
+Iteration: 4330
+Iteration: 4340
+Iteration: 4350
+Iteration: 4360
+Iteration: 4370
+Iteration: 4380
+Iteration: 4390
+Iteration: 4400
+Iteration: 4410
+Iteration: 4420
+Iteration: 4430
+Iteration: 4440
+Iteration: 4450
+Iteration: 4460
+Iteration: 4470
+Iteration: 4480
+Iteration: 4490
+Iteration: 4500
+Iteration: 4510
+Iteration: 4520
+Iteration: 4530
+Iteration: 4540
+Iteration: 4550
+Iteration: 4560
+Iteration: 4570
+Iteration: 4580
+Iteration: 4590
+Iteration: 4600
+Iteration: 4610
+Iteration: 4620
+Iteration: 4630
+Iteration: 4640
+Iteration: 4650
+Iteration: 4660
+Iteration: 4670
+Iteration: 4680
+Iteration: 4690
+Iteration: 4700
+Iteration: 4710
+Iteration: 4720
+Iteration: 4730
+Iteration: 4740
+Iteration: 4750
+Iteration: 4760
+Iteration: 4770
+Iteration: 4780
+Iteration: 4790
+Iteration: 4800
+Iteration: 4810
+Iteration: 4820
+Iteration: 4830
+Iteration: 4840
+Iteration: 4850
+Iteration: 4860
+Iteration: 4870
+Iteration: 4880
+Iteration: 4890
+Iteration: 4900
+Iteration: 4910
+Iteration: 4920
+Iteration: 4930
+Iteration: 4940
+Iteration: 4950
+Iteration: 4960
+Iteration: 4970
+Iteration: 4980
+Iteration: 4990
+Iteration: 5000
+Iteration: 5010
+Iteration: 5020
+Iteration: 5030
+Iteration: 5040
+Iteration: 5050
+Iteration: 5060
+Iteration: 5070
+Iteration: 5080
+Iteration: 5090
+Iteration: 5100
+Iteration: 5110
+Iteration: 5120
+Iteration: 5130
+Iteration: 5140
+Iteration: 5150
+Iteration: 5160
+Iteration: 5170
+Iteration: 5180
+Iteration: 5190
+Iteration: 5200
+Iteration: 5210
+Iteration: 5220
+Iteration: 5230
+Iteration: 5240
+Iteration: 5250
+Iteration: 5260
+Iteration: 5270
+Iteration: 5280
+Iteration: 5290
+Iteration: 5300
+Iteration: 5310
+Iteration: 5320
+Iteration: 5330
+Iteration: 5340
+Iteration: 5350
+Iteration: 5360
+Iteration: 5370
+Iteration: 5380
+Iteration: 5390
+Iteration: 5400
+Iteration: 5410
+Iteration: 5420
+Iteration: 5430
+Iteration: 5440
+Iteration: 5450
+Iteration: 5460
+Iteration: 5470
+Iteration: 5480
+Iteration: 5490
+Iteration: 5500
+Iteration: 5510
+Iteration: 5520
+Iteration: 5530
+Iteration: 5540
+Iteration: 5550
+Iteration: 5560
+Iteration: 5570
+Iteration: 5580
+Iteration: 5590
+Iteration: 5600
+Iteration: 5610
+Iteration: 5620
+Iteration: 5630
+Iteration: 5640
+Iteration: 5650
+Iteration: 5660
+Iteration: 5670
+Iteration: 5680
+Iteration: 5690
+Iteration: 5700
+Iteration: 5710
+Iteration: 5720
+Iteration: 5730
+Iteration: 5740
+Iteration: 5750
+Iteration: 5760
+Iteration: 5770
+Iteration: 5780
+Iteration: 5790
+Iteration: 5800
+Iteration: 5810
+Iteration: 5820
+Iteration: 5830
+Iteration: 5840
+Iteration: 5850
+Iteration: 5860
+Iteration: 5870
+Iteration: 5880
+Iteration: 5890
+Iteration: 5900
+Iteration: 5910
+Iteration: 5920
+Iteration: 5930
+Iteration: 5940
+Iteration: 5950
+Iteration: 5960
+Iteration: 5970
+Iteration: 5980
+Iteration: 5990
+Iteration: 6000
+Iteration: 6010
+Iteration: 6020
+Iteration: 6030
+Iteration: 6040
+Iteration: 6050
+Iteration: 6060
+Iteration: 6070
+Iteration: 6080
+Iteration: 6090
+Iteration: 6100
+Iteration: 6110
+Iteration: 6120
+Iteration: 6130
+Iteration: 6140
+Iteration: 6150
+Iteration: 6160
+Iteration: 6170
+Iteration: 6180
+Iteration: 6190
+Iteration: 6200
+Iteration: 6210
+Iteration: 6220
+Iteration: 6230
+Iteration: 6240
+Iteration: 6250
+Iteration: 6260
+Iteration: 6270
+Iteration: 6280
+Iteration: 6290
+Iteration: 6300
+Iteration: 6310
+Iteration: 6320
+Iteration: 6330
+Iteration: 6340
+Iteration: 6350
+Iteration: 6360
+Iteration: 6370
+Iteration: 6380
+Iteration: 6390
+Iteration: 6400
+Iteration: 6410
+Iteration: 6420
+Iteration: 6430
+Iteration: 6440
+Iteration: 6450
+Iteration: 6460
+Iteration: 6470
+Iteration: 6480
+Iteration: 6490
+Iteration: 6500
+Iteration: 6510
+Iteration: 6520
+Iteration: 6530
+Iteration: 6540
+Iteration: 6550
+Iteration: 6560
+Iteration: 6570
+Iteration: 6580
+Iteration: 6590
+Iteration: 6600
+Iteration: 6610
+Iteration: 6620
+Iteration: 6630
+Iteration: 6640
+Iteration: 6650
+Iteration: 6660
+Iteration: 6670
+Iteration: 6680
+Iteration: 6690
+Iteration: 6700
+Iteration: 6710
+Iteration: 6720
+Iteration: 6730
+Iteration: 6740
+Iteration: 6750
+Iteration: 6760
+Iteration: 6770
+Iteration: 6780
+Iteration: 6790
+Iteration: 6800
+Iteration: 6810
+Iteration: 6820
+Iteration: 6830
+Iteration: 6840
+Iteration: 6850
+Iteration: 6860
+Iteration: 6870
+Iteration: 6880
+Iteration: 6890
+Iteration: 6900
+Iteration: 6910
+Iteration: 6920
+Iteration: 6930
+Iteration: 6940
+Iteration: 6950
+Iteration: 6960
+Iteration: 6970
+Iteration: 6980
+Iteration: 6990
+Iteration: 7000
+Iteration: 7010
+Iteration: 7020
+Iteration: 7030
+Iteration: 7040
+Iteration: 7050
+Iteration: 7060
+Iteration: 7070
+Iteration: 7080
+Iteration: 7090
+Iteration: 7100
+Iteration: 7110
+Iteration: 7120
+Iteration: 7130
+Iteration: 7140
+Iteration: 7150
+Iteration: 7160
+Iteration: 7170
+Iteration: 7180
+Iteration: 7190
+Iteration: 7200
+Iteration: 7210
+Iteration: 7220
+Iteration: 7230
+Iteration: 7240
+Iteration: 7250
+Iteration: 7260
+Iteration: 7270
+Iteration: 7280
+Iteration: 7290
+Iteration: 7300
+Iteration: 7310
+Iteration: 7320
+Iteration: 7330
+Iteration: 7340
+Iteration: 7350
+Iteration: 7360
+Iteration: 7370
+Iteration: 7380
+Iteration: 7390
+Iteration: 7400
+Iteration: 7410
+Iteration: 7420
+Iteration: 7430
+Iteration: 7440
+Iteration: 7450
+Iteration: 7460
+Iteration: 7470
+Iteration: 7480
+Iteration: 7490
+Iteration: 7500
+Iteration: 7510
+Iteration: 7520
+Iteration: 7530
+Iteration: 7540
+Iteration: 7550
+Iteration: 7560
+Iteration: 7570
+Iteration: 7580
+Iteration: 7590
+Iteration: 7600
+Iteration: 7610
+Iteration: 7620
+Iteration: 7630
+Iteration: 7640
+Iteration: 7650
+Iteration: 7660
+Iteration: 7670
+Iteration: 7680
+Iteration: 7690
+Iteration: 7700
+Iteration: 7710
+Iteration: 7720
+Iteration: 7730
+Iteration: 7740
+Iteration: 7750
+Iteration: 7760
+Iteration: 7770
+Iteration: 7780
+Iteration: 7790
+Iteration: 7800
+Iteration: 7810
+Iteration: 7820
+Iteration: 7830
+Iteration: 7840
+Iteration: 7850
+Iteration: 7860
+Iteration: 7870
+Iteration: 7880
+Iteration: 7890
+Iteration: 7900
+Iteration: 7910
+Iteration: 7920
+Iteration: 7930
+Iteration: 7940
+Iteration: 7950
+Iteration: 7960
+Iteration: 7970
+Iteration: 7980
+Iteration: 7990
+Iteration: 8000
+Iteration: 8010
+Iteration: 8020
+Iteration: 8030
+Iteration: 8040
+Iteration: 8050
+Iteration: 8060
+Iteration: 8070
+Iteration: 8080
+Iteration: 8090
+Iteration: 8100
+Iteration: 8110
+Iteration: 8120
+Iteration: 8130
+Iteration: 8140
+Iteration: 8150
+Iteration: 8160
+Iteration: 8170
+Iteration: 8180
+Iteration: 8190
+Iteration: 8200
+Iteration: 8210
+Iteration: 8220
+Iteration: 8230
+Iteration: 8240
+Iteration: 8250
+Iteration: 8260
+Iteration: 8270
+Iteration: 8280
+Iteration: 8290
+Iteration: 8300
+Iteration: 8310
+Iteration: 8320
+Iteration: 8330
+Iteration: 8340
+Iteration: 8350
+Iteration: 8360
+Iteration: 8370
+Iteration: 8380
+Iteration: 8390
+Iteration: 8400
+Iteration: 8410
+Iteration: 8420
+Iteration: 8430
+Iteration: 8440
+Iteration: 8450
+Iteration: 8460
+Iteration: 8470
+Iteration: 8480
+Iteration: 8490
+Iteration: 8500
+Iteration: 8510
+Iteration: 8520
+Iteration: 8530
+Iteration: 8540
+Iteration: 8550
+Iteration: 8560
+Iteration: 8570
+Iteration: 8580
+Iteration: 8590
+Iteration: 8600
+Iteration: 8610
+Iteration: 8620
+Iteration: 8630
+Iteration: 8640
+Iteration: 8650
+Iteration: 8660
+Iteration: 8670
+Iteration: 8680
+Iteration: 8690
+Iteration: 8700
+Iteration: 8710
+Iteration: 8720
+Iteration: 8730
+Iteration: 8740
+Iteration: 8750
+Iteration: 8760
+Iteration: 8770
+Iteration: 8780
+Iteration: 8790
+Iteration: 8800
+Iteration: 8810
+Iteration: 8820
+Iteration: 8830
+Iteration: 8840
+Iteration: 8850
+Iteration: 8860
+Iteration: 8870
+Iteration: 8880
+Iteration: 8890
+Iteration: 8900
+Iteration: 8910
+Iteration: 8920
+Iteration: 8930
+Iteration: 8940
+Iteration: 8950
+Iteration: 8960
+Iteration: 8970
+Iteration: 8980
+Iteration: 8990
+Iteration: 9000
+Iteration: 9010
+Iteration: 9020
+Iteration: 9030
+Iteration: 9040
+Iteration: 9050
+Iteration: 9060
+Iteration: 9070
+Iteration: 9080
+Iteration: 9090
+Iteration: 9100
+Iteration: 9110
+Iteration: 9120
+Iteration: 9130
+Iteration: 9140
+Iteration: 9150
+Iteration: 9160
+Iteration: 9170
+Iteration: 9180
+Iteration: 9190
+Iteration: 9200
+Iteration: 9210
+Iteration: 9220
+Iteration: 9230
+Iteration: 9240
+Iteration: 9250
+Iteration: 9260
+Iteration: 9270
+Iteration: 9280
+Iteration: 9290
+Iteration: 9300
+Iteration: 9310
+Iteration: 9320
+Iteration: 9330
+Iteration: 9340
+Iteration: 9350
+Iteration: 9360
+Iteration: 9370
+Iteration: 9380
+Iteration: 9390
+Iteration: 9400
+Iteration: 9410
+Iteration: 9420
+Iteration: 9430
+Iteration: 9440
+Iteration: 9450
+Iteration: 9460
+Iteration: 9470
+Iteration: 9480
+Iteration: 9490
+Iteration: 9500
+Iteration: 9510
+Iteration: 9520
+Iteration: 9530
+Iteration: 9540
+Iteration: 9550
+Iteration: 9560
+Iteration: 9570
+Iteration: 9580
+Iteration: 9590
+Iteration: 9600
+Iteration: 9610
+Iteration: 9620
+Iteration: 9630
+Iteration: 9640
+Iteration: 9650
+Iteration: 9660
+Iteration: 9670
+Iteration: 9680
+Iteration: 9690
+Iteration: 9700
+Iteration: 9710
+Iteration: 9720
+Iteration: 9730
+Iteration: 9740
+Iteration: 9750
+Iteration: 9760
+Iteration: 9770
+Iteration: 9780
+Iteration: 9790
+Iteration: 9800
+Iteration: 9810
+Iteration: 9820
+Iteration: 9830
+Iteration: 9840
+Iteration: 9850
+Iteration: 9860
+Iteration: 9870
+Iteration: 9880
+Iteration: 9890
+Iteration: 9900
+Iteration: 9910
+Iteration: 9920
+Iteration: 9930
+Iteration: 9940
+Iteration: 9950
+Iteration: 9960
+Iteration: 9970
+Iteration: 9980
+Iteration: 9990
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Finishing simulation
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+
+
+
+Current (running energy) Energy Status
+===========================================================================
+
+Internal energy:
+Host stretch energy:                                            0.00000000
+Host UreyBradley energy:                                        0.00000000
+Host bend energy:                                               0.00000000
+Host inversion-bend energy:                                     0.00000000
+Host torsion energy:                                            0.00000000
+Host improper torsion energy:                                   0.00000000
+Host out-of-plane energy:                                       0.00000000
+Host stretch/stretch energy:                                    0.00000000
+Host bend/bend energy:                                          0.00000000
+Host stretch/bend energy:                                       0.00000000
+Host stretch/torsion energy:                                    0.00000000
+Host bend/torsion energy:                                       0.00000000
+
+Adsorbate stretch energy:                                       0.00000000
+Adsorbate UreyBradley energy:                                   0.00000000
+Adsorbate bend energy:                                          0.00000000
+Adsorbate inversion-bend energy:                                0.00000000
+Adsorbate torsion energy:                                       0.00000000
+Adsorbate improper torsion energy:                              0.00000000
+Adsorbate out-of-plane energy:                                  0.00000000
+Adsorbate stretch/stretch energy:                               0.00000000
+Adsorbate bend/bend energy:                                     0.00000000
+Adsorbate stretch/bend energy:                                  0.00000000
+Adsorbate stretch/torsion energy:                               0.00000000
+Adsorbate bend/torsion energy:                                  0.00000000
+Adsorbate intra VDW energy:                                     0.00000000
+Adsorbate intra charge-charge Coulomb energy:                   0.00000000
+Adsorbate intra charge-bonddipole Coulomb energy:               0.00000000
+Adsorbate intra bonddipole-bonddipole Coulomb energy:           0.00000000
+
+Cation stretch energy:                                          0.00000000
+Cation UreyBradley energy:                                      0.00000000
+Cation bend energy:                                             0.00000000
+Cation inversion-bend energy:                                   0.00000000
+Cation torsion energy:                                          0.00000000
+Cation improper torsion energy:                                 0.00000000
+Cation out-of-plane energy:                                     0.00000000
+Cation stretch/stretch energy:                                  0.00000000
+Cation bend/bend energy:                                        0.00000000
+Cation stretch/bend energy:                                     0.00000000
+Cation stretch/torsion energy:                                  0.00000000
+Cation bend/torsion energy:                                     0.00000000
+Cation intra VDW energy:                                        0.00000000
+Cation intra charge-charge Coulomb energy:                      0.00000000
+Cation intra charge-bonddipole Coulomb energy:                  0.00000000
+Cation intra bonddipole-bonddipole Coulomb energy:              0.00000000
+
+Host/Host energy:                                             0.00000000
+	Host/Host VDW energy:                                         0.00000000
+	Host/Host Coulomb energy:                                     0.00000000
+	Host/Host charge-charge Real energy:                          0.00000000
+	Host/Host charge-charge Fourier energy:                       0.00000000
+	Host/Host charge-bonddipole Real energy:                      0.00000000
+	Host/Host charge-bonddipole Fourier energy:                   0.00000000
+	Host/Host bondipole-bonddipole Real energy:                   0.00000000
+	Host/Host bondipole-bonddipole Fourier energy:                0.00000000
+
+Host/Adsorbate energy:                                        0.00000000
+	Host/Adsorbate VDW energy:                                    0.00000000
+	Host/Adsorbate Coulomb energy:                                0.00000000
+	Host/Adsorbate charge-charge Real energy:                     0.00000000
+	Host/Adsorbate charge-charge Fourier energy:                  0.00000000
+	Host/Adsorbate charge-bonddipole Real energy:                 0.00000000
+	Host/Adsorbate charge-bonddipole Fourier energy:              0.00000000
+	Host/Adsorbate bondipole-bonddipole Real energy:              0.00000000
+	Host/Adsorbate bondipole-bonddipole Fourier energy:           0.00000000
+
+Host/Cation energy:                                           0.00000000
+	Host/Cation VDW energy:                                       0.00000000
+	Host/Cation Coulomb energy:                                   0.00000000
+	Host/Cation charge-charge Real energy:                        0.00000000
+	Host/Cation charge-charge Fourier energy:                     0.00000000
+	Host/Cation charge-bonddipole Real energy:                    0.00000000
+	Host/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Host/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Host/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Adsorbate/Adsorbate energy:                                        0.00000000
+	Adsorbate/Adsorbate VDW energy:                                    0.00000000
+	Adsorbate/Adsorbate Coulomb energy:                                0.00000000
+	Adsorbate/Adsorbate charge-charge Real energy:                     0.00000000
+	Adsorbate/Adsorbate charge-charge Fourier energy:                  0.00000000
+	Adsorbate/Adsorbate charge-bonddipole Real energy:                 0.00000000
+	Adsorbate/Adsorbate charge-bonddipole Fourier energy:              0.00000000
+	Adsorbate/Adsorbate bondipole-bonddipole Real energy:              0.00000000
+	Adsorbate/Adsorbate bondipole-bonddipole Fourier energy:           0.00000000
+
+Adsorbate/Cation energy:                                           0.00000000
+	Adsorbate/Cation VDW energy:                                       0.00000000
+	Adsorbate/Cation Coulomb energy:                                   0.00000000
+	Adsorbate/Cation charge-charge Real energy:                        0.00000000
+	Adsorbate/Cation charge-charge Fourier energy:                     0.00000000
+	Adsorbate/Cation charge-bonddipole Real energy:                    0.00000000
+	Adsorbate/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Adsorbate/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Adsorbate/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Cation/Cation energy:                                           0.00000000
+	Cation/Cation VDW energy:                                       0.00000000
+	Cation/Cation Coulomb energy:                                   0.00000000
+	Cation/Cation charge-charge Real energy:                        0.00000000
+	Cation/Cation charge-charge Fourier energy:                     0.00000000
+	Cation/Cation charge-bonddipole Real energy:                    0.00000000
+	Cation/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Cation/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Cation/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Polarization energy:
+	Host polarization energy:                                     0.00000000
+	Adsorbate polarization energy:                                0.00000000
+	Cation polarization energy:                                   0.00000000
+	Host back-polarization energy:                                     0.00000000
+	Adsorbate back-polarization energy:                                0.00000000
+	Cation back-polarization energy:                                   0.00000000
+
+Tail-correction energy:                                       0.00000000
+
+Distance constraints energy:                                  0.00000000
+Angle constraints energy:                                     0.00000000
+Dihedral constraints energy:                                  0.00000000
+Inversion-bend constraints energy:                            0.00000000
+Out-of-plane distance constraints energy:                     0.00000000
+Exclusion constraints energy:                                 0.00000000
+
+===================================================================
+Total energy:     0.000000000000
+	Total Van der Waals: 0.000000
+	Total Coulomb: 0.000000
+
+	Total Polarization: 0.000000
+
+Monte-Carlo moves statistics
+===========================================================================
+
+Performance of the small-MC scheme
+==================================
+
+
+
+Translation move was OFF for all components
+
+Random translation move was OFF for all components
+
+Rotation move was OFF for all components
+
+Random rotation move was OFF for all components
+
+Swap addition move was OFF for all components
+
+Swap deletion move was OFF for all components
+
+Reinsertion move was OFF for all components
+
+Reinsertion-in-plane move was OFF for all components
+
+Reinsertion-in-place move was OFF for all components
+
+Partial reinsertion move was OFF for all components
+
+Identity change move was OFF for all components
+
+Parallel tempering move was OFF
+
+Hyper parallel tempering move was OFF
+
+Parallel mol-fraction move was OFF
+
+Chiral inversion move was OFF
+
+Volume move was OFF
+
+Box shape change move was OFF
+
+Framework change move was OFF
+
+Framework shift move was OFF
+
+Hybrid MC/MD move in the NVE-ensemble was OFF
+
+Hybrid MC/MD in the NPH-ensemble move was OFF
+
+Hybrid MC/MD in the NPH-ensemble (Parrinello-Rahman) move was OFF
+
+Gibbs volume change move was OFF
+
+Gibbs swap move was OFF for all components
+
+Gibbs identity change move was OFF for all components
+
+CFCMC swap lambda move was OFF for all components
+
+CB/CFCMC swap lambda move was OFF for all components
+
+CFCMC Gibbs lambda move was OFF for all components
+
+CB/CFCMC Gibbs lambda move was OFF for all components
+
+No reactions present, RXMC is OFF
+
+Exchange fractional-particle move was OFF for all components
+
+CFCMC Gibbs Lambda-change move was OFF for all components
+
+CFCMC Gibbs Swap-Fractional-Molecule-To-Other-Box move was OFF for all components
+
+CFCMC Gibbs Swap-Fractional-Molecule-To-Other-Box move was OFF for all components
+
+CFCMC swap lambda move was OFF for all components
+
+Gibbs Widom move was OFF for all components
+
+
+
+Total CPU timings:
+===========================================
+initialization:                     0 [s]
+equilibration:                      0 [s]
+production run:                     0 [s]
+total time:                         0 [s]
+
+Production run CPU timings of the MC moves:
+===========================================
+
+Total all components:
+	translation:                                         0 [s]
+	random translation:                                  0 [s]
+	rotation:                                            0 [s]
+	random rotation:                                     0 [s]
+	partial reinsertion:                                 0 [s]
+	reinsertion:                                         0 [s]
+	reinsertion in-place:                                0 [s]
+	reinsertion in-plane:                                0 [s]
+	identity switch:                                     0 [s]
+	swap (insertion):                                    0 [s]
+	swap (deletion):                                     0 [s]
+	swap lambda (CFMC):                                  0 [s]
+	swap lambda (CB/CFMC):                               0 [s]
+	Widom:                                               0 [s]
+	CF-Widom:                                            0 [s]
+	Gibbs Widom:                                         0 [s]
+	surface area:                                        0 [s]
+	Gibbs particle transform:                            0 [s]
+	Gibbs particle transform (CFMC):                     0 [s]
+	Gibbs particle transform (CB/CFMC):                  0 [s]
+	Gibbs identity change:                               0 [s]
+	Exchange fract./int. particle:                       0 [s]
+	Swap Gibbs-fractional molecules:                     0 [s]
+	Change Gibs-lambda value:                            0 [s]
+	Convert Gibbs fract. to integer:                     0 [s]
+
+System moves:
+	parallel tempering:                             0 [s]
+	hyper parallel tempering:                       0 [s]
+	mol-fraction replica-exchange:                  0 [s]
+	chiral inversion:                               0 [s]
+	hybrid MC/MD (NVE):                             0 [s]
+	hybrid MC/MD (NPH):                             0 [s]
+	hybrid MC/MD (NPHPR):                           0 [s]
+	volume change:                                  0 [s]
+	box change:                                     0 [s]
+	Gibbs volume change:                            0 [s]
+	framework change:                               0 [s]
+	framework shift:                                0 [s]
+	reaction MC move:                               0 [s]
+
+Production run CPU timings of the MC moves summed over all systems and components:
+==================================================================================
+
+Particles moves:
+	translation:                                         0 [s]
+	random translation:                                  0 [s]
+	rotation:                                            0 [s]
+	random rotation:                                     0 [s]
+	partial reinsertion:                                 0 [s]
+	reinsertion:                                         0 [s]
+	reinsertion in-place:                                0 [s]
+	reinsertion in-plane:                                0 [s]
+	identity switch:                                     0 [s]
+	swap (insertion):                                    0 [s]
+	swap (deletion):                                     0 [s]
+	swap lambda (CFMC):                                  0 [s]
+	swap lambda (CB/CFMC):                               0 [s]
+	Widom:                                               0 [s]
+	CF-Widom:                                            0 [s]
+	Gibbs Widom:                                         0 [s]
+	surface area:                                        0 [s]
+	Gibbs particle transform:                            0 [s]
+	Gibbs particle transform (CFMC):                     0 [s]
+	Gibbs particle transform (CB/CFMC):                  0 [s]
+	Gibbs indentity change:                              0 [s]
+	Exchange frac./int. particle:                        0 [s]
+	Swap Gibbs-fractional molecules:                     0 [s]
+	Change Gibs-lambda value:                            0 [s]
+	Convert Gibbs fract. to integer:                     0 [s]
+
+System moves:
+	parallel tempering:                             0 [s]
+	hyper parallel tempering:                       0 [s]
+	mol-fraction replica-exchange:                  0 [s]
+	chiral inversion:                               0 [s]
+	hybrid MC/MD (NVE):                             0 [s]
+	hybrid MC/MD (NPH):                             0 [s]
+	hybrid MC/MD (NPHPR):                           0 [s]
+	volume change:                                  0 [s]
+	box change:                                     0 [s]
+	Gibbs volume change:                            0 [s]
+	framework change:                               0 [s]
+	framework shift:                                0 [s]
+	reaction MC move:                               0 [s]
+
+
+
+
+
+Current (full final energy) Energy Status
+===========================================================================
+
+Internal energy:
+Host stretch energy:                                            0.00000000
+Host UreyBradley energy:                                        0.00000000
+Host bend energy:                                               0.00000000
+Host inversion-bend energy:                                     0.00000000
+Host torsion energy:                                            0.00000000
+Host improper torsion energy:                                   0.00000000
+Host out-of-plane energy:                                       0.00000000
+Host stretch/stretch energy:                                    0.00000000
+Host bend/bend energy:                                          0.00000000
+Host stretch/bend energy:                                       0.00000000
+Host stretch/torsion energy:                                    0.00000000
+Host bend/torsion energy:                                       0.00000000
+
+Adsorbate stretch energy:                                       0.00000000
+Adsorbate UreyBradley energy:                                   0.00000000
+Adsorbate bend energy:                                          0.00000000
+Adsorbate inversion-bend energy:                                0.00000000
+Adsorbate torsion energy:                                       0.00000000
+Adsorbate improper torsion energy:                              0.00000000
+Adsorbate out-of-plane energy:                                  0.00000000
+Adsorbate stretch/stretch energy:                               0.00000000
+Adsorbate bend/bend energy:                                     0.00000000
+Adsorbate stretch/bend energy:                                  0.00000000
+Adsorbate stretch/torsion energy:                               0.00000000
+Adsorbate bend/torsion energy:                                  0.00000000
+Adsorbate intra VDW energy:                                     0.00000000
+Adsorbate intra charge-charge Coulomb energy:                   0.00000000
+Adsorbate intra charge-bonddipole Coulomb energy:               0.00000000
+Adsorbate intra bonddipole-bonddipole Coulomb energy:           0.00000000
+
+Cation stretch energy:                                          0.00000000
+Cation UreyBradley energy:                                      0.00000000
+Cation bend energy:                                             0.00000000
+Cation inversion-bend energy:                                   0.00000000
+Cation torsion energy:                                          0.00000000
+Cation improper torsion energy:                                 0.00000000
+Cation out-of-plane energy:                                     0.00000000
+Cation stretch/stretch energy:                                  0.00000000
+Cation bend/bend energy:                                        0.00000000
+Cation stretch/bend energy:                                     0.00000000
+Cation stretch/torsion energy:                                  0.00000000
+Cation bend/torsion energy:                                     0.00000000
+Cation intra VDW energy:                                        0.00000000
+Cation intra charge-charge Coulomb energy:                      0.00000000
+Cation intra charge-bonddipole Coulomb energy:                  0.00000000
+Cation intra bonddipole-bonddipole Coulomb energy:              0.00000000
+
+Host/Host energy:                                             0.00000000
+	Host/Host VDW energy:                                         0.00000000
+	Host/Host Coulomb energy:                                     0.00000000
+	Host/Host charge-charge Real energy:                          0.00000000
+	Host/Host charge-charge Fourier energy:                       0.00000000
+	Host/Host charge-bonddipole Real energy:                      0.00000000
+	Host/Host charge-bonddipole Fourier energy:                   0.00000000
+	Host/Host bondipole-bonddipole Real energy:                   0.00000000
+	Host/Host bondipole-bonddipole Fourier energy:                0.00000000
+
+Host/Adsorbate energy:                                        0.00000000
+	Host/Adsorbate VDW energy:                                    0.00000000
+	Host/Adsorbate Coulomb energy:                                0.00000000
+	Host/Adsorbate charge-charge Real energy:                     0.00000000
+	Host/Adsorbate charge-charge Fourier energy:                  0.00000000
+	Host/Adsorbate charge-bonddipole Real energy:                 0.00000000
+	Host/Adsorbate charge-bonddipole Fourier energy:              0.00000000
+	Host/Adsorbate bondipole-bonddipole Real energy:              0.00000000
+	Host/Adsorbate bondipole-bonddipole Fourier energy:           0.00000000
+
+Host/Cation energy:                                           0.00000000
+	Host/Cation VDW energy:                                       0.00000000
+	Host/Cation Coulomb energy:                                   0.00000000
+	Host/Cation charge-charge Real energy:                        0.00000000
+	Host/Cation charge-charge Fourier energy:                     0.00000000
+	Host/Cation charge-bonddipole Real energy:                    0.00000000
+	Host/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Host/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Host/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Adsorbate/Adsorbate energy:                                        0.00000000
+	Adsorbate/Adsorbate VDW energy:                                    0.00000000
+	Adsorbate/Adsorbate Coulomb energy:                                0.00000000
+	Adsorbate/Adsorbate charge-charge Real energy:                     0.00000000
+	Adsorbate/Adsorbate charge-charge Fourier energy:                  0.00000000
+	Adsorbate/Adsorbate charge-bonddipole Real energy:                 0.00000000
+	Adsorbate/Adsorbate charge-bonddipole Fourier energy:              0.00000000
+	Adsorbate/Adsorbate bondipole-bonddipole Real energy:              0.00000000
+	Adsorbate/Adsorbate bondipole-bonddipole Fourier energy:           0.00000000
+
+Adsorbate/Cation energy:                                           0.00000000
+	Adsorbate/Cation VDW energy:                                       0.00000000
+	Adsorbate/Cation Coulomb energy:                                   0.00000000
+	Adsorbate/Cation charge-charge Real energy:                        0.00000000
+	Adsorbate/Cation charge-charge Fourier energy:                     0.00000000
+	Adsorbate/Cation charge-bonddipole Real energy:                    0.00000000
+	Adsorbate/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Adsorbate/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Adsorbate/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Cation/Cation energy:                                           0.00000000
+	Cation/Cation VDW energy:                                       0.00000000
+	Cation/Cation Coulomb energy:                                   0.00000000
+	Cation/Cation charge-charge Real energy:                        0.00000000
+	Cation/Cation charge-charge Fourier energy:                     0.00000000
+	Cation/Cation charge-bonddipole Real energy:                    0.00000000
+	Cation/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Cation/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Cation/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Polarization energy:
+	Host polarization energy:                                     0.00000000
+	Adsorbate polarization energy:                                0.00000000
+	Cation polarization energy:                                   0.00000000
+	Host back-polarization energy:                                     0.00000000
+	Adsorbate back-polarization energy:                                0.00000000
+	Cation back-polarization energy:                                   0.00000000
+
+Tail-correction energy:                                       0.00000000
+
+Distance constraints energy:                                  0.00000000
+Angle constraints energy:                                     0.00000000
+Dihedral constraints energy:                                  0.00000000
+Inversion-bend constraints energy:                            0.00000000
+Out-of-plane distance constraints energy:                     0.00000000
+Exclusion constraints energy:                                 0.00000000
+
+===================================================================
+Total energy:     0.000000000000
+	Total Van der Waals: 0.000000
+	Total Coulomb: 0.000000
+
+	Total Polarization: 0.000000
+
+
+
+Energy-drift status
+===========================================================================
+
+Internal energy:
+Host stretch energy-drift:                                           0
+Host UreyBradley energy-drift:                                       0
+Host bend energy-drift:                                              0
+Host inversion-bend energy-drift:                                    0
+Host torsion energy-drift:                                           0
+Host torsion improper energy-drift:                                  0
+Host out-of-plane energy-drift:                                      0
+Host stretch/stretch energy-drift:                                   0
+Host stretch/bend energy-drift:                                      0
+Host bend/bend energy-drift:                                         0
+Host stretch/torsion energy-drift:                                   0
+Host bend/torsion energy-drift:                                      0
+
+Adsorbate stretch energy-drift:                                      0
+Adsorbate UreyBradley energy-drift:                                  0
+Adsorbate bend energy-drift:                                         0
+Adsorbate inversion-bend energy-drift:                               0
+Adsorbate torsion energy-drift:                                      0
+Adsorbate improper torsion energy-drift:                             0
+Adsorbate out-of-plane energy-drift:                                 0
+Adsorbate stretch/stretch energy-drift:                              0
+Adsorbate stretch/bend energy-drift:                                 0
+Adsorbate bend/bend energy-drift:                                    0
+Adsorbate stretch/torsion energy-drift:                              0
+Adsorbate bend/torsion energy-drift:                                 0
+Adsorbate intra VDW energy-drift:                                    0
+Adsorbate intra charge-charge Coulomb energy-drift:                  0
+Adsorbate intra charge-bonddipole Coulomb energy-drift:              0
+Adsorbate intra bonddipole-bonddipole Coulomb energy-drift:          0
+
+Cation stretch energy-drift:                                         0
+Cation UreyBradley energy-drift:                                     0
+Cation bend energy-drift:                                            0
+Cation inversion-bend energy-drift:                                  0
+Cation torsion energy-drift:                                         0
+Cation improper torsion energy-drift:                                0
+Cation out-of-plane energy-drift:                                    0
+Cation stretch/stretch energy-drift:                                 0
+Cation stretch/bend energy-drift:                                    0
+Cation bend/bend energy-drift:                                       0
+Cation stretch/torsion energy-drift:                                 0
+Cation bend/torsion energy-drift:                                    0
+Cation intra VDW energy-drift:                                       0
+Cation intra Coulomb charge-charge energy-drift:                     0
+Cation intra Coulomb charge-bonddipole energy-drift:                 0
+Cation intra Coulomb bonddipole-bonddipole energy-drift:             0
+
+Host/Host energy-drift:                                              0
+	Host/Host VDW energy-drift:                                        0
+	Host/Host Coulomb energy-drift:                                    0
+		Host/Host Real charge-charge energy-drift:                       0
+		Host/Host Fourier charge-charge energy-drift:                    0
+		Host/Host Real charge-bonddipole energy-drift:                   0
+		Host/Host Fourier charge-bonddipole energy-drift:                0
+		Host/Host Real bonddipole-bonddipole energy-drift:               0
+		Host/Host Fourier bonddipole-bonddipole energy-drift:            0
+Host/Adsorbate energy-drift:                                         0
+	Host/Adsorbate VDW energy-drift:                                   0
+	Host/Adsorbate Coulomb energy-drift:                               0
+		Host/Adsorbate Real charge-charge energy-drift:                  0
+		Host/Adsorbate Fourier charge-charge energy-drift:               0
+		Host/Adsorbate Real charge-bonddipole energy-drift:              0
+		Host/Adsorbate Fourier charge-bonddipole energy-drift:           0
+		Host/Adsorbate Real bonddipole-bonddipole energy-drift:          0
+		Host/Adsorbate Fourier bonddipole-bonddipole energy-drift:       0
+Host/Cation energy-drift:                                            0
+	Host/Cation VDW energy-drift:                                      0
+	Host/Cation Coulomb energy-drift:                                  0
+		Host/Cation Real charge-charge energy-drift:                     0
+		Host/Cation Fourier charge-charge energy-drift:                  0
+		Host/Cation Real charge-bonddipole energy-drift:                 0
+		Host/Cation Fourier charge-bonddipole energy-drift:              0
+		Host/Cation Real bonddipole-bonddipole energy-drift:             0
+		Host/Cation Fourier bonddipole-bonddipole energy-drift:          0
+Adsorbate/Adsorbate energy-drift:                                     0
+	Adsorbate/Adsorbate VDW energy-drift:                               0
+	Adsorbate/Adsorbate Coulomb energy-drift:                           0
+		Adsorbate/Adsorbate Real charge-charge energy-drift:              0
+		Adsorbate/Adsorbate Fourier charge-charge energy-drift:           0
+		Adsorbate/Adsorbate Real charge-bonddipole energy-drift:          0
+		Adsorbate/Adsorbate Fourier charge-bonddipole energy-drift:       0
+		Adsorbate/Adsorbate Real bonddipole-bonddipole energy-drift:      0
+		Adsorbate/Adsorbate Fourier bonddipole-bonddipole energy-drift:   0
+Cation/Cation energy-drift:                                           0
+	Cation/Cation VDW energy-drift:                                     0
+	Cation/Cation Coulomb energy-drift:                                 0
+		Cation/Cation Real charge-charge energy-drift:                    0
+		Cation/Cation Fourier charge-charge energy-drift:                 0
+		Cation/Cation Real charge-bonddipole energy-drift:                0
+		Cation/Cation Fourier charge-bonddipole energy-drift:             0
+		Cation/Cation Real bonddipole-bonddipole energy-drift:            0
+		Cation/Cation Fourier bonddipole-bonddipole energy-drift:         0
+Adsorbate/Cation energy-drift:                                        0
+	Adsorbate/Cation VDW energy-drift:                                  0
+	Adsorbate/Cation Coulomb energy-drift:                              0
+		Adsorbate/Cation Real charge-charge energy-drift:                 0
+		Adsorbate/Cation Fourier charge-charge energy-drift:              0
+		Adsorbate/Cation Real charge-bonddipole energy-drift:             0
+		Adsorbate/Cation Fourier charge-bonddipole energy-drift:          0
+		Adsorbate/Cation Real bonddipole-bonddipole energy-drift:         0
+		Adsorbate/Cation Fourier bonddipole-bonddipole energy-drift:      0
+
+Polarization energy-drift:
+	Host polarization energy-drift:                0
+	Adsorbate polarization energy-drift:           0
+	Cation polarization energy-drift:              0
+	Host back-polarization energy-drift:                0
+	Adsorbate back-polarization energy-drift:           0
+	Cation back-polarization energy-drift:              0
+
+Tail-correction energy-drift:                  0
+
+Distance constraints energy-drift:                  0
+Angle constraints energy-drift:                     0
+Dihedral constraints energy-drift:                  0
+Inversion-bend constraints energy-drift:                    0
+Out-of-plane distance constraints energy-drift:                    0
+Exclusion constraints energy-drift:                 0
+
+===================================================================
+Total energy-drift: 0
+
+
+
+
+
+Average properties of the system[0]:
+========================================================================
+
+Average temperature:
+====================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+
+Average Volume:
+=================
+	Block[ 0]            0.00000 [A^3]
+	Block[ 1]            0.00000 [A^3]
+	Block[ 2]            0.00000 [A^3]
+	Block[ 3]            0.00000 [A^3]
+	Block[ 4]            0.00000 [A^3]
+	------------------------------------------------------------------------------
+	Average              0.00000 [A^3] +/-            0.00000 [A^3]
+
+Average Box-lengths:
+====================
+	Block[ 0]            0.00000 [A^3]
+	Block[ 1]            0.00000 [A^3]
+	Block[ 2]            0.00000 [A^3]
+	Block[ 3]            0.00000 [A^3]
+	Block[ 4]            0.00000 [A^3]
+	------------------------------------------------------------------------------
+	Average Box.ax             0.00000 [A^3] +/-            0.00000 [A^3]
+
+	Block[ 0]            0.00000 [A^3]
+	Block[ 1]            0.00000 [A^3]
+	Block[ 2]            0.00000 [A^3]
+	Block[ 3]            0.00000 [A^3]
+	Block[ 4]            0.00000 [A^3]
+	------------------------------------------------------------------------------
+	Average Box.by             0.00000 [A^3] +/-            0.00000 [A^3]
+
+	Block[ 0]            0.00000 [A^3]
+	Block[ 1]            0.00000 [A^3]
+	Block[ 2]            0.00000 [A^3]
+	Block[ 3]            0.00000 [A^3]
+	Block[ 4]            0.00000 [A^3]
+	------------------------------------------------------------------------------
+	Average Box.cz             0.00000 [A^3] +/-            0.00000 [A^3]
+
+	Block[ 0]            0.00000 [A^3]
+	Block[ 1]            0.00000 [A^3]
+	Block[ 2]            0.00000 [A^3]
+	Block[ 3]            0.00000 [A^3]
+	Block[ 4]            0.00000 [A^3]
+	------------------------------------------------------------------------------
+	Average alpha angle             0.00000 [degrees] +/-            0.00000 [degrees]
+
+	Block[ 0]            0.00000 [A^3]
+	Block[ 1]            0.00000 [A^3]
+	Block[ 2]            0.00000 [A^3]
+	Block[ 3]            0.00000 [A^3]
+	Block[ 4]            0.00000 [A^3]
+	------------------------------------------------------------------------------
+	Average beta angle             0.00000 [degrees] +/-            0.00000 [degrees]
+
+	Block[ 0]            0.00000 [A^3]
+	Block[ 1]            0.00000 [A^3]
+	Block[ 2]            0.00000 [A^3]
+	Block[ 3]            0.00000 [A^3]
+	Block[ 4]            0.00000 [A^3]
+	------------------------------------------------------------------------------
+	Average gamma angle             0.00000 [degrees] +/-            0.00000 [degrees]
+
+
+Average Surface Area:
+=====================
+
+Average density:
+=================
+	Block[ 0]            0.00000 [kg/m^3]
+	Block[ 1]            0.00000 [kg/m^3]
+	Block[ 2]            0.00000 [kg/m^3]
+	Block[ 3]            0.00000 [kg/m^3]
+	Block[ 4]            0.00000 [kg/m^3]
+	------------------------------------------------------------------------------
+	Average              0.00000 [kg/m^3] +/-            0.00000 [kg/m^3]
+
+
+Average compressibility Z:
+=========================
+	Block[ 0]            0.00000 [-]
+	Block[ 1]            0.00000 [-]
+	Block[ 2]            0.00000 [-]
+	Block[ 3]            0.00000 [-]
+	Block[ 4]            0.00000 [-]
+	------------------------------------------------------------------------------
+	Average              0.00000 [-] +/-            0.00000 [-]
+
+Average Heat Capacity (MC-NPT-ensemble): [1/(kB T^2)]*[<H^2>-<H>^2]
+===================================================================
+	Block[ 0] 0.000000 [J/mol/K]
+	Block[ 1] 0.000000 [J/mol/K]
+	Block[ 2] 0.000000 [J/mol/K]
+	Block[ 3] 0.000000 [J/mol/K]
+	Block[ 4] 0.000000 [J/mol/K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [J/mol/K] +/-            0.00000 [J/mol/K]
+	Average              0.00000 [cal/mol/K] +/-            0.00000 [cal/mol/K]
+
+Enthalpy of adsorption:
+=======================
+
+
+derivative of the chemical potential with respect to density (constant T,V):
+============================================================================
+	Block[ 0] 0.00000            [-]
+	Block[ 1] 0.00000            [-]
+	Block[ 2] 0.00000            [-]
+	Block[ 3] 0.00000            [-]
+	Block[ 4] 0.00000            [-]
+	------------------------------------------------------------------------------
+	Average              0.00000 +/-           0.000000 [-]
+
+
+
+
+
+Average energies of the system[0]:
+========================================================================
+
+Average Host Bond stretch energy:
+=================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host UreyBradley stretch energy:
+==============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host Bend angle energy:
+===============================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host Bend angle inversion energy:
+=========================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host Torsion energy:
+============================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host Improper Torsion energy:
+=====================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host Bond-Bond cross term energy:
+===============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host Bend-Bend cross term energy:
+=========================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host Bond-Bend cross term energy:
+============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host Bond-Torsion cross term energy:
+============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host Bend-Torsion cross term energy:
+============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Bond stretch energy:
+====================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate UreyBradley stretch energy:
+==============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Bend angle energy:
+====================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Bend angle inversion energy:
+==============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Torsion energy:
+=================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Improper Torsion energy:
+==========================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Bond-Bond cross term energy:
+====================================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Bend-Bend cross term energy:
+==============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Bond-Bend cross term energy:
+=================================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Bond-Torsion cross term energy:
+=================================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Bend-Torsion cross term energy:
+=================================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Intra Van der Waals energy:
+=============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Intra charge-charge Coulomb energy:
+=======================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Intra charge-bonddipole Coulomb energy:
+=======================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Adsorbate Intra bonddipole-bonddipole Coulomb energy:
+=======================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Bond stretch energy:
+=================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation UreyBradley stretch energy:
+==========================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Bend angle energy:
+=================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Bend angle inversion energy:
+===========================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Torsion energy:
+==============================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Improper Torsion energy:
+=======================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Bond-Bond cross term energy:
+=================================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Bend-Bend cross term energy:
+===========================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Bond-Bend cross term energy:
+==============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Bond-Torsion cross term energy:
+==============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Bend-Torsion cross term energy:
+==============================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Intra Van der Waals energy:
+==========================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Intra charge-charge Coulomb energy:
+====================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Intra charge-bonddipole Coulomb energy:
+====================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Cation Intra bonddipole-bonddipole Coulomb energy:
+====================================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Average Host-Host energy:
+=========================
+	Block[ 0] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 1] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 2] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 3] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 4] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	------------------------------------------------------------------------------
+	Average   0.00000            Van der Waals: 0.000000           Coulomb: 0.00000            [K]
+	      +/- 0.00000                       +/- 0.000000                +/- 0.00000            [K]
+
+Average Adsorbate-Adsorbate energy:
+===================================
+	Block[ 0] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 1] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 2] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 3] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 4] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	------------------------------------------------------------------------------
+	Average   0.00000            Van der Waals: 0.000000           Coulomb: 0.00000            [K]
+	      +/- 0.00000                       +/- 0.000000                +/- 0.00000            [K]
+
+Average Cation-Cation energy:
+=============================
+	Block[ 0] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 1] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 2] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 3] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 4] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	------------------------------------------------------------------------------
+	Average   0.00000            Van der Waals: 0.000000           Coulomb: 0.00000            [K]
+	      +/- 0.00000                       +/- 0.000000                +/- 0.00000            [K]
+
+Average Host-Adsorbate energy:
+==============================
+	Block[ 0] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 1] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 2] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 3] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 4] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	------------------------------------------------------------------------------
+	Average   0.00000            Van der Waals: 0.000000           Coulomb: 0.00000            [K]
+	      +/- 0.00000                       +/- 0.000000                +/- 0.00000            [K]
+
+Average Host-Cation energy:
+===========================
+	Block[ 0] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 1] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 2] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 3] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 4] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	------------------------------------------------------------------------------
+	Average   0.00000            Van der Waals: 0.000000           Coulomb: 0.00000            [K]
+	      +/- 0.00000                       +/- 0.000000                +/- 0.00000            [K]
+
+Average Adsorbate-Cation energy:
+================================
+	Block[ 0] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 1] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 2] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 3] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	Block[ 4] 0.00000            Van der Waals: 0.00000            Coulomb: 0.00000            [K]
+	------------------------------------------------------------------------------
+	Average   0.00000            Van der Waals: 0.000000           Coulomb: 0.00000            [K]
+	      +/- 0.00000                       +/- 0.000000                +/- 0.00000            [K]
+
+Host polarization energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Adsorbate polarization energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Cation polarization energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Host back-polarization energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Adsorbate back-polarization energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Cation back-polarization energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Tail-correction energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Distance-constraints energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Angle-constraints energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Dihedral-constraints energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Inversion-bend constraints energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Out-of-plane-distance constraints energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Exclusion-constraints energy:
+=======================
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Total energy:
+=============
+	Block[ 0]            0.00000 [K]
+	Block[ 1]            0.00000 [K]
+	Block[ 2]            0.00000 [K]
+	Block[ 3]            0.00000 [K]
+	Block[ 4]            0.00000 [K]
+	------------------------------------------------------------------------------
+	Average              0.00000 [K] +/-            0.00000 [K]
+
+Number of molecules:
+====================
+
+
+Average Widom Rosenbluth factor:
+================================
+
+Average Widom chemical potential:
+=================================
+
+Average Widom Ideal-gas contribution:
+=====================================
+
+Average Widom excess contribution:
+==================================
+
+Average Gibbs Widom Rosenbluth factor:
+======================================
+
+Average Gibbs Widom chemical potential:
+=======================================
+
+Average Gibbs Widom Ideal-gas contribution:
+===========================================
+
+Average Gibbs Widom excess contribution:
+===========================================
+
+Average Henry coefficient:
+==========================
+
+Average adsorption energy <U_gh>_1-<U_h>_0 obtained from Widom-insertion:
+(Note: the total heat of adsorption is dH=<U_gh>_1-<U_h>_0 - <U_g> - RT)
+=========================================================================
+
+Simulation finished,  0 warnings
+
+
+Mon Jul  4 13:02:18 2022
+Simulation finished on Monday, July 04.
+The end time was 01:02 PM.
+

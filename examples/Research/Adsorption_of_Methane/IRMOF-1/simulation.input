@@ -1,0 +1,33 @@
+SimulationType                MonteCarlo
+NumberOfCycles                25000
+NumberOfInitializationCycles  15000
+PrintEvery                    1000
+
+Forcefield                    ExampleMOFsForceField
+RemoveAtomNumberCodeFromLabel yes
+
+Framework 0
+FrameworkName IRMOF-1
+UnitCells 1 1 1
+HeliumVoidFraction 0.81
+ExternalTemperature 300.0
+ExternalPressure 6000000.0 
+
+ComputeNumberOfMoleculesHistogram yes
+WriteNumberOfMoleculesHistogramEvery 5000
+NumberOfMoleculesHistogramSize 1100
+NumberOfMoleculesRange 80
+
+ComputeEnergyHistogram yes
+WriteEnergyHistogramEvery 5000
+EnergyHistogramSize 400
+EnergyHistogramLowerLimit -110000
+EnergyHistogramUpperLimit -20000
+
+Component 0 MoleculeName             methane
+            MoleculeDefinition       ExampleDefinitions
+            TranslationProbability   0.5
+            ReinsertionProbability   0.5
+            SwapProbability          1.0
+            CreateNumberOfMolecules  0
+

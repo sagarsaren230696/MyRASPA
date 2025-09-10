@@ -1,0 +1,17 @@
+# general rule for shifted vs truncated
+shifted
+# general rule tailcorrections
+no
+# number of defined interactions
+8
+# type interaction, parameters.    IMPORTANT: define shortest matches first, so that more specific ones overwrites these
+C_             lennard-jones    28   3.4      // https://pubs.acs.org/doi/10.1021/acs.langmuir.1c02372.
+Ow             lennard-jones   80.5     3.12          // S.W. Rick, J. Chem. Phys. 2004, 120 (13), 6085-6093.
+Lw             none                                      // idem
+Hw             none                                      // idem
+O_o2           lennard-jones    53.023    3.045        // A. Martin-Calvo et al. , Phys. Chem. Chem. Phys. 2011, 13, 11165-11174.
+O_com          none                                    //
+N_n2           lennard-jones    38.298    3.306        // A. Martin-Calvo et al. , Phys. Chem. Chem. Phys. 2011, 13, 11165-11174.
+N_com          none                                    // idem
+# general mixing rule for Lennard-Jones
+Lorentz-Berthelot

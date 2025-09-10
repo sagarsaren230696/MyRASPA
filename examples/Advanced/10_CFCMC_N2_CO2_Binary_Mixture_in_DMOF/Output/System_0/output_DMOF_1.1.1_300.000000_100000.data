@@ -1,0 +1,1898 @@
+Compiler and run-time data
+===========================================================================
+RASPA 2.0.47
+Compiled as a 64-bits application
+Compiler: gcc 9.4.0
+Compile Date = Dec  4 2022, Compile Time = 22:51:14
+
+Thu Jul 10 01:15:32 2025
+Simulation started on Thursday, July 10.
+The start time was 01:15 AM.
+
+Hostname:    LAPTOP-SAGAR
+OS type:     Linux on x86_64
+OS release:  6.6.87.2-microsoft-standard-WSL2
+OS version:  #1 SMP PREEMPT_DYNAMIC Thu Jun  5 18:30:46 UTC 2025
+
+Simulation
+===========================================================================
+Dimensions: 3
+Random number seed: 1752077732
+RASPA directory set to: /home/ssaren/RASPA/simulations/
+String appended to output-files: 
+Number of cycles: 250000
+Number of initializing cycles: 0
+Number of equilibration cycles: 50000
+Print every: 5000
+Rectangular boundary condition applied
+Timestep: 0.000500
+	Degrees of freedom:                        10
+	Translational Degrees of freedom:          6
+	Rotational Degrees of freedom:             4
+	Degrees of freedom Framework:              0
+
+
+Mutual consistent basic set of units:
+======================================
+Unit of temperature: Kelvin
+Unit of length:      1e-10 [m]
+Unit of time:        1e-12 [s]
+Unit of mass:        1.66054e-27 [kg]
+Unit of charge:      1.60218e-19 [C/particle]
+
+Derived units and their conversion factors:
+===========================================
+Unit of energy:              1.66054e-23 [J]
+Unit of force:               1.66054e-13 [N]
+Unit of pressure:            1.66054e+07 [Pa]
+Unit of velocity:            100 [m/s]
+Unit of acceleration:        1e-08 [m^2/s]
+Unit of diffusion:           1e-08 [m^2/s]
+Unit of dipole moment:       1.60218e-29 [C.m]
+Unit of electric potential:  0.000103643 [V]
+Unit of electric field:      1.03643e+06 [V]
+Unit of polarizability:      1.54587e-35 [-]
+Unit of Coulomb potential:   167101.0800066561  [K]
+Unit of dielectric constant: 0.0000154587       [s^2 C^2/(kg m^3)]
+Unit of wave vectors:        5.3088374589       [cm^1]
+Boltzmann constant:          0.8314464919       [-]
+
+Internal conversion factors:
+===========================================
+Energy to Kelvin:                                    1.2027242847
+FH correction factor                                 2.0211930949
+Heat capacity conversion factor:                    10.0000088723
+From Debye to internal units:                        4.8032067991
+Isothermal compressibility conversion factor:        0.0000000602
+
+Energy conversion factors:
+===========================================
+From mdyne/A to kcal/mol/A^2:           143.933
+From mdyne/A to kj/mol/A^2:             602.214
+From mdyne/A to K/A^2:                  72429.7
+From mdyne A/rad^2 to kcal/mol/deg^2:   0.0438444
+
+
+Properties computed
+===========================================================================
+Movies: no
+Radial Distribution Function: no
+Number of molecules GCMC histogram: no
+Histogram of the molecule positions: no
+Free energy profiles: no
+Pore Size Distribution Function: no
+End-to-end distance: no
+Histogram of the energy of the system: no
+Compute thermodynamic factors: no
+Framework spacing histograms: no
+Residence times histograms: no
+Distance histograms: no
+Bend Angle histograms: no
+Dihedral angle histograms: no
+Angle between planes histograms: no
+Molecule properties: no
+Infra-red spectra: no
+Mean-squared displacement using modified order-N algorithm: no
+Velocity-autocorrelation function modified order-N algorithm: no
+Rotational velocity-autocorrelation function modified order-N algorithm: no
+Molecular orientation-autocorrelation function modified order-N algorithm: no
+Bond orientation-autocorrelation function modified order-N algorithm: no
+Mean-squared displacement (conventional algorithm): no
+Velocity-autocorrelation function (conventional algorithm): no
+3D density grid for adsorbates: no
+Compute cation an/or adsorption sites: no
+dcTST snapshots: no
+Compute pressure and stress: no
+
+
+VTK
+===========================================================================
+VTK fractional-range position framework atoms: [-0.001000,1.001000] [-0.001000,1.001000] [-0.001000,1.001000]
+VTK fractional-range position framework bonds: [-0.151000,1.151000] [-0.151000,1.151000] [-0.151000,1.151000]
+VTK fractional-range com-position adsorbate molecules: [-0.101000,1.101000] [-0.101000,1.101000] [-0.101000,1.101000]
+VTK fractional-range com-position cation molecules: [-0.101000,1.101000] [-0.101000,1.101000] [-0.101000,1.101000]
+	3D free energy grid made for the full simulation-cell
+
+
+Thermo/Baro-stat NHC parameters
+===========================================================================
+External temperature: 300 [K]
+Beta: 0.00400908 [energy unit]
+External Pressure: 100000 [Pa]
+
+
+Thermostat chain-length: 3
+Timescale parameter for thermostat: 0.150000 [ps]
+Barostat chain-length:   3
+Timescale parameter for barostat:   0.150000 [ps]
+
+Number of Yoshida-Suzuki decomposition steps: 5
+Number of respa steps: 5
+
+
+Method and settings for electrostatics
+===============================================================================
+Dielectric constant of the medium : 1.000000
+Charge from charge-equilibration: no
+Ewald summation is used (exact solution of a periodic system)
+Relative precision                : 1e-06
+Alpha convergence parameter       : 0.265058
+kvec (x,y,z)                      : 6 6 11
+
+
+CFC-RXMC parameters
+===========================================================================
+Number of reactions: 0
+
+
+Rattle parameters
+===========================================================================
+Distance constraint type: r^2-r^2_0
+Bend angle constraint type: theta-theta_0
+Dihedral angle constraint type: phi-phi_0
+Inversion-bend angle constraint type: chi-chi_0
+Out-of-plane distance constraint type: r-r_0
+
+
+Spectra parameters
+===========================================================================
+Compute normal modes: no
+
+
+Minimization parameters
+===========================================================================
+Generalized coordinates are: Cartesian center-of-mass, elements of the orientational matrix p1,p2,p3 and strain
+Potential derivatives are evaluated: analytically
+Translation of the system is removed from the generalized Hessian: no
+Rotation of the system is removed from the generalized Hessian: no
+Maximum step-length: 0.3
+Convergence factor: 1
+Maximum number of minimization steps: 10000
+Use gradients in the line-minimizations: yes
+RMS gradient tolerance: 1e-06
+Maximum gradient tolerance: 1e-06
+
+Distance constraints: 0
+Angle constraints: 0
+Dihedral constraints: 0
+
+Improper dihedral constraints: 0
+
+Inversion-bend constraints: 0
+
+Out-of-plane constraints: 0
+
+Harmonic distance constraints: 0
+Harmonic angle constraints: 0
+Harmonic dihedral constraints: 0
+
+Dihedral mid-point measurements: 0
+
+All framework atoms are fixed
+
+Fixed adsorbate atoms:  
+Fixed adsorbate groups (center-of-mass):  
+Fixed adsorbate groups (orientation):  
+
+Fixed cation atoms:  
+Fixed cation groups (center-of-mass):  
+Fixed cation groups (orientation):  
+
+
+dcTST parameters
+===========================================================================
+Free energy profiles computed: no
+Free energy profiles written every 5000 cycles
+Free energy mapping: mapped to a,b,c-coordinates
+BarrierPosition:       0.0000000000       0.0000000000       0.0000000000
+BarrierNormal:         0.0000000000       0.0000000000       0.0000000000
+Start with a molecule on top of the barrier: no
+Maximum distance to barrier (e.g. distance to minumum free energy):       0.0000000000 [A]
+Maximum trajectory time:      10.0000000000 [ps]
+Each configuration is used with 5 different initial velocities
+
+
+Cbmc parameters
+===========================================================================
+Biasing method: using only the VDW part
+Number of trial positions:                                       10
+Number of trial positions (reinsertion):                         10
+Number of trial positions (partial reinsertion):                 10
+Number of trial positions (identity-change):                     10
+Number of trial positions (Gibbs particle transfer):             10
+Number of trial positions (insertion/deletion):                  10
+Number of trial positions (Widom insertion):                     10
+Number of trial positions coupled Torsion-selection:             100
+Number of trial positions first bead:                            10
+Number of trial positions first bead (reinsertion):              10
+Number of trial positions first bead (partial reinsertion):      10
+Number of trial positions first bead (identity-change):          10
+Number of trial positions first bead (Gibbs particle transfer):  10
+Number of trial positions first bead (insertion/deletion):       10
+Number of trial positions first bead (Widom insertion):          10
+Number of trial moves per open bead:                             150
+Target acceptance ratio small-mc scheme:                         0.400000
+Energy overlap criteria:                                         1e+07
+Minimal Rosenbluth factor:                                       1e-150
+
+
+Pseudo atoms: 23
+===========================================================================
+Pseudo Atom[   0] Name UNIT     Oxidation:          Element: H    pdb-name: H    Scat. Types:   1   1 Mass=1.000000000  B-factor:0.000   
+                 Charge=1.000000000          Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    1.000 [A], Framework-atom:  no
+Pseudo Atom[   1] Name He       Oxidation: +0       Element: He   pdb-name: He   Scat. Types:   3   2 Mass=4.002602000  B-factor:1.000   
+                 Charge=1.000000000          Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    1.000 [A], Framework-atom:  no
+Pseudo Atom[   2] Name Zn       Oxidation: +0       Element: Zn   pdb-name: Zn   Scat. Types:  31  30 Mass=65.370000000 B-factor:1.000   
+                 Charge=1.183200000    (av)  Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    1.348 [A], Framework-atom: yes (charge from structure file)
+Pseudo Atom[   3] Name O1       Oxidation: +0       Element: O    pdb-name: O    Scat. Types:   9   8 Mass=15.999400000 B-factor:1.000   
+                 Charge=-0.737200000   (av)  Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.680 [A], Framework-atom: yes (charge from structure file)
+Pseudo Atom[   4] Name O2       Oxidation: +0       Element: O    pdb-name: O    Scat. Types:   9   8 Mass=15.999400000 B-factor:1.000   
+                 Charge=-0.737200000   (av)  Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.680 [A], Framework-atom: yes (charge from structure file)
+Pseudo Atom[   5] Name C2       Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010700000 B-factor:1.000   
+                 Charge=0.790400000    (av)  Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.720 [A], Framework-atom: yes (charge from structure file)
+Pseudo Atom[   6] Name Ca1      Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010700000 B-factor:1.000   
+                 Charge=-0.050300000   (av)  Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.720 [A], Framework-atom: yes (charge from structure file)
+Pseudo Atom[   7] Name Ca2      Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010700000 B-factor:1.000   
+                 Charge=-0.095500000   (av)  Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.720 [A], Framework-atom: yes (charge from structure file)
+Pseudo Atom[   8] Name Ca3      Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010700000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.720 [A], Framework-atom:  no
+Pseudo Atom[   9] Name Ca4      Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010700000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.720 [A], Framework-atom:  no
+Pseudo Atom[  10] Name Ca5      Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010700000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.720 [A], Framework-atom:  no
+Pseudo Atom[  11] Name Ha       Oxidation: +0       Element: H    pdb-name: H    Scat. Types:   1   1 Mass=1.007940000  B-factor:1.000   
+                 Charge=0.101800000    (av)  Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.320 [A], Framework-atom: yes (charge from structure file)
+Pseudo Atom[  12] Name H2       Oxidation: +0       Element: H    pdb-name: H    Scat. Types:   1   1 Mass=1.007940000  B-factor:1.000   
+                 Charge=0.037200000    (av)  Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.320 [A], Framework-atom: yes (charge from structure file)
+Pseudo Atom[  13] Name N3       Oxidation: +0       Element: N    pdb-name: N    Scat. Types:   8   7 Mass=14.006740000 B-factor:1.000   
+                 Charge=0.041500000    (av)  Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.680 [A], Framework-atom: yes (charge from structure file)
+Pseudo Atom[  14] Name C3       Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010700000 B-factor:1.000   
+                 Charge=-0.001500000   (av)  Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.720 [A], Framework-atom: yes (charge from structure file)
+Pseudo Atom[  15] Name Cm       Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.010700000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.720 [A], Framework-atom:  no
+Pseudo Atom[  16] Name Hm       Oxidation: +0       Element: H    pdb-name: H    Scat. Types:   1   1 Mass=1.007940000  B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.320 [A], Framework-atom:  no
+Pseudo Atom[  17] Name Cl       Oxidation: +0       Element: H    pdb-name: Cl   Scat. Types:   1  17 Mass=35.453000000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    1.000 [A], Framework-atom:  no
+Pseudo Atom[  18] Name F        Oxidation: +0       Element: H    pdb-name: F    Scat. Types:   1   9 Mass=18.998403000 B-factor:1.000   
+                 Charge=0.000000000          Polarization=0.000000000  [A^3] (considered a chargeless atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.600 [A], Framework-atom:  no
+Pseudo Atom[  19] Name C_co2    Oxidation: +0       Element: C    pdb-name: C    Scat. Types:   7   6 Mass=12.000000000 B-factor:1.000   
+                 Charge=0.700000000          Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.720 [A], Framework-atom:  no
+Pseudo Atom[  20] Name O_co2    Oxidation: +0       Element: O    pdb-name: O    Scat. Types:   9   8 Mass=15.999400000 B-factor:1.000   
+                 Charge=-0.350000000         Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.680 [A], Framework-atom:  no
+Pseudo Atom[  21] Name N_n2     Oxidation: +0       Element: N    pdb-name: N    Scat. Types:   8   7 Mass=14.006740000 B-factor:1.000   
+                 Charge=-0.482000000         Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.700 [A], Framework-atom:  no
+Pseudo Atom[  22] Name N_com    Oxidation: +0       Element: N    pdb-name: N    Scat. Types:   8   7 Mass=0.000000000  B-factor:1.000   
+                 Charge=0.964000000          Polarization=0.000000000  [A^3] (considered a charged atom and no polarization)  Interactions: yes
+                 Anisotropic factor:    0.000 [-] (Absolute), Radius:    0.700 [A], Framework-atom:  no
+
+
+Forcefield: local
+===========================================================================
+Minimal distance: 1
+CutOff VDW : 10.000000 (100.000000)
+CutOff VDW switching on: 9.000000 (81.000000)
+CutOff charge-charge : 12.000000 (144.000000)
+CutOff charge-charge switching on: 7.800000 (60.840000)
+CutOff charge-bonddipole : 12.000000 (144.000000)
+CutOff charge-bondipole switching on: 8.400000 (70.560000)
+CutOff bonddipole-bonddipole : 12.000000 (144.000000)
+CutOff bonddipole-bondipole switching on: 9.000000 (81.000000)
+Polarization is neglected
+TailCorrections are used
+All potentials are unshifted !!!!!!
+
+General mixing rule: Lorentz-Berthelot mixing rules are used FIRST for cross terms
+0 cross terms are overwritten using the individual mixing rules from the file 'force_field_mixing_rules.def'
+and then 0 terms are overwritten using the specific interactions from the file 'force_field.def'
+
+The force field and all the interactions:
+     He -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     Zn -      Zn [LENNARD_JONES] p_0/k_B:   6.29024 [K], p_1: 2.49450 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -      O1 [LENNARD_JONES] p_0/k_B:  25.78232 [K], p_1: 2.72720 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -      O2 [LENNARD_JONES] p_0/k_B:  25.78232 [K], p_1: 2.72720 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -      C2 [LENNARD_JONES] p_0/k_B:  16.49915 [K], p_1: 2.94710 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -     Ca1 [LENNARD_JONES] p_0/k_B:  16.49915 [K], p_1: 2.94710 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -     Ca2 [LENNARD_JONES] p_0/k_B:  16.49915 [K], p_1: 2.94710 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -     Ca3 [LENNARD_JONES] p_0/k_B:  16.49915 [K], p_1: 2.94710 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -     Ca4 [LENNARD_JONES] p_0/k_B:  16.49915 [K], p_1: 2.94710 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -     Ca5 [LENNARD_JONES] p_0/k_B:  16.49915 [K], p_1: 2.94710 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -      Ha [LENNARD_JONES] p_0/k_B:   6.89062 [K], p_1: 2.54705 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -      H2 [LENNARD_JONES] p_0/k_B:   7.04956 [K], p_1: 2.48290 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -      N3 [LENNARD_JONES] p_0/k_B:  23.19727 [K], p_1: 2.87225 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -      C3 [LENNARD_JONES] p_0/k_B:  18.60891 [K], p_1: 2.94710 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -      Cm [LENNARD_JONES] p_0/k_B:  18.60891 [K], p_1: 2.94710 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -      Hm [LENNARD_JONES] p_0/k_B:   6.89062 [K], p_1: 2.54705 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -      Cl [LENNARD_JONES] p_0/k_B:  28.96245 [K], p_1: 2.98270 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -       F [LENNARD_JONES] p_0/k_B:  13.89560 [K], p_1: 2.80635 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  13.03214 [K], p_1: 2.64725 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  22.29191 [K], p_1: 2.77225 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  15.04821 [K], p_1: 2.90225 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Zn -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     O1 -      O1 [LENNARD_JONES] p_0/k_B: 105.67607 [K], p_1: 2.95990 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -      O2 [LENNARD_JONES] p_0/k_B: 105.67607 [K], p_1: 2.95990 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -      C2 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -     Ca1 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -     Ca2 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -     Ca3 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -     Ca4 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -     Ca5 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -      Ha [LENNARD_JONES] p_0/k_B:  28.24312 [K], p_1: 2.77975 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -      H2 [LENNARD_JONES] p_0/k_B:  28.89461 [K], p_1: 2.71560 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -      N3 [LENNARD_JONES] p_0/k_B:  95.08050 [K], p_1: 3.10495 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -      C3 [LENNARD_JONES] p_0/k_B:  76.27385 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -      Cm [LENNARD_JONES] p_0/k_B:  76.27385 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -      Hm [LENNARD_JONES] p_0/k_B:  28.24312 [K], p_1: 2.77975 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -      Cl [LENNARD_JONES] p_0/k_B: 118.71072 [K], p_1: 3.21540 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -       F [LENNARD_JONES] p_0/k_B:  56.95501 [K], p_1: 3.03905 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  53.41586 [K], p_1: 2.87995 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  91.36963 [K], p_1: 3.00495 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  61.67932 [K], p_1: 3.13495 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O1 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     O2 -      O2 [LENNARD_JONES] p_0/k_B: 105.67607 [K], p_1: 2.95990 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -      C2 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -     Ca1 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -     Ca2 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -     Ca3 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -     Ca4 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -     Ca5 [LENNARD_JONES] p_0/k_B:  67.62640 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -      Ha [LENNARD_JONES] p_0/k_B:  28.24312 [K], p_1: 2.77975 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -      H2 [LENNARD_JONES] p_0/k_B:  28.89461 [K], p_1: 2.71560 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -      N3 [LENNARD_JONES] p_0/k_B:  95.08050 [K], p_1: 3.10495 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -      C3 [LENNARD_JONES] p_0/k_B:  76.27385 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -      Cm [LENNARD_JONES] p_0/k_B:  76.27385 [K], p_1: 3.17980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -      Hm [LENNARD_JONES] p_0/k_B:  28.24312 [K], p_1: 2.77975 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -      Cl [LENNARD_JONES] p_0/k_B: 118.71072 [K], p_1: 3.21540 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -       F [LENNARD_JONES] p_0/k_B:  56.95501 [K], p_1: 3.03905 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  53.41586 [K], p_1: 2.87995 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  91.36963 [K], p_1: 3.00495 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  61.67932 [K], p_1: 3.13495 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     O2 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     C2 -      C2 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -     Ca1 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -     Ca2 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -     Ca3 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -     Ca4 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -     Ca5 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -      Ha [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -      H2 [LENNARD_JONES] p_0/k_B:  18.49083 [K], p_1: 2.93550 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -      N3 [LENNARD_JONES] p_0/k_B:  60.84586 [K], p_1: 3.32485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -      C3 [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -      Cm [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -      Hm [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -      Cl [LENNARD_JONES] p_0/k_B:  75.96780 [K], p_1: 3.43530 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -       F [LENNARD_JONES] p_0/k_B:  36.44782 [K], p_1: 3.25895 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  34.18297 [K], p_1: 3.09985 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  58.47113 [K], p_1: 3.22485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  39.47109 [K], p_1: 3.35485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C2 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+    Ca1 -     Ca1 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -     Ca2 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -     Ca3 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -     Ca4 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -     Ca5 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -      Ha [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -      H2 [LENNARD_JONES] p_0/k_B:  18.49083 [K], p_1: 2.93550 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -      N3 [LENNARD_JONES] p_0/k_B:  60.84586 [K], p_1: 3.32485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -      C3 [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -      Cm [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -      Hm [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -      Cl [LENNARD_JONES] p_0/k_B:  75.96780 [K], p_1: 3.43530 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -       F [LENNARD_JONES] p_0/k_B:  36.44782 [K], p_1: 3.25895 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  34.18297 [K], p_1: 3.09985 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  58.47113 [K], p_1: 3.22485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  39.47109 [K], p_1: 3.35485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca1 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+    Ca2 -     Ca2 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -     Ca3 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -     Ca4 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -     Ca5 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -      Ha [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -      H2 [LENNARD_JONES] p_0/k_B:  18.49083 [K], p_1: 2.93550 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -      N3 [LENNARD_JONES] p_0/k_B:  60.84586 [K], p_1: 3.32485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -      C3 [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -      Cm [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -      Hm [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -      Cl [LENNARD_JONES] p_0/k_B:  75.96780 [K], p_1: 3.43530 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -       F [LENNARD_JONES] p_0/k_B:  36.44782 [K], p_1: 3.25895 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  34.18297 [K], p_1: 3.09985 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  58.47113 [K], p_1: 3.22485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  39.47109 [K], p_1: 3.35485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca2 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+    Ca3 -     Ca3 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -     Ca4 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -     Ca5 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -      Ha [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -      H2 [LENNARD_JONES] p_0/k_B:  18.49083 [K], p_1: 2.93550 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -      N3 [LENNARD_JONES] p_0/k_B:  60.84586 [K], p_1: 3.32485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -      C3 [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -      Cm [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -      Hm [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -      Cl [LENNARD_JONES] p_0/k_B:  75.96780 [K], p_1: 3.43530 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -       F [LENNARD_JONES] p_0/k_B:  36.44782 [K], p_1: 3.25895 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  34.18297 [K], p_1: 3.09985 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  58.47113 [K], p_1: 3.22485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  39.47109 [K], p_1: 3.35485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca3 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+    Ca4 -     Ca4 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -     Ca5 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -      Ha [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -      H2 [LENNARD_JONES] p_0/k_B:  18.49083 [K], p_1: 2.93550 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -      N3 [LENNARD_JONES] p_0/k_B:  60.84586 [K], p_1: 3.32485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -      C3 [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -      Cm [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -      Hm [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -      Cl [LENNARD_JONES] p_0/k_B:  75.96780 [K], p_1: 3.43530 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -       F [LENNARD_JONES] p_0/k_B:  36.44782 [K], p_1: 3.25895 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  34.18297 [K], p_1: 3.09985 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  58.47113 [K], p_1: 3.22485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  39.47109 [K], p_1: 3.35485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca4 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+    Ca5 -     Ca5 [LENNARD_JONES] p_0/k_B:  43.27687 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -      Ha [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -      H2 [LENNARD_JONES] p_0/k_B:  18.49083 [K], p_1: 2.93550 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -      N3 [LENNARD_JONES] p_0/k_B:  60.84586 [K], p_1: 3.32485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -      C3 [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -      Cm [LENNARD_JONES] p_0/k_B:  48.81072 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -      Hm [LENNARD_JONES] p_0/k_B:  18.07391 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -      Cl [LENNARD_JONES] p_0/k_B:  75.96780 [K], p_1: 3.43530 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -       F [LENNARD_JONES] p_0/k_B:  36.44782 [K], p_1: 3.25895 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  34.18297 [K], p_1: 3.09985 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  58.47113 [K], p_1: 3.22485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  39.47109 [K], p_1: 3.35485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+    Ca5 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     Ha -      Ha [LENNARD_JONES] p_0/k_B:   7.54829 [K], p_1: 2.59960 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -      H2 [LENNARD_JONES] p_0/k_B:   7.72241 [K], p_1: 2.53545 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -      N3 [LENNARD_JONES] p_0/k_B:  25.41133 [K], p_1: 2.92480 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -      C3 [LENNARD_JONES] p_0/k_B:  20.38504 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -      Cm [LENNARD_JONES] p_0/k_B:  20.38504 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -      Hm [LENNARD_JONES] p_0/k_B:   7.54829 [K], p_1: 2.59960 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -      Cl [LENNARD_JONES] p_0/k_B:  31.72678 [K], p_1: 3.03525 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -       F [LENNARD_JONES] p_0/k_B:  15.22187 [K], p_1: 2.85890 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  14.27599 [K], p_1: 2.69980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  24.41956 [K], p_1: 2.82480 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  16.48449 [K], p_1: 2.95480 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Ha -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     H2 -      H2 [LENNARD_JONES] p_0/k_B:   7.90054 [K], p_1: 2.47130 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     H2 -      N3 [LENNARD_JONES] p_0/k_B:  25.99750 [K], p_1: 2.86065 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     H2 -      C3 [LENNARD_JONES] p_0/k_B:  20.85527 [K], p_1: 2.93550 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     H2 -      Cm [LENNARD_JONES] p_0/k_B:  20.85527 [K], p_1: 2.93550 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     H2 -      Hm [LENNARD_JONES] p_0/k_B:   7.72241 [K], p_1: 2.53545 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     H2 -      Cl [LENNARD_JONES] p_0/k_B:  32.45863 [K], p_1: 2.97110 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     H2 -       F [LENNARD_JONES] p_0/k_B:  15.57299 [K], p_1: 2.79475 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     H2 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  14.60530 [K], p_1: 2.63565 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     H2 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  24.98285 [K], p_1: 2.76065 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     H2 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  16.86474 [K], p_1: 2.89065 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     H2 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     N3 -      N3 [LENNARD_JONES] p_0/k_B:  85.54730 [K], p_1: 3.25000 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     N3 -      C3 [LENNARD_JONES] p_0/k_B:  68.62629 [K], p_1: 3.32485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     N3 -      Cm [LENNARD_JONES] p_0/k_B:  68.62629 [K], p_1: 3.32485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     N3 -      Hm [LENNARD_JONES] p_0/k_B:  25.41133 [K], p_1: 2.92480 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     N3 -      Cl [LENNARD_JONES] p_0/k_B: 106.80824 [K], p_1: 3.36045 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     N3 -       F [LENNARD_JONES] p_0/k_B:  51.24444 [K], p_1: 3.18410 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     N3 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  48.06014 [K], p_1: 3.02500 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     N3 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  82.20849 [K], p_1: 3.15000 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     N3 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  55.49507 [K], p_1: 3.28000 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     N3 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     C3 -      C3 [LENNARD_JONES] p_0/k_B:  55.05220 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C3 -      Cm [LENNARD_JONES] p_0/k_B:  55.05220 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C3 -      Hm [LENNARD_JONES] p_0/k_B:  20.38504 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C3 -      Cl [LENNARD_JONES] p_0/k_B:  85.68188 [K], p_1: 3.43530 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C3 -       F [LENNARD_JONES] p_0/k_B:  41.10844 [K], p_1: 3.25895 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C3 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  38.55398 [K], p_1: 3.09985 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C3 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  65.94789 [K], p_1: 3.22485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C3 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  44.51830 [K], p_1: 3.35485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     C3 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     Cm -      Cm [LENNARD_JONES] p_0/k_B:  55.05220 [K], p_1: 3.39970 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cm -      Hm [LENNARD_JONES] p_0/k_B:  20.38504 [K], p_1: 2.99965 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cm -      Cl [LENNARD_JONES] p_0/k_B:  85.68188 [K], p_1: 3.43530 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cm -       F [LENNARD_JONES] p_0/k_B:  41.10844 [K], p_1: 3.25895 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cm -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  38.55398 [K], p_1: 3.09985 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cm -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  65.94789 [K], p_1: 3.22485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cm -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  44.51830 [K], p_1: 3.35485 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cm -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     Hm -      Hm [LENNARD_JONES] p_0/k_B:   7.54829 [K], p_1: 2.59960 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Hm -      Cl [LENNARD_JONES] p_0/k_B:  31.72678 [K], p_1: 3.03525 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Hm -       F [LENNARD_JONES] p_0/k_B:  15.22187 [K], p_1: 2.85890 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Hm -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  14.27599 [K], p_1: 2.69980 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Hm -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  24.41956 [K], p_1: 2.82480 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Hm -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  16.48449 [K], p_1: 2.95480 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Hm -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+     Cl -      Cl [LENNARD_JONES] p_0/k_B: 133.35314 [K], p_1: 3.47090 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cl -       F [LENNARD_JONES] p_0/k_B:  63.98015 [K], p_1: 3.29455 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cl -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  60.00446 [K], p_1: 3.13545 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cl -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B: 102.63965 [K], p_1: 3.26045 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cl -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  69.28718 [K], p_1: 3.39045 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+     Cl -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+      F -       F [LENNARD_JONES] p_0/k_B:  30.69638 [K], p_1: 3.11820 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+      F -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  28.78893 [K], p_1: 2.95910 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+      F -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  49.24443 [K], p_1: 3.08410 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+      F -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  33.24259 [K], p_1: 3.21410 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+      F -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+  C_co2 -   C_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  27.00000 [K], p_1: 2.80000 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+  C_co2 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  46.18441 [K], p_1: 2.92500 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+  C_co2 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  31.17691 [K], p_1: 3.05500 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+  C_co2 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+  O_co2 -   O_co2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  79.00000 [K], p_1: 3.05000 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+  O_co2 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  53.32917 [K], p_1: 3.18000 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+  O_co2 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+   N_n2 -    N_n2 [LENNARD_JONES_CONTINUOUS_FRACTIONAL] p_0/k_B:  36.00000 [K], p_1: 3.31000 [A], shift/k_B:   0.00000000 [K], tailcorrection: yes
+   N_n2 -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+  N_com -   N_com [ZERO_POTENTIAL_CONTINUOUS_FRACTIONAL]
+
+
+MoleculeDefinitions:
+===========================================================================
+Component 0 [CO2] (Adsorbate molecule)
+
+	MoleculeDefinitions: ExampleDefinitions
+	Component contains (at least some) atoms which are charged
+	Component contains no atoms with point dipoles (polarization)
+	Component has a net charge of 0.000000
+
+	Ideal chain Rosenbluth weight: 1
+	Ideal chain total energy: 0.000000
+
+	Critical temparure [K]: 304.128200
+	Critical pressure [Pa]: 7377300.000000
+	Acentric factor [-]: 0.223940
+
+	RXMC partition factor ln(q/V) [ln(A^(-3))]:       0.0000000000
+
+	Fluid is a vapour
+
+	MolFraction:           0.5000000000 [-]
+	Compressibility:       0.9975617621 [-]
+
+	Density of the bulk fluid phase:       1.7682573756 [kg/m^3]
+
+	Binary mixture EOS parameters:  (0): 0.000000 (1): 0.000000
+
+	Amount of excess molecules:       0.1387456209 [-]
+
+	Conversion factor molecules/unit cell -> mol/kg:       0.1094297105 [-]
+	Conversion factor molecules/unit cell -> mg/g:       4.8147759454 [-]
+	Conversion factor molecules/unit cell -> cm^3 STP/gr:       2.4527548767 [-]
+	Conversion factor molecules/unit cell -> cm^3 STP/cm^3:       1.9931621658 [-]
+	Conversion factor mol/kg -> cm^3 STP/gr:      22.4139757476 [-]
+	Conversion factor mol/kg -> cm^3 STP/cm^3:      18.2140860751 [-]
+
+	Partial pressure:     50000.00000000000000 [Pa]
+	                        375.00000000000000 [Torr]
+	                          0.50000000000000 [bar]
+	                          0.49346163335801 [atm]
+
+	Fugacity coefficient:       1.0000000000 [-]
+
+	Partial fugacity:     50000.00000000000000 [Pa]
+	                        375.00000000000000 [Torr]
+	                          0.50000000000000 [bar]
+	                          0.49346163335801 [atm]
+
+	Molecule contains 3 number of atoms
+		atom:    0  is of type:   20 [     O_co2] (group: 0)
+		atom:    1  is of type:   19 [     C_co2] (group: 0)
+		atom:    2  is of type:   20 [     O_co2] (group: 0)
+
+	Molecule contains 0 chirality centers
+
+	Molecule contains 1 number of groups
+
+		group: 0 containing: 3 elements
+		-------------------------------------------------
+		the group is rigid and linear
+		Mass: 43.998800 [a.u.]
+		Mass: 3.912593 [kg/m^3]
+
+		Rotational Degrees of freedom: 2
+		Diagonalized inertia vector:      42.2448477588
+		                                  42.2448477588
+		                                   0.0000000000
+		number of atoms: 3
+			element: 0 atom: 0 [     O_co2] Charge: -0.350000 Anisotropy: 0.000000 Position:  0.000000 -0.000000  1.149000 Connectivity: 1 (1 )
+			element: 1 atom: 1 [     C_co2] Charge:  0.700000 Anisotropy: 0.000000 Position:  0.000000 -0.000000  0.000000 Connectivity: 2 (0 2 )
+			element: 2 atom: 2 [     O_co2] Charge: -0.350000 Anisotropy: 0.000000 Position:  0.000000 -0.000000 -1.149000 Connectivity: 1 (1 )
+		number of permanent dipoles: 0
+		number of polarizabilities: 0
+
+		Dipole:           0.0000000000 [D]
+		Quadrupole:       2.2194194468       2.2194194468      -4.4388388936 [D Angstrom]
+		Quadrupole tensor [D Angstrom]
+				       2.2194194468       0.0000000000       0.0000000000
+				       0.0000000000       2.2194194468       0.0000000000
+				       0.0000000000       0.0000000000      -4.4388388936
+
+	Starting bead for growth               : 0
+
+	Degrees of freedom                     : 0
+	Translational degrees of freedom       : 0
+	Rotational degrees of freedom          : 0
+	Vibrational degrees of freedom         : 0
+	Constraint degrees of freedom          : 0
+
+	Number of atoms                        : 3
+
+	Number of constraint bonds             : 0
+	Number of constraint bends             : 0
+	Number of constraint inversion bends   : 0
+	Number of constraint torsions          : 0
+	Number of constraint improper torsions : 0
+	Number of constraint improper torsions : 0
+
+	Number of bonds                        : 2
+	Number of Urey-Bradleys                : 0
+	Number of bends                        : 0
+	Number of inversion bends              : 0
+	Number of torsions                     : 0
+	Number of improper torsions            : 0
+	Number of improper torsions            : 0
+
+	Number of bond/bond cross terms        : 0
+	Number of bond/bend cross terms        : 0
+	Number of bend/bend cross terms        : 0
+	Number of stretch/torsion cross terms  : 0
+	Number of bend/torsion cross terms     : 0
+
+	Number of charges                      : 3
+	Number of bond-dipoles                 : 0
+
+	Number of intra Van der Waals                             : 0
+	Number of intra charge-charge Coulomb                     : 0
+	Number of intra charge-bonddipole Coulomb                 : 0
+	Number of intra bonddipole-bonddipole Coulomb             : 0
+
+	Number of excluded intra charge-charge Coulomb                     : 3
+	Number of excluded intra charge-bonddipole Coulomb                 : 0
+	Number of excluded intra bonddipole-bonddipole Coulomb             : 0
+
+	Number of cbmc-config moves                               : 0
+
+	Particle Moves:             
+		ProbabilityTranslationMove:                  20.000000
+			TranslationDirection:      XYZ
+		Percentage of random translation moves:            0.000000
+		Percentage of rotation moves:                      20.000000
+		Percentage of random rotation moves:               0.000000
+		Percentage of partial reinsertion moves:           0.000000
+		Percentage of reinsertion moves:                   20.000000
+		Percentage of reinsertion-in-place moves:          0.000000
+		Percentage of reinsertion-in-plane moves:          0.000000
+		Percentage of identity-change moves:               20.000000
+			move 0    component 0 => 0
+			move 1    component 0 => 1
+		Percentage of swap (insert/delete) moves:          0.000000
+		Percentage of CF swap lambda moves:                20.000000
+		Percentage of CB/CFMC swap lambda moves:           0.000000
+		Percentage of Widom insertion moves:               0.000000
+		Percentage of CF-Widom insertion moves:            0.000000
+		Percentage of Gibbs Widom insertion moves:         0.000000
+		Percentage of surface-area moves:                  0.000000
+		Percentage of Gibbs particle-transfer moves:       0.000000
+		Percentage of Gibbs identity-change moves:         0.000000
+		Percentage of CF Gibbs lambda-transfer moves:      0.000000
+		Percentage of CB/CFMC Gibbs lambda-transfer moves: 0.000000
+		Percentage of exchange frac./int. particle moves:  0.000000
+		Percentage of fractional mol. to other box moves:  0.000000
+		Percentage of lambda-change moves:                 0.000000
+		Percentage of fractional to integer moves:         0.000000
+
+	System Moves:
+		Percentage of parallel-tempering moves:            0.000000
+		Percentage of hyper-parallel-tempering moves:      0.000000
+		Percentage of parallel-mol-fraction moves:         0.000000
+			   Component A: 0 B: 1
+		Percentage of chiral inversion moves:              0.000000
+		Percentage of Hybrid-NVE moves:                    0.000000
+		Percentage of Hybrid-NPH moves:                    0.000000
+		Percentage of Hybrid-NPHPR moves:                  0.000000
+		Percentage of volume-change moves:                 0.000000
+		Percentage of box-shape-change moves:              0.000000
+		Percentage of Gibbs volume-change moves:           0.000000
+		Percentage of framework-change moves:              0.000000
+		Percentage of framework-shift moves:               0.000000
+		Percentage of reactive MC moves:                   0.000000
+
+	Moves are restricted: No
+	No biased sampling used for this component
+
+	Number of Bonds: 2
+	--------------------------------------------
+	Bond interaction 0: A=0 B=1 Type:RIGID_BOND
+		r_0=1.1490000000       [A]
+	Bond interaction 1: A=1 B=2 Type:RIGID_BOND
+		r_0=1.1490000000       [A]
+
+
+	number of identity changes: 2
+	--------------------------------------------
+	0 (CO2) to 0 (CO2)
+	0 (CO2) to 1 (N2)
+
+	number of identity-config changes: 1
+	--------------------------------------------
+	nr fixed 1: 0 
+
+	Number of pockets blocked in a unitcell: 0
+		Pockets are NOT blocked for this component
+
+Component 1 [N2] (Adsorbate molecule)
+
+	MoleculeDefinitions: ExampleDefinitions
+	Component contains (at least some) atoms which are charged
+	Component contains no atoms with point dipoles (polarization)
+	Component has a net charge of 0.000000
+
+	Ideal chain Rosenbluth weight: 1
+	Ideal chain total energy: 0.000000
+
+	Critical temparure [K]: 126.192000
+	Critical pressure [Pa]: 3395800.000000
+	Acentric factor [-]: 0.037200
+
+	RXMC partition factor ln(q/V) [ln(A^(-3))]:       0.0000000000
+
+	Fluid is a vapour
+
+	MolFraction:           0.5000000000 [-]
+	Compressibility:       0.9975617621 [-]
+
+	Density of the bulk fluid phase:       1.1258271277 [kg/m^3]
+
+	Binary mixture EOS parameters:  (0): 0.000000 (1): 0.000000
+
+	Amount of excess molecules:       0.1387456209 [-]
+
+	Conversion factor molecules/unit cell -> mol/kg:       0.1094297105 [-]
+	Conversion factor molecules/unit cell -> mg/g:       3.0655070059 [-]
+	Conversion factor molecules/unit cell -> cm^3 STP/gr:       2.4527548767 [-]
+	Conversion factor molecules/unit cell -> cm^3 STP/cm^3:       1.9931621658 [-]
+	Conversion factor mol/kg -> cm^3 STP/gr:      22.4139757476 [-]
+	Conversion factor mol/kg -> cm^3 STP/cm^3:      18.2140860751 [-]
+
+	Partial pressure:     50000.00000000000000 [Pa]
+	                        375.00000000000000 [Torr]
+	                          0.50000000000000 [bar]
+	                          0.49346163335801 [atm]
+
+	Fugacity coefficient:       1.0000000000 [-]
+
+	Partial fugacity:     50000.00000000000000 [Pa]
+	                        375.00000000000000 [Torr]
+	                          0.50000000000000 [bar]
+	                          0.49346163335801 [atm]
+
+	Molecule contains 3 number of atoms
+		atom:    0  is of type:   21 [      N_n2] (group: 0)
+		atom:    1  is of type:   22 [     N_com] (group: 0)
+		atom:    2  is of type:   21 [      N_n2] (group: 0)
+
+	Molecule contains 0 chirality centers
+
+	Molecule contains 1 number of groups
+
+		group: 0 containing: 3 elements
+		-------------------------------------------------
+		the group is rigid and linear
+		Mass: 28.013480 [a.u.]
+		Mass: 2.491099 [kg/m^3]
+
+		Rotational Degrees of freedom: 2
+		Diagonalized inertia vector:       8.4740777000
+		                                   8.4740777000
+		                                   0.0000000000
+		number of atoms: 3
+			element: 0 atom: 0 [      N_n2] Charge: -0.482000 Anisotropy: 0.000000 Position:  0.000000 -0.000000  0.550000 Connectivity: 1 (1 )
+			element: 1 atom: 1 [     N_com] Charge:  0.964000 Anisotropy: 0.000000 Position:  0.000000 -0.000000  0.000000 Connectivity: 2 (0 2 )
+			element: 2 atom: 2 [      N_n2] Charge: -0.482000 Anisotropy: 0.000000 Position:  0.000000 -0.000000 -0.550000 Connectivity: 1 (1 )
+		number of permanent dipoles: 0
+		number of polarizabilities: 0
+
+		Dipole:           0.0000000000 [D]
+		Quadrupole:       0.7003315673       0.7003315673      -1.4006631347 [D Angstrom]
+		Quadrupole tensor [D Angstrom]
+				       0.7003315673       0.0000000000       0.0000000000
+				       0.0000000000       0.7003315673       0.0000000000
+				       0.0000000000       0.0000000000      -1.4006631347
+
+	Starting bead for growth               : 0
+
+	Degrees of freedom                     : 0
+	Translational degrees of freedom       : 0
+	Rotational degrees of freedom          : 0
+	Vibrational degrees of freedom         : 0
+	Constraint degrees of freedom          : 0
+
+	Number of atoms                        : 3
+
+	Number of constraint bonds             : 0
+	Number of constraint bends             : 0
+	Number of constraint inversion bends   : 0
+	Number of constraint torsions          : 0
+	Number of constraint improper torsions : 0
+	Number of constraint improper torsions : 0
+
+	Number of bonds                        : 2
+	Number of Urey-Bradleys                : 0
+	Number of bends                        : 0
+	Number of inversion bends              : 0
+	Number of torsions                     : 0
+	Number of improper torsions            : 0
+	Number of improper torsions            : 0
+
+	Number of bond/bond cross terms        : 0
+	Number of bond/bend cross terms        : 0
+	Number of bend/bend cross terms        : 0
+	Number of stretch/torsion cross terms  : 0
+	Number of bend/torsion cross terms     : 0
+
+	Number of charges                      : 3
+	Number of bond-dipoles                 : 0
+
+	Number of intra Van der Waals                             : 0
+	Number of intra charge-charge Coulomb                     : 0
+	Number of intra charge-bonddipole Coulomb                 : 0
+	Number of intra bonddipole-bonddipole Coulomb             : 0
+
+	Number of excluded intra charge-charge Coulomb                     : 3
+	Number of excluded intra charge-bonddipole Coulomb                 : 0
+	Number of excluded intra bonddipole-bonddipole Coulomb             : 0
+
+	Number of cbmc-config moves                               : 0
+
+	Particle Moves:             
+		ProbabilityTranslationMove:                  20.000000
+			TranslationDirection:      XYZ
+		Percentage of random translation moves:            0.000000
+		Percentage of rotation moves:                      20.000000
+		Percentage of random rotation moves:               0.000000
+		Percentage of partial reinsertion moves:           0.000000
+		Percentage of reinsertion moves:                   20.000000
+		Percentage of reinsertion-in-place moves:          0.000000
+		Percentage of reinsertion-in-plane moves:          0.000000
+		Percentage of identity-change moves:               20.000000
+			move 0    component 1 => 0
+			move 1    component 1 => 1
+		Percentage of swap (insert/delete) moves:          0.000000
+		Percentage of CF swap lambda moves:                20.000000
+		Percentage of CB/CFMC swap lambda moves:           0.000000
+		Percentage of Widom insertion moves:               0.000000
+		Percentage of CF-Widom insertion moves:            0.000000
+		Percentage of Gibbs Widom insertion moves:         0.000000
+		Percentage of surface-area moves:                  0.000000
+		Percentage of Gibbs particle-transfer moves:       0.000000
+		Percentage of Gibbs identity-change moves:         0.000000
+		Percentage of CF Gibbs lambda-transfer moves:      0.000000
+		Percentage of CB/CFMC Gibbs lambda-transfer moves: 0.000000
+		Percentage of exchange frac./int. particle moves:  0.000000
+		Percentage of fractional mol. to other box moves:  0.000000
+		Percentage of lambda-change moves:                 0.000000
+		Percentage of fractional to integer moves:         0.000000
+
+	System Moves:
+		Percentage of parallel-tempering moves:            0.000000
+		Percentage of hyper-parallel-tempering moves:      0.000000
+		Percentage of parallel-mol-fraction moves:         0.000000
+			   Component A: 0 B: 1
+		Percentage of chiral inversion moves:              0.000000
+		Percentage of Hybrid-NVE moves:                    0.000000
+		Percentage of Hybrid-NPH moves:                    0.000000
+		Percentage of Hybrid-NPHPR moves:                  0.000000
+		Percentage of volume-change moves:                 0.000000
+		Percentage of box-shape-change moves:              0.000000
+		Percentage of Gibbs volume-change moves:           0.000000
+		Percentage of framework-change moves:              0.000000
+		Percentage of framework-shift moves:               0.000000
+		Percentage of reactive MC moves:                   0.000000
+
+	Moves are restricted: No
+	No biased sampling used for this component
+
+	Number of Bonds: 2
+	--------------------------------------------
+	Bond interaction 0: A=0 B=1 Type:RIGID_BOND
+		r_0=0.5500000000       [A]
+	Bond interaction 1: A=1 B=2 Type:RIGID_BOND
+		r_0=0.5500000000       [A]
+
+
+	number of identity changes: 2
+	--------------------------------------------
+	1 (N2) to 0 (CO2)
+	1 (N2) to 1 (N2)
+
+	number of identity-config changes: 1
+	--------------------------------------------
+	nr fixed 1: 0 
+
+	Number of pockets blocked in a unitcell: 0
+		Pockets are NOT blocked for this component
+
+
+
+Framework Status
+===========================================================================
+Lowenstein's rule obeyed by framework
+	Framework is modelled as: rigid
+
+	Number of charges:                               864
+	Number of bonddipoles:                           0
+
+
+System Properties
+===========================================================================
+Unit cell size: 21.987124 21.987124 38.626774
+Cell angles (radians)  alpha: 1.570796 beta: 1.570796 gamma: 1.570796
+Cell angles (degrees)  alpha: 90.000000 beta: 90.000000 gamma: 90.000000
+Number of unitcells [a]: 1
+Number of unitcells [b]: 1
+Number of unitcells [c]: 1
+
+RECTANGULAR Boundary conditions: alpha=beta=gamma=90 degrees
+
+Cartesian axis A is collinear with crystallographic axis a
+Cartesian axis B is collinear with (axb)xA
+Cartesian axis C is collinear with (axb)
+
+lengths of cell vectors:
+ 21.98712  21.98712  38.62677
+cosines of cell angles:
+  0.00000   0.00000   0.00000
+perpendicular cell widths:
+ 21.98712  21.98712  38.62677
+volume of the cell: 18673.480455726189 (A^3)
+
+Orthogonalization matrix Box
+Transforms fractional coordinates abc into orthonormal Cartesian coordinates xyz
+Deorthogonalization matrix InverseBox
+Transforms orthonormal Cartesian coordinates xyz into fractional coordinates xyz
+
+Box[0]:
+	   21.987123601700     0.000000000000     0.000000000000
+	    0.000000000000    21.987123601700     0.000000000000
+	    0.000000000000     0.000000000000    38.626773750400
+
+Inverse box[0]:
+	    0.045481165164    -0.000000000000    -0.000000000000
+	    0.000000000000     0.045481165164    -0.000000000000
+	    0.000000000000     0.000000000000     0.025888778764
+
+
+Unitcell box[0]:
+	   21.987123601700     0.000000000000     0.000000000000
+	    0.000000000000    21.987123601700     0.000000000000
+	    0.000000000000     0.000000000000    38.626773750400
+
+Unitcell inverse box[0]:
+	    0.045481165164    -0.000000000000    -0.000000000000
+	    0.000000000000     0.045481165164    -0.000000000000
+	    0.000000000000     0.000000000000     0.025888778764
+
+lengths of cell vectors (inverse box):
+  0.04548   0.04548   0.02589
+cosines of cell angles (inverse box):
+ -0.00000  -0.00000  -0.00000
+perpendicular cell widths (inverse):
+  0.04548   0.04548   0.02589
+volume of the cell: 18673.480455726189 (A^3)
+
+No replicas are used
+Framework is simulated as 'rigid'
+Number of framework atoms: 864
+Number of framework atoms in the unit cell: 864
+Framework Mass:  9138.286079999933 [g/mol]
+Framework Density:   812.621833816930 [kg/m^3]    1.2305847054379 [cm^3/g]
+Helium void fraction:    0.61400000
+Available pore volume: 11465.51699982 [A^3]    0.75557901 [cm^3/g]
+Conversion factor from molecule/unit cell -> kmol/m^3: 0.088925, kmol/m^3 accesible pore volume: 0.144829
+
+Number Of Frameworks (per system): 1
+----------------------------------------------------------------------
+Framework name: DMOF
+Space group: 1
+	Identifier: 1
+	short international Hermann-Mauguin symbol: P 1
+	long international Hermann-Mauguin symbol: P 1
+	Hall symbol: P 1
+	Number of lattice translations: 1 [ (0,0,0) ]
+	acentric/centric: acentric
+	chiral: no
+	enantiomorphic: no
+	number of operators: 1
+		'x,y,z'
+Framework is simulated as 'rigid'
+Shift: 0.000000 0.000000 0.000000
+Number of framework atoms: 864
+Number of asymmetric atoms: 864
+Number of free framework atoms: 0
+Number of fixed framework atoms: 864
+Number of framework atoms in the unit cell: 864
+Framework Mass:  9138.286079999933 [g/mol]
+Framework Density:   812.621833816930 [kg/m^3]
+Framework has net charge: -0.000000
+         largest charge : 1.183200
+         smallest charge: -0.737200
+
+Using FULL Host-guest interaction calculation (for testing purposes)
+
+Current Atom Status
+===========================================================================
+Number of framework atoms        : 864
+Number of cations molecules      : 0
+Number of adsorbate molecules    : 2
+Component    0 :    1 molecules
+Component    1 :    1 molecules
+Pseudo Atoms    0 [    UNIT]:    0 atoms
+Pseudo Atoms    1 [      He]:    0 atoms
+Pseudo Atoms    2 [      Zn]:   32 atoms
+Pseudo Atoms    3 [      O1]:   64 atoms
+Pseudo Atoms    4 [      O2]:   64 atoms
+Pseudo Atoms    5 [      C2]:   64 atoms
+Pseudo Atoms    6 [     Ca1]:   64 atoms
+Pseudo Atoms    7 [     Ca2]:  128 atoms
+Pseudo Atoms    8 [     Ca3]:    0 atoms
+Pseudo Atoms    9 [     Ca4]:    0 atoms
+Pseudo Atoms   10 [     Ca5]:    0 atoms
+Pseudo Atoms   11 [      Ha]:  128 atoms
+Pseudo Atoms   12 [      H2]:  192 atoms
+Pseudo Atoms   13 [      N3]:   32 atoms
+Pseudo Atoms   14 [      C3]:   96 atoms
+Pseudo Atoms   15 [      Cm]:    0 atoms
+Pseudo Atoms   16 [      Hm]:    0 atoms
+Pseudo Atoms   17 [      Cl]:    0 atoms
+Pseudo Atoms   18 [       F]:    0 atoms
+Pseudo Atoms   19 [   C_co2]:    1 atoms
+Pseudo Atoms   20 [   O_co2]:    2 atoms
+Pseudo Atoms   21 [    N_n2]:    2 atoms
+Pseudo Atoms   22 [   N_com]:    1 atoms
+
+
+Current (initial full energy) Energy Status
+===========================================================================
+
+Internal energy:
+Host stretch energy:                                            0.00000000
+Host UreyBradley energy:                                        0.00000000
+Host bend energy:                                               0.00000000
+Host inversion-bend energy:                                     0.00000000
+Host torsion energy:                                            0.00000000
+Host improper torsion energy:                                   0.00000000
+Host out-of-plane energy:                                       0.00000000
+Host stretch/stretch energy:                                    0.00000000
+Host bend/bend energy:                                          0.00000000
+Host stretch/bend energy:                                       0.00000000
+Host stretch/torsion energy:                                    0.00000000
+Host bend/torsion energy:                                       0.00000000
+
+Adsorbate stretch energy:                                       0.00000000
+Adsorbate UreyBradley energy:                                   0.00000000
+Adsorbate bend energy:                                          0.00000000
+Adsorbate inversion-bend energy:                                0.00000000
+Adsorbate torsion energy:                                       0.00000000
+Adsorbate improper torsion energy:                              0.00000000
+Adsorbate out-of-plane energy:                                  0.00000000
+Adsorbate stretch/stretch energy:                               0.00000000
+Adsorbate bend/bend energy:                                     0.00000000
+Adsorbate stretch/bend energy:                                  0.00000000
+Adsorbate stretch/torsion energy:                               0.00000000
+Adsorbate bend/torsion energy:                                  0.00000000
+Adsorbate intra VDW energy:                                     0.00000000
+Adsorbate intra charge-charge Coulomb energy:                   0.00000000
+Adsorbate intra charge-bonddipole Coulomb energy:               0.00000000
+Adsorbate intra bonddipole-bonddipole Coulomb energy:           0.00000000
+
+Cation stretch energy:                                          0.00000000
+Cation UreyBradley energy:                                      0.00000000
+Cation bend energy:                                             0.00000000
+Cation inversion-bend energy:                                   0.00000000
+Cation torsion energy:                                          0.00000000
+Cation improper torsion energy:                                 0.00000000
+Cation out-of-plane energy:                                     0.00000000
+Cation stretch/stretch energy:                                  0.00000000
+Cation bend/bend energy:                                        0.00000000
+Cation stretch/bend energy:                                     0.00000000
+Cation stretch/torsion energy:                                  0.00000000
+Cation bend/torsion energy:                                     0.00000000
+Cation intra VDW energy:                                        0.00000000
+Cation intra charge-charge Coulomb energy:                      0.00000000
+Cation intra charge-bonddipole Coulomb energy:                  0.00000000
+Cation intra bonddipole-bonddipole Coulomb energy:              0.00000000
+
+Host/Host energy:                                             0.00000000
+	Host/Host VDW energy:                                         0.00000000
+	Host/Host Coulomb energy:                                     0.00000000
+	Host/Host charge-charge Real energy:                          0.00000000
+	Host/Host charge-charge Fourier energy:                       0.00000000
+	Host/Host charge-bonddipole Real energy:                      0.00000000
+	Host/Host charge-bonddipole Fourier energy:                   0.00000000
+	Host/Host bondipole-bonddipole Real energy:                   0.00000000
+	Host/Host bondipole-bonddipole Fourier energy:                0.00000000
+
+Host/Adsorbate energy:                                    -1228.63334043
+	Host/Adsorbate VDW energy:                                -1221.49645778
+	Host/Adsorbate Coulomb energy:                               -7.13688265
+	Host/Adsorbate charge-charge Real energy:                    -6.65830551
+	Host/Adsorbate charge-charge Fourier energy:                 -0.47857714
+	Host/Adsorbate charge-bonddipole Real energy:                 0.00000000
+	Host/Adsorbate charge-bonddipole Fourier energy:              0.00000000
+	Host/Adsorbate bondipole-bonddipole Real energy:              0.00000000
+	Host/Adsorbate bondipole-bonddipole Fourier energy:           0.00000000
+
+Host/Cation energy:                                           0.00000000
+	Host/Cation VDW energy:                                       0.00000000
+	Host/Cation Coulomb energy:                                   0.00000000
+	Host/Cation charge-charge Real energy:                        0.00000000
+	Host/Cation charge-charge Fourier energy:                     0.00000000
+	Host/Cation charge-bonddipole Real energy:                    0.00000000
+	Host/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Host/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Host/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Adsorbate/Adsorbate energy:                                        0.00015445
+	Adsorbate/Adsorbate VDW energy:                                    0.00000000
+	Adsorbate/Adsorbate Coulomb energy:                                0.00015445
+	Adsorbate/Adsorbate charge-charge Real energy:                     0.00000000
+	Adsorbate/Adsorbate charge-charge Fourier energy:                  0.00015445
+	Adsorbate/Adsorbate charge-bonddipole Real energy:                 0.00000000
+	Adsorbate/Adsorbate charge-bonddipole Fourier energy:              0.00000000
+	Adsorbate/Adsorbate bondipole-bonddipole Real energy:              0.00000000
+	Adsorbate/Adsorbate bondipole-bonddipole Fourier energy:           0.00000000
+
+Adsorbate/Cation energy:                                           0.00000000
+	Adsorbate/Cation VDW energy:                                       0.00000000
+	Adsorbate/Cation Coulomb energy:                                   0.00000000
+	Adsorbate/Cation charge-charge Real energy:                        0.00000000
+	Adsorbate/Cation charge-charge Fourier energy:                     0.00000000
+	Adsorbate/Cation charge-bonddipole Real energy:                    0.00000000
+	Adsorbate/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Adsorbate/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Adsorbate/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Cation/Cation energy:                                           0.00000000
+	Cation/Cation VDW energy:                                       0.00000000
+	Cation/Cation Coulomb energy:                                   0.00000000
+	Cation/Cation charge-charge Real energy:                        0.00000000
+	Cation/Cation charge-charge Fourier energy:                     0.00000000
+	Cation/Cation charge-bonddipole Real energy:                    0.00000000
+	Cation/Cation charge-bonddipole Fourier energy:                 0.00000000
+	Cation/Cation bondipole-bonddipole Real energy:                 0.00000000
+	Cation/Cation bondipole-bonddipole Fourier energy:              0.00000000
+
+Polarization energy:
+	Host polarization energy:                                     0.00000000
+	Adsorbate polarization energy:                                0.00000000
+	Cation polarization energy:                                   0.00000000
+	Host back-polarization energy:                                     0.00000000
+	Adsorbate back-polarization energy:                                0.00000000
+	Cation back-polarization energy:                                   0.00000000
+
+Tail-correction energy:                                  -10790.30623749
+
+Distance constraints energy:                                  0.00000000
+Angle constraints energy:                                     0.00000000
+Dihedral constraints energy:                                  0.00000000
+Inversion-bend constraints energy:                            0.00000000
+Out-of-plane distance constraints energy:                     0.00000000
+Exclusion constraints energy:                                 0.00000000
+
+===================================================================
+Total energy: -12018.939423466887
+	Total Van der Waals: -1221.496458
+	Total Coulomb: -7.136728
+
+	Total Polarization: 0.000000
+
+
+
+
+
+
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Starting simulation
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+[Equilibration] Current cycle: 0 out of 50000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]
+Box-lengths:  21.98712  21.98712  38.62677 Box-angles:   90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 0/1/0, density:   0.00000 [kg/m^3]
+	Fractional molecule-id: 0, max. Lambda-change: 0.500000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.500000 0.500000 0.500000 
+	Biasing Factors: 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+	                 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+	                 0.000000 
+	absolute adsorption:   0.00000 [mol/uc],         0.0000 [mol/kg],              0.0000 [mg/g]
+	                                                  0.0000 [cm^3 STP/g],          0.0000 [cm^3 STP/cm^3]
+	excess adsorption:    -0.13875 [mol/uc],        -0.0152 [mol/kg],             -0.6680 [mg/g]
+	                                                 -0.3403 [cm^3 STP/g],         -0.2765 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 1 (N2), current number of integer/fractional/reaction molecules: 0/1/0, density:   0.00000 [kg/m^3]
+	Fractional molecule-id: 1, max. Lambda-change: 0.500000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.500000 0.500000 0.500000 
+	Biasing Factors: 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+	                 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 
+	                 0.000000 
+	absolute adsorption:   0.00000 [mol/uc],         0.0000 [mol/kg],              0.0000 [mg/g]
+	                                                  0.0000 [cm^3 STP/g],          0.0000 [cm^3 STP/cm^3]
+	excess adsorption:    -0.13875 [mol/uc],        -0.0152 [mol/kg],             -0.4253 [mg/g]
+	                                                 -0.3403 [cm^3 STP/g],         -0.2765 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 10 0 10 0
+Number of Framework-atoms:    864
+Number of Adsorbates:           2 (0 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -12018.9394234669 [K]
+	Current Host-Host energy:                     0.0000000000 [K]
+	Current Host-Adsorbate energy:            -1228.6333404258 [K]
+	Current Host-Cation energy:                   0.0000000000 [K]
+	Current Adsorbate-Adsorbate energy:           0.0001544538 [K]
+	Current Cation-Cation energy:                 0.0000000000 [K]
+	Current Adsorbate-Cation energy:              0.0000000000 [K]
+
+
+
+[Equilibration] Current cycle: 5000 out of 50000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]
+Box-lengths:  21.98712  21.98712  38.62677 Box-angles:   90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 17/1/0, density:  66.51412 [kg/m^3]
+	Fractional molecule-id: 5, max. Lambda-change: 0.250000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.820385 0.820385 0.820385 
+	Biasing Factors: 4.780000 4.530000 4.470000 4.440000 4.320000 4.370000 4.200000 3.990000 4.100000 3.980000 
+	                 3.560000 3.380000 3.160000 2.790000 2.500000 2.380000 2.020000 1.610000 1.340000 1.040000 
+	                 0.000000 
+	absolute adsorption:  17.00000 [mol/uc],         1.8603 [mol/kg],             81.8512 [mg/g]
+	                                                 41.6968 [cm^3 STP/g],         33.8838 [cm^3 STP/cm^3]
+	excess adsorption:    16.86125 [mol/uc],         1.8451 [mol/kg],             81.1832 [mg/g]
+	                                                 41.3565 [cm^3 STP/g],         33.6072 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 1 (N2), current number of integer/fractional/reaction molecules: 0/1/0, density:   0.00000 [kg/m^3]
+	Fractional molecule-id: 11, max. Lambda-change: 0.666667 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.443045 0.443045 0.443045 
+	Biasing Factors: 2.190000 1.620000 1.770000 1.650000 2.010000 1.770000 1.800000 1.980000 1.700000 1.640000 
+	                 1.470000 1.600000 0.730000 1.320000 1.530000 0.890000 0.810000 0.550000 0.360000 0.000000 
+	                 0.090000 
+	absolute adsorption:   0.00000 [mol/uc],         0.0000 [mol/kg],              0.0000 [mg/g]
+	                                                  0.0000 [cm^3 STP/g],          0.0000 [cm^3 STP/cm^3]
+	excess adsorption:    -0.13875 [mol/uc],        -0.0152 [mol/kg],             -0.4253 [mg/g]
+	                                                 -0.3403 [cm^3 STP/g],         -0.2765 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 95 0 95 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          19 (17 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -52298.7055040277 [K]
+	Current Host-Host energy:                     0.0000000000 [K]
+	Current Host-Adsorbate energy:           -38902.7899060431 [K]
+	Current Host-Cation energy:                   0.0000000000 [K]
+	Current Adsorbate-Adsorbate energy:       -1088.0336128185 [K]
+	Current Cation-Cation energy:                 0.0000000000 [K]
+	Current Adsorbate-Cation energy:              0.0000000000 [K]
+
+
+
+[Equilibration] Current cycle: 10000 out of 50000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]
+Box-lengths:  21.98712  21.98712  38.62677 Box-angles:   90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 21/1/0, density:  82.16451 [kg/m^3]
+	Fractional molecule-id: 6, max. Lambda-change: 0.375000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.655303 0.655303 0.655303 
+	Biasing Factors: 4.225000 4.105000 4.025000 4.205000 3.815000 3.835000 3.530000 3.575000 3.415000 3.245000 
+	                 3.085000 2.935000 2.595000 2.365000 2.060000 1.890000 1.565000 1.245000 0.890000 0.630000 
+	                 0.000000 
+	absolute adsorption:  21.00000 [mol/uc],         2.2980 [mol/kg],            101.1103 [mg/g]
+	                                                 51.5079 [cm^3 STP/g],         41.8564 [cm^3 STP/cm^3]
+	excess adsorption:    20.86125 [mol/uc],         2.2828 [mol/kg],            100.4423 [mg/g]
+	                                                 51.1675 [cm^3 STP/g],         41.5799 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 1 (N2), current number of integer/fractional/reaction molecules: 1/1/0, density:   2.49110 [kg/m^3]
+	Fractional molecule-id: 16, max. Lambda-change: 0.950961 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.897850 0.897850 0.897850 
+	Biasing Factors: 1.725000 1.875000 1.850000 1.815000 1.890000 1.660000 1.890000 1.665000 1.750000 1.465000 
+	                 1.395000 1.480000 0.925000 0.965000 0.885000 0.600000 0.245000 0.475000 0.270000 0.175000 
+	                 0.000000 
+	absolute adsorption:   1.00000 [mol/uc],         0.1094 [mol/kg],              3.0655 [mg/g]
+	                                                  2.4528 [cm^3 STP/g],          1.9932 [cm^3 STP/cm^3]
+	excess adsorption:     0.86125 [mol/uc],         0.0942 [mol/kg],              2.6402 [mg/g]
+	                                                  2.1124 [cm^3 STP/g],          1.7166 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 120 0 120 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          24 (22 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -65848.9150034439 [K]
+	Current Host-Host energy:                     0.0000000000 [K]
+	Current Host-Adsorbate energy:           -50046.3454884838 [K]
+	Current Host-Cation energy:                   0.0000000000 [K]
+	Current Adsorbate-Adsorbate energy:       -3057.3762249978 [K]
+	Current Cation-Cation energy:                 0.0000000000 [K]
+	Current Adsorbate-Cation energy:              0.0000000000 [K]
+
+
+
+[Equilibration] Current cycle: 15000 out of 50000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]
+Box-lengths:  21.98712  21.98712  38.62677 Box-angles:   90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 14/1/0, density:  54.77634 [kg/m^3]
+	Fractional molecule-id: 10, max. Lambda-change: 0.562500 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.457483 0.457483 0.457483 
+	Biasing Factors: 4.192500 4.252500 4.200000 4.152500 4.232500 3.915000 3.930000 3.687500 3.497500 3.335000 
+	                 3.107500 2.920000 2.660000 2.472500 2.392500 2.060000 1.635000 1.242500 0.975000 0.500000 
+	                 0.000000 
+	absolute adsorption:  14.00000 [mol/uc],         1.5320 [mol/kg],             67.4069 [mg/g]
+	                                                 34.3386 [cm^3 STP/g],         27.9043 [cm^3 STP/cm^3]
+	excess adsorption:    13.86125 [mol/uc],         1.5168 [mol/kg],             66.7388 [mg/g]
+	                                                 33.9983 [cm^3 STP/g],         27.6277 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 1 (N2), current number of integer/fractional/reaction molecules: 0/1/0, density:   0.00000 [kg/m^3]
+	Fractional molecule-id: 12, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.256204 0.256204 0.256204 
+	Biasing Factors: 1.592500 1.872500 1.852500 1.897500 2.020000 1.752500 1.897500 1.630000 1.545000 1.445000 
+	                 1.527500 1.437500 1.272500 1.070000 0.997500 0.957500 0.752500 0.450000 0.245000 0.175000 
+	                 0.000000 
+	absolute adsorption:   0.00000 [mol/uc],         0.0000 [mol/kg],              0.0000 [mg/g]
+	                                                  0.0000 [cm^3 STP/g],          0.0000 [cm^3 STP/cm^3]
+	excess adsorption:    -0.13875 [mol/uc],        -0.0152 [mol/kg],             -0.4253 [mg/g]
+	                                                 -0.3403 [cm^3 STP/g],         -0.2765 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 80 0 80 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          16 (14 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -48009.7977569708 [K]
+	Current Host-Host energy:                     0.0000000000 [K]
+	Current Host-Adsorbate energy:           -33768.3642408431 [K]
+	Current Host-Cation energy:                   0.0000000000 [K]
+	Current Adsorbate-Adsorbate energy:       -2208.5756170174 [K]
+	Current Cation-Cation energy:                 0.0000000000 [K]
+	Current Adsorbate-Cation energy:              0.0000000000 [K]
+
+
+
+[Equilibration] Current cycle: 20000 out of 50000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]
+Box-lengths:  21.98712  21.98712  38.62677 Box-angles:   90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 25/1/0, density:  97.81489 [kg/m^3]
+	Fractional molecule-id: 7, max. Lambda-change: 0.779396 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.120557 0.120557 0.120557 
+	Biasing Factors: 4.256250 4.146250 4.200000 4.261250 3.955000 4.080000 3.956250 3.683750 3.506250 3.405000 
+	                 3.058750 2.943750 2.776250 2.586250 2.220000 1.858750 1.593750 1.346250 0.843750 0.545000 
+	                 0.000000 
+	absolute adsorption:  25.00000 [mol/uc],         2.7357 [mol/kg],            120.3694 [mg/g]
+	                                                 61.3189 [cm^3 STP/g],         49.8291 [cm^3 STP/cm^3]
+	excess adsorption:    24.86125 [mol/uc],         2.7206 [mol/kg],            119.7014 [mg/g]
+	                                                 60.9786 [cm^3 STP/g],         49.5525 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 1 (N2), current number of integer/fractional/reaction molecules: 1/1/0, density:   2.49110 [kg/m^3]
+	Fractional molecule-id: 27, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.896072 0.896072 0.896072 
+	Biasing Factors: 2.127500 1.851250 1.925000 1.935000 1.972500 1.835000 1.912500 1.725000 1.761250 1.836250 
+	                 1.388750 1.350000 1.413750 1.043750 0.960000 0.913750 0.702500 0.533750 0.435000 0.257500 
+	                 0.000000 
+	absolute adsorption:   1.00000 [mol/uc],         0.1094 [mol/kg],              3.0655 [mg/g]
+	                                                  2.4528 [cm^3 STP/g],          1.9932 [cm^3 STP/cm^3]
+	excess adsorption:     0.86125 [mol/uc],         0.0942 [mol/kg],              2.6402 [mg/g]
+	                                                  2.1124 [cm^3 STP/g],          1.7166 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 140 0 140 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          28 (26 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -76139.3134449315 [K]
+	Current Host-Host energy:                     0.0000000000 [K]
+	Current Host-Adsorbate energy:           -59390.6719105022 [K]
+	Current Host-Cation energy:                   0.0000000000 [K]
+	Current Adsorbate-Adsorbate energy:       -3625.4667025107 [K]
+	Current Cation-Cation energy:                 0.0000000000 [K]
+	Current Adsorbate-Cation energy:              0.0000000000 [K]
+
+
+
+[Equilibration] Current cycle: 25000 out of 50000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]
+Box-lengths:  21.98712  21.98712  38.62677 Box-angles:   90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 23/1/0, density:  89.98970 [kg/m^3]
+	Fractional molecule-id: 1, max. Lambda-change: 0.992184 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.345551 0.345551 0.345551 
+	Biasing Factors: 4.593750 4.643750 4.775000 4.542500 4.315000 4.180000 4.232500 4.022500 3.652500 3.522500 
+	                 3.330000 3.257500 3.032500 2.873750 2.496250 2.067500 2.030000 1.635000 1.168750 0.646250 
+	                 0.000000 
+	absolute adsorption:  23.00000 [mol/uc],         2.5169 [mol/kg],            110.7398 [mg/g]
+	                                                 56.4134 [cm^3 STP/g],         45.8427 [cm^3 STP/cm^3]
+	excess adsorption:    22.86125 [mol/uc],         2.5017 [mol/kg],            110.0718 [mg/g]
+	                                                 56.0731 [cm^3 STP/g],         45.5662 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 1 (N2), current number of integer/fractional/reaction molecules: 1/1/0, density:   2.49110 [kg/m^3]
+	Fractional molecule-id: 19, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.504983 0.504983 0.504983 
+	Biasing Factors: 2.008750 1.966250 1.898750 2.038750 1.933750 1.953750 1.765000 1.793750 1.686250 1.722500 
+	                 1.441250 1.486250 1.218750 1.087500 1.107500 0.903750 0.661250 0.530000 0.385000 0.337500 
+	                 0.000000 
+	absolute adsorption:   1.00000 [mol/uc],         0.1094 [mol/kg],              3.0655 [mg/g]
+	                                                  2.4528 [cm^3 STP/g],          1.9932 [cm^3 STP/cm^3]
+	excess adsorption:     0.86125 [mol/uc],         0.0942 [mol/kg],              2.6402 [mg/g]
+	                                                  2.1124 [cm^3 STP/g],          1.7166 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 130 0 130 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          26 (24 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -62391.8530986823 [K]
+	Current Host-Host energy:                     0.0000000000 [K]
+	Current Host-Adsorbate energy:           -47224.3368319546 [K]
+	Current Host-Cation energy:                   0.0000000000 [K]
+	Current Adsorbate-Adsorbate energy:       -2234.0195011382 [K]
+	Current Cation-Cation energy:                 0.0000000000 [K]
+	Current Adsorbate-Cation energy:              0.0000000000 [K]
+
+
+
+[Equilibration] Current cycle: 30000 out of 50000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]
+Box-lengths:  21.98712  21.98712  38.62677 Box-angles:   90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 20/1/0, density:  78.25191 [kg/m^3]
+	Fractional molecule-id: 23, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.868117 0.868117 0.868117 
+	Biasing Factors: 4.257500 4.239375 4.353750 4.202500 4.121875 3.973750 3.905000 3.680000 3.568125 3.276875 
+	                 3.103125 2.840000 2.706875 2.486250 2.201250 1.894375 1.696875 1.302500 0.994375 0.548750 
+	                 0.000000 
+	absolute adsorption:  20.00000 [mol/uc],         2.1886 [mol/kg],             96.2955 [mg/g]
+	                                                 49.0551 [cm^3 STP/g],         39.8632 [cm^3 STP/cm^3]
+	excess adsorption:    19.86125 [mol/uc],         2.1734 [mol/kg],             95.6275 [mg/g]
+	                                                 48.7148 [cm^3 STP/g],         39.5867 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 1 (N2), current number of integer/fractional/reaction molecules: 2/1/0, density:   4.98220 [kg/m^3]
+	Fractional molecule-id: 10, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.136960 0.136960 0.136960 
+	Biasing Factors: 1.833125 1.953750 1.868750 2.000625 1.903125 1.872500 1.834375 1.750000 1.717500 1.705625 
+	                 1.480000 1.481875 1.246250 1.146250 1.103750 0.896250 0.728750 0.582500 0.462500 0.272500 
+	                 0.000000 
+	absolute adsorption:   2.00000 [mol/uc],         0.2189 [mol/kg],              6.1310 [mg/g]
+	                                                  4.9055 [cm^3 STP/g],          3.9863 [cm^3 STP/cm^3]
+	excess adsorption:     1.86125 [mol/uc],         0.2037 [mol/kg],              5.7057 [mg/g]
+	                                                  4.5652 [cm^3 STP/g],          3.7098 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 120 0 120 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          24 (22 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -63437.4656930589 [K]
+	Current Host-Host energy:                     0.0000000000 [K]
+	Current Host-Adsorbate energy:           -48080.8792274566 [K]
+	Current Host-Cation energy:                   0.0000000000 [K]
+	Current Adsorbate-Adsorbate energy:       -2639.3014694352 [K]
+	Current Cation-Cation energy:                 0.0000000000 [K]
+	Current Adsorbate-Cation energy:              0.0000000000 [K]
+
+
+
+[Equilibration] Current cycle: 35000 out of 50000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]
+Box-lengths:  21.98712  21.98712  38.62677 Box-angles:   90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 11/1/0, density:  43.03855 [kg/m^3]
+	Fractional molecule-id: 0, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.849648 0.849648 0.849648 
+	Biasing Factors: 4.467500 4.361875 4.443125 4.336875 4.236875 4.103750 3.986250 3.854375 3.648125 3.483750 
+	                 3.221250 2.990625 2.750625 2.556875 2.283750 2.085625 1.756875 1.420000 1.036875 0.738750 
+	                 0.000000 
+	absolute adsorption:  11.00000 [mol/uc],         1.2037 [mol/kg],             52.9625 [mg/g]
+	                                                 26.9803 [cm^3 STP/g],         21.9248 [cm^3 STP/cm^3]
+	excess adsorption:    10.86125 [mol/uc],         1.1885 [mol/kg],             52.2945 [mg/g]
+	                                                 26.6400 [cm^3 STP/g],         21.6482 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 1 (N2), current number of integer/fractional/reaction molecules: 1/1/0, density:   2.49110 [kg/m^3]
+	Fractional molecule-id: 10, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.038255 0.038255 0.038255 
+	Biasing Factors: 1.893125 1.937500 1.820625 1.851875 1.957500 1.856875 1.742500 1.683125 1.613750 1.643125 
+	                 1.476250 1.364375 1.245625 1.131875 0.939375 0.785625 0.682500 0.536250 0.343750 0.188125 
+	                 0.000000 
+	absolute adsorption:   1.00000 [mol/uc],         0.1094 [mol/kg],              3.0655 [mg/g]
+	                                                  2.4528 [cm^3 STP/g],          1.9932 [cm^3 STP/cm^3]
+	excess adsorption:     0.86125 [mol/uc],         0.0942 [mol/kg],              2.6402 [mg/g]
+	                                                  2.1124 [cm^3 STP/g],          1.7166 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 70 0 70 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          14 (12 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -41121.2741238923 [K]
+	Current Host-Host energy:                     0.0000000000 [K]
+	Current Host-Adsorbate energy:           -28641.4566780733 [K]
+	Current Host-Cation energy:                   0.0000000000 [K]
+	Current Adsorbate-Adsorbate energy:        -655.5226735059 [K]
+	Current Cation-Cation energy:                 0.0000000000 [K]
+	Current Adsorbate-Cation energy:              0.0000000000 [K]
+
+
+
+[Equilibration] Current cycle: 40000 out of 50000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]
+Box-lengths:  21.98712  21.98712  38.62677 Box-angles:   90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 26/1/0, density: 101.72748 [kg/m^3]
+	Fractional molecule-id: 27, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.914549 0.914549 0.914549 
+	Biasing Factors: 4.351875 4.280937 4.270312 4.206250 4.130313 3.991875 3.877500 3.727187 3.550625 3.377812 
+	                 3.130312 2.959375 2.677500 2.521563 2.233750 2.025312 1.640937 1.358750 1.000000 0.652500 
+	                 0.000000 
+	absolute adsorption:  26.00000 [mol/uc],         2.8452 [mol/kg],            125.1842 [mg/g]
+	                                                 63.7716 [cm^3 STP/g],         51.8222 [cm^3 STP/cm^3]
+	excess adsorption:    25.86125 [mol/uc],         2.8300 [mol/kg],            124.5161 [mg/g]
+	                                                 63.4313 [cm^3 STP/g],         51.5457 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 1 (N2), current number of integer/fractional/reaction molecules: 1/1/0, density:   2.49110 [kg/m^3]
+	Fractional molecule-id: 28, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.074788 0.074788 0.074788 
+	Biasing Factors: 1.848750 1.875938 1.878437 1.844687 1.887813 1.850000 1.807812 1.647500 1.635625 1.612187 
+	                 1.481875 1.370625 1.190625 1.113438 0.930312 0.818750 0.640625 0.480625 0.335937 0.132813 
+	                 0.000000 
+	absolute adsorption:   1.00000 [mol/uc],         0.1094 [mol/kg],              3.0655 [mg/g]
+	                                                  2.4528 [cm^3 STP/g],          1.9932 [cm^3 STP/cm^3]
+	excess adsorption:     0.86125 [mol/uc],         0.0942 [mol/kg],              2.6402 [mg/g]
+	                                                  2.1124 [cm^3 STP/g],          1.7166 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 145 0 145 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          29 (27 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -81399.9174632769 [K]
+	Current Host-Host energy:                     0.0000000000 [K]
+	Current Host-Adsorbate energy:           -64553.1886362292 [K]
+	Current Host-Cation energy:                   0.0000000000 [K]
+	Current Adsorbate-Adsorbate energy:       -3628.1994904572 [K]
+	Current Cation-Cation energy:                 0.0000000000 [K]
+	Current Adsorbate-Cation energy:              0.0000000000 [K]
+
+
+
+[Equilibration] Current cycle: 45000 out of 50000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]
+Box-lengths:  21.98712  21.98712  38.62677 Box-angles:   90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 24/1/0, density:  93.90229 [kg/m^3]
+	Fractional molecule-id: 26, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.073418 0.073418 0.073418 
+	Biasing Factors: 4.361875 4.289687 4.229531 4.217344 4.130156 4.010625 3.822500 3.732344 3.561562 3.372812 
+	                 3.081719 2.904063 2.692344 2.507969 2.230000 2.005156 1.640156 1.356562 0.918281 0.610469 
+	                 0.000000 
+	absolute adsorption:  24.00000 [mol/uc],         2.6263 [mol/kg],            115.5546 [mg/g]
+	                                                 58.8661 [cm^3 STP/g],         47.8359 [cm^3 STP/cm^3]
+	excess adsorption:    23.86125 [mol/uc],         2.6111 [mol/kg],            114.8866 [mg/g]
+	                                                 58.5258 [cm^3 STP/g],         47.5593 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 1 (N2), current number of integer/fractional/reaction molecules: 1/1/0, density:   2.49110 [kg/m^3]
+	Fractional molecule-id: 25, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.097342 0.097342 0.097342 
+	Biasing Factors: 1.869063 1.908750 1.889062 1.880625 1.883906 1.859062 1.797187 1.697813 1.655000 1.605625 
+	                 1.445156 1.362187 1.181250 1.097031 0.954687 0.830469 0.652969 0.480937 0.340000 0.153594 
+	                 0.000000 
+	absolute adsorption:   1.00000 [mol/uc],         0.1094 [mol/kg],              3.0655 [mg/g]
+	                                                  2.4528 [cm^3 STP/g],          1.9932 [cm^3 STP/cm^3]
+	excess adsorption:     0.86125 [mol/uc],         0.0942 [mol/kg],              2.6402 [mg/g]
+	                                                  2.1124 [cm^3 STP/g],          1.7166 [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 135 0 135 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          27 (25 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -69378.9667060064 [K]
+	Current Host-Host energy:                     0.0000000000 [K]
+	Current Host-Adsorbate energy:           -50964.8584244560 [K]
+	Current Host-Cation energy:                   0.0000000000 [K]
+	Current Adsorbate-Adsorbate energy:       -5385.9443066380 [K]
+	Current Cation-Cation energy:                 0.0000000000 [K]
+	Current Adsorbate-Cation energy:              0.0000000000 [K]
+
+
+
+Average Properties at Current cycle: 0 out of 250000
+========================================================================================
+
+Framework surface area:       0.0000000000 [m^2/g]        0.0000000000 [m^2/cm^3]       0.0000000000 [A^2]
+	Framework 0 individual surface area:       0.0000000000 [m^2/g]        0.0000000000 [m^2/cm^3]       0.0000000000 [A^2]
+	Cation surface area:                       0.0000000000 [m^2/g]        0.0000000000 [m^2/cm^3]       0.0000000000 [A^2]
+Compressibility:       0.0000000000 [-]
+Henry coefficients
+	Component 0: 0 [mol/kg/Pa] (Rosenbluth factor new: 0 [-])
+	Component 1: 0 [mol/kg/Pa] (Rosenbluth factor new: 0 [-])
+Energy <U_gh>_1-<U_h>_0 from Widom
+
+
+Current cycle: 0 out of 250000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]   Average Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]                  0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]                  0.00000   0.00000  38.62677 [A]
+Box-lengths:   21.98712  21.98712  38.62677 [A] Average:  21.98712  21.98712  38.62677 [A]
+Box-angles:   90.00000  90.00000  90.00000 [degrees] Average:  90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3] Average Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 16/1/0 (avg.  16.00000), density:  62.60153 (avg.  62.60153) [kg/m^3]
+	Fractional molecule-id: 16, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.853988 0.853988 0.853988 
+	Biasing Factors: 0.000000 -0.085000 -0.107969 -0.202812 -0.288281 -0.366562 -0.537344 -0.630625 -0.815937 -0.996250 
+	                 -1.233437 -1.426094 -1.658750 -1.845469 -2.148125 -2.358906 -2.715781 -3.011719 -3.465781 -3.771875 
+	                 -4.339844 
+	absolute adsorption:  16.00000 (avg.  16.00000) [mol/uc],   1.7508753676 (avg.   1.7508753676) [mol/kg],  77.0364151261 (avg.  77.0364151261) [mg/g]
+	                      39.2440780275 (avg.  39.2440780275) [cm^3 STP/g],   31.8905946532 (avg.  31.8905946532) [cm^3 STP/cm^3]
+	excess adsorption:    15.8612543791 (avg.  15.8612543791) [mol/uc],   1.7356924745 (avg.   1.7356924745) [mol/kg],  76.3683860482 (avg.  76.3683860482) [mg/g]
+	                      38.9037690293 (avg.  38.9037690293) [cm^3 STP/g],   31.6140521310 (avg.  31.6140521310) [cm^3 STP/cm^3]
+Component 1 (N2), current number of integer/fractional/reaction molecules: 0/1/0 (avg.   0.00000), density:   0.00000 (avg.   0.00000) [kg/m^3]
+	Fractional molecule-id: 17, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.674460 0.674460 0.674460 
+	Biasing Factors: 0.000000 0.044844 0.062344 0.027656 0.027813 0.010312 -0.051563 -0.171094 -0.183750 -0.270781 
+	                 -0.413594 -0.476094 -0.652187 -0.766875 -0.883750 -1.036250 -1.195781 -1.339219 -1.497500 -1.704375 
+	                 -1.822969 
+	absolute adsorption:   0.00000 (avg.   0.00000) [mol/uc],   0.0000000000 (avg.   0.0000000000) [mol/kg],   0.0000000000 (avg.   0.0000000000) [mg/g]
+	                       0.0000000000 (avg.   0.0000000000) [cm^3 STP/g],    0.0000000000 (avg.   0.0000000000) [cm^3 STP/cm^3]
+	excess adsorption:    -0.1387456209 (avg.  -0.1387456209) [mol/uc],  -0.0151828931 (avg.  -0.0151828931) [mol/kg],  -0.4253256728 (avg.  -0.4253256728) [mg/g]
+	                      -0.3403089982 (avg.  -0.3403089982) [cm^3 STP/g],   -0.2765425222 (avg.  -0.2765425222) [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 90 0 90 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          18 (16 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -51796.8440355875 [K]  (avg.      -54859.2958221398)
+	Current Host-Host energy:                     0.0000000000 [K]  (avg.           0.0000000000)
+	Current Host-Adsorbate energy:           -38230.9764175222 [K]  (avg.      -38230.9764175222)
+	Current Host-Cation energy:                   0.0000000000 [K]  (avg.           0.0000000000)
+	Current Adsorbate-Adsorbate energy:       -1350.0039759270 [K]  (avg.       -1350.0039759270)
+	Current Cation-Cation energy:                 0.0000000000 [K]  (avg.           0.0000000000)
+	Current Adsorbate-Cation energy:              0.0000000000 [K]  (avg.           0.0000000000)
+
+
+
+Current cycle: 5000 out of 250000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]   Average Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]                  0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]                  0.00000   0.00000  38.62677 [A]
+Box-lengths:   21.98712  21.98712  38.62677 [A] Average:  21.98712  21.98712  38.62677 [A]
+Box-angles:   90.00000  90.00000  90.00000 [degrees] Average:  90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3] Average Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 30/1/0 (avg.  19.38131), density: 117.37787 (avg.  75.83124) [kg/m^3]
+	Fractional molecule-id: 24, max. Lambda-change: 0.500000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.430577 0.430577 0.430577 
+	Biasing Factors: 0.000000 -0.085000 -0.107969 -0.202812 -0.288281 -0.366562 -0.537344 -0.630625 -0.815937 -0.996250 
+	                 -1.233437 -1.426094 -1.658750 -1.845469 -2.148125 -2.358906 -2.715781 -3.011719 -3.465781 -3.771875 
+	                 -4.339844 
+	absolute adsorption:  30.00000 (avg.  19.38131) [mol/uc],   3.2828913143 (avg.   2.1208916141) [mol/kg], 144.4432783615 (avg.  93.3166859522) [mg/g]
+	                      73.5826463016 (avg.  47.5376132026) [cm^3 STP/g],   59.7948649747 (avg.  38.6301024160) [cm^3 STP/cm^3]
+	excess adsorption:    29.8612543791 (avg.  19.2425686938) [mol/uc],   3.2677084212 (avg.   2.1057087210) [mol/kg], 143.7752492836 (avg.  92.6486568743) [mg/g]
+	                      73.2423373034 (avg.  47.1973042044) [cm^3 STP/g],   59.5183224525 (avg.  38.3535598938) [cm^3 STP/cm^3]
+Component 1 (N2), current number of integer/fractional/reaction molecules: 4/1/0 (avg.   1.41666), density:   9.96440 (avg.   3.52904) [kg/m^3]
+	Fractional molecule-id: 35, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.113982 0.113982 0.113982 
+	Biasing Factors: 0.000000 0.044844 0.062344 0.027656 0.027813 0.010312 -0.051563 -0.171094 -0.183750 -0.270781 
+	                 -0.413594 -0.476094 -0.652187 -0.766875 -0.883750 -1.036250 -1.195781 -1.339219 -1.497500 -1.704375 
+	                 -1.822969 
+	absolute adsorption:   4.00000 (avg.   1.41666) [mol/uc],   0.4377188419 (avg.   0.1550248239) [mol/kg],  12.2620280235 (avg.   4.3427848024) [mg/g]
+	                       9.8110195069 (avg.   3.4747226421) [cm^3 STP/g],    7.9726486633 (avg.   2.8236354854) [cm^3 STP/cm^3]
+	excess adsorption:     3.8612543791 (avg.   1.2779155690) [mol/uc],   0.4225359488 (avg.   0.1398419307) [mol/kg],  11.8367023507 (avg.   3.9174591296) [mg/g]
+	                       9.4707105087 (avg.   3.1344136439) [cm^3 STP/g],    7.6961061411 (avg.   2.5470929632) [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 180 0 180 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          36 (34 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -91478.7527699140 [K]  (avg.      -64104.5407531906)
+	Current Host-Host energy:                     0.0000000000 [K]  (avg.           0.0000000000)
+	Current Host-Adsorbate energy:           -70275.0168871678 [K]  (avg.      -46450.4145568367)
+	Current Host-Cation energy:                   0.0000000000 [K]  (avg.           0.0000000000)
+	Current Adsorbate-Adsorbate energy:       -7395.3586084928 [K]  (avg.       -2587.3449889744)
+	Current Cation-Cation energy:                 0.0000000000 [K]  (avg.           0.0000000000)
+	Current Adsorbate-Cation energy:              0.0000000000 [K]  (avg.           0.0000000000)
+
+
+
+Average Properties at Current cycle: 10000 out of 250000
+========================================================================================
+
+Framework surface area:       0.0000000000 [m^2/g]        0.0000000000 [m^2/cm^3]       0.0000000000 [A^2]
+	Framework 0 individual surface area:       0.0000000000 [m^2/g]        0.0000000000 [m^2/cm^3]       0.0000000000 [A^2]
+	Cation surface area:                       0.0000000000 [m^2/g]        0.0000000000 [m^2/cm^3]       0.0000000000 [A^2]
+Compressibility:       0.0000000000 [-]
+Henry coefficients
+	Component 0: 0 [mol/kg/Pa] (Rosenbluth factor new: 0 [-])
+	Component 1: 0 [mol/kg/Pa] (Rosenbluth factor new: 0 [-])
+Energy <U_gh>_1-<U_h>_0 from Widom
+
+
+Current cycle: 10000 out of 250000
+========================================================================================================
+
+Net charge: -3.06866e-13 (F: -3.06866e-13, A: 0, C: 0)
+Current Box:  21.98712   0.00000   0.00000 [A]   Average Box:  21.98712   0.00000   0.00000 [A]
+               0.00000  21.98712   0.00000 [A]                  0.00000  21.98712   0.00000 [A]
+               0.00000   0.00000  38.62677 [A]                  0.00000   0.00000  38.62677 [A]
+Box-lengths:   21.98712  21.98712  38.62677 [A] Average:  21.98712  21.98712  38.62677 [A]
+Box-angles:   90.00000  90.00000  90.00000 [degrees] Average:  90.00000  90.00000  90.00000 [degrees]
+Volume: 18673.48046 [A^3] Average Volume: 18673.48046 [A^3]
+
+Loadings per component:
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Component 0 (CO2), current number of integer/fractional/reaction molecules: 18/1/0 (avg.  19.72593), density:  70.42672 (avg.  77.17958) [kg/m^3]
+	Fractional molecule-id: 3, max. Lambda-change: 0.710187 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.936085 0.936085 0.936085 
+	Biasing Factors: 0.000000 -0.085000 -0.107969 -0.202812 -0.288281 -0.366562 -0.537344 -0.630625 -0.815937 -0.996250 
+	                 -1.233437 -1.426094 -1.658750 -1.845469 -2.148125 -2.358906 -2.715781 -3.011719 -3.465781 -3.771875 
+	                 -4.339844 
+	absolute adsorption:  18.00000 (avg.  19.72593) [mol/uc],   1.9697347886 (avg.   2.1586026721) [mol/kg],  86.6659670169 (avg.  94.9759272482) [mg/g]
+	                      44.1495877810 (avg.  48.3828679406) [cm^3 STP/g],   35.8769189848 (avg.  39.3169748712) [cm^3 STP/cm^3]
+	excess adsorption:    17.8612543791 (avg.  19.5871831296) [mol/uc],   1.9545518955 (avg.   2.1434197790) [mol/kg],  85.9979379390 (avg.  94.3078981703) [mg/g]
+	                      43.8092787828 (avg.  48.0425589424) [cm^3 STP/g],   35.6003764627 (avg.  39.0404323490) [cm^3 STP/cm^3]
+Component 1 (N2), current number of integer/fractional/reaction molecules: 0/1/0 (avg.   1.42586), density:   0.00000 (avg.   3.55197) [kg/m^3]
+	Fractional molecule-id: 10, max. Lambda-change: 1.000000 (CFMC) 0.500000 (CB/CFMC)
+	Lambda factors: 0.289652 0.289652 0.289652 
+	Biasing Factors: 0.000000 0.044844 0.062344 0.027656 0.027813 0.010312 -0.051563 -0.171094 -0.183750 -0.270781 
+	                 -0.413594 -0.476094 -0.652187 -0.766875 -0.883750 -1.036250 -1.195781 -1.339219 -1.497500 -1.704375 
+	                 -1.822969 
+	absolute adsorption:   0.00000 (avg.   1.42586) [mol/uc],   0.0000000000 (avg.   0.1560317720) [mol/kg],   0.0000000000 (avg.   4.3709929237) [mg/g]
+	                       0.0000000000 (avg.   3.4972923530) [cm^3 STP/g],    0.0000000000 (avg.   2.8419761253) [cm^3 STP/cm^3]
+	excess adsorption:    -0.1387456209 (avg.   1.2871173490) [mol/uc],  -0.0151828931 (avg.   0.1408488789) [mol/kg],  -0.4253256728 (avg.   3.9456672509) [mg/g]
+	                      -0.3403089982 (avg.   3.1569833548) [cm^3 STP/g],   -0.2765425222 (avg.   2.5654336031) [cm^3 STP/cm^3]
+----------------------------------------------------------------------------------------------------------------------------------------------------
+Degrees of freedom: 100 0 100 0
+Number of Framework-atoms:    864
+Number of Adsorbates:          20 (18 integer, 2 fractional, 0 reaction)
+Number of Cations:              0 (0 integer, 0 fractional, 0 reaction)
+
+Current total potential energy:            -57415.1950973953 [K]  (avg.      -65409.0237246810)
+	Current Host-Host energy:                     0.0000000000 [K]  (avg.           0.0000000000)
+	Current Host-Adsorbate energy:           -43108.8942651369 [K]  (avg.      -47603.4043910616)
+	Current Host-Cation energy:                   0.0000000000 [K]  (avg.           0.0000000000)
+	Current Adsorbate-Adsorbate energy:       -1906.0568563908 [K]  (avg.       -2640.4194376530)
+	Current Cation-Cation energy:                 0.0000000000 [K]  (avg.           0.0000000000)
+	Current Adsorbate-Cation energy:              0.0000000000 [K]  (avg.           0.0000000000)
+
+
+

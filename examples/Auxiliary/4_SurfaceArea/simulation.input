@@ -1,0 +1,17 @@
+SimulationType        MonteCarlo
+NumberOfCycles        10000
+PrintEvery            100
+PrintPropertiesEvery  100
+
+Forcefield ExampleZeolitesForceField
+CutOff 12.8
+
+Framework 0
+FrameworkName MFI_SI
+UnitCells 2 2 2
+SurfaceAreaProbeDistance Sigma
+
+Component 0 MoleculeName             argon
+            MoleculeDefinition       ExampleDefinitions
+            SurfaceAreaProbability   1.0
+            CreateNumberOfMolecules  0

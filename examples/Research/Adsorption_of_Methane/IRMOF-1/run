@@ -1,0 +1,6 @@
+#! /bin/sh -f
+export RASPA_DIR=${HOME}/RASPA/simulations/
+export DYLD_LIBRARY_PATH=${RASPA_DIR}/lib
+export LD_LIBRARY_PATH=${RASPA_DIR}/lib
+echo "$1"
+$RASPA_DIR/bin/simulate 

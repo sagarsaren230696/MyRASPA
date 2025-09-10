@@ -1,0 +1,73 @@
+Cell info:
+========================================================================
+number-of-unit-cells: 2 2 2
+unit-cell-vector-a:    20.022000000000     0.000000000000     0.000000000000
+unit-cell-vector-b:     0.000000000000    19.899000000000     0.000000000000
+unit-cell-vector-c:     0.000000000000     0.000000000000    13.383000000000
+
+cell-vector-a:    40.044000000000     0.000000000000     0.000000000000
+cell-vector-b:     0.000000000000    39.798000000000     0.000000000000
+cell-vector-c:     0.000000000000     0.000000000000    26.766000000000
+
+cell-lengths:    20.022000000000    19.899000000000    13.383000000000
+cell-angles:    90.000000000000    90.000000000000    90.000000000000
+
+
+Maximum changes for MC-moves:
+========================================================================
+Maximum-volume-change: 0.000500
+Maximum-Gibbs-volume-change: 0.000781
+Maximum-box-shape-change: 0.100000 0.100000 0.100000, 0.100000 0.100000 0.100000, 0.100000 0.100000 0.100000
+
+
+Acceptance targets for MC-moves:
+========================================================================
+Target-volume-change: 0.500000
+Target-box-shape-change: 0.500000
+Target-Gibbs-volume-change: 0.500000
+
+
+Components: 1 (Adsorbates 4, Cations 0)
+========================================================================
+Component 0 (argon)
+	Fractional-molecule-id component 0: -1
+	Lambda-factors component 0:  0.000000
+	Number-of-biasing-factors component 0: 21
+	Biasing-factors component 0:  0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000 0.000000
+	Maximum-CF-Lambda-change component 0: 0.500000
+	Maximum-CBCF-Lambda-change component 0: 0.500000
+
+	Maximum-translation-change component 0: 1.000000,1.000000,1.000000
+	Maximum-translation-in-plane-change component 0: 0.000000,0.000000,0.000000
+	Maximum-rotation-change component 0: 0.017453 0.017453 0.017453
+
+Reactions: 0
+
+Component: 0     Adsorbate    4 molecules of argon
+------------------------------------------------------------------------
+Adsorbate-atom-position: 0 0    26.858704891471    24.451747305728    11.148073893707
+Adsorbate-atom-position: 1 0    35.145264076780    14.364158992083    15.011468216773
+Adsorbate-atom-position: 2 0    29.414164214375     0.818318416058    12.711798949998
+Adsorbate-atom-position: 3 0    22.884635151695    25.008482256627    11.820973991441
+Adsorbate-atom-velocity: 0 0    -1.999376952185     0.017517050795     3.080140187949
+Adsorbate-atom-velocity: 1 0     3.414868844496     0.057634447326    -1.148652074266
+Adsorbate-atom-velocity: 2 0    -0.060529541053     2.209219481103    -1.719192225884
+Adsorbate-atom-velocity: 3 0    -0.889114534992     1.914390079057     2.812667449155
+Adsorbate-atom-force:    0 0  -185.188216878839    96.186946829716  -115.782857182654
+Adsorbate-atom-force:    1 0   190.493453487605   210.722351457899   145.195119906841
+Adsorbate-atom-force:    2 0  1029.124893919761  -274.806743405655  1395.370557537355
+Adsorbate-atom-force:    3 0   156.200259340480   -85.158381115241  -118.153329163501
+Adsorbate-atom-charge:   0 0     0.000000000000
+Adsorbate-atom-charge:   1 0     0.000000000000
+Adsorbate-atom-charge:   2 0     0.000000000000
+Adsorbate-atom-charge:   3 0     0.000000000000
+Adsorbate-atom-scaling:  0 0     1.000000000000
+Adsorbate-atom-scaling:  1 0     1.000000000000
+Adsorbate-atom-scaling:  2 0     1.000000000000
+Adsorbate-atom-scaling:  3 0     1.000000000000
+Adsorbate-atom-fixed:    0 0       0 0 0
+Adsorbate-atom-fixed:    1 0       0 0 0
+Adsorbate-atom-fixed:    2 0       0 0 0
+Adsorbate-atom-fixed:    3 0       0 0 0
+
+

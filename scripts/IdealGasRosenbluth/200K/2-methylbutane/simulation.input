@@ -1,0 +1,24 @@
+SimulationType                MonteCarlo
+NumberOfCycles                1000000
+NumberOfInitializationCycles  0
+PrintEvery                    10000
+RestartFile                   no
+
+ContinueAfterCrash no
+WriteBinaryRestartFileEvery 5000
+
+ChargeMethod                  Ewald
+Forcefield                    ExampleMoleculeForceField
+
+Box                 0
+BoxAngles           50 50 50
+ExternalTemperature 200
+ExternalPressure    0.0
+
+Component 0 MoleculeName              2-methylbutane
+            StartingBead              0
+            MoleculeDefinition        ExampleDefinitions
+            IdealGasRosenbluthWeight  1.0
+            FugacityCoefficient       1.0
+            WidomProbability          1.0
+            CreateNumberOfMolecules   0
