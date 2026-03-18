@@ -1,7 +1,7 @@
 opti prop conp full nosymmetry phonon
 gmax  1e-06
 accuracy 6
-pressure  6.02214e+06
+pressure  6.02214e+07
 switch_min rfo gnorm 50.0
 
 cell

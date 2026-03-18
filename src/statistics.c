@@ -5479,7 +5479,14 @@ void ReadRestartStatistics(FILE *FilePtr)
 
 void InitAllIterationsForGCMC(FILE *FilePtr)
 {
-  fprintf(FilePtr,"Current cycle,Component,Number of molecules,Total pot energy,Host-Ade energy,Ade-Ade energy\n");
+  if (NumberOfComponents == 1)
+  {
+    fprintf(FilePtr,"Current cycle,Component,Number of molecules,Total pot energy,Host-Ade energy,Ade-Ade energy\n");
+  }
+  if (NumberOfComponents == 2)
+  {
+    fprintf(FilePtr,"Current cycle,Component 1,Number of molecules 1,Component 2,Number of molecules 2,Total pot energy,Host-Ade energy,Ade-Ade energy\n");
+  }
 }
 
 void WriteAllIterationsForGCMC(long long CurrentCycle,long long NumberOfCycles,FILE *FilePtr)
@@ -5543,6 +5550,21 @@ void WriteAllIterationsForGCMC(long long CurrentCycle,long long NumberOfCycles,F
             CurrentCycle,
             Components[0].Name,
             Components[0].NumberOfMolecules[CurrentSystem],
+            (double)(UTotal[CurrentSystem]*ENERGY_TO_KELVIN),
+            (double)(UHostAdsorbate[CurrentSystem]*ENERGY_TO_KELVIN),
+            (double)(UAdsorbateAdsorbate[CurrentSystem]*ENERGY_TO_KELVIN));
+  }
+  if (NumberOfComponents == 2)
+  {
+    loading=(REAL)(Components[0].NumberOfMolecules[CurrentSystem])/(REAL)number_of_unit_cells;
+    // Current cycle,Component,Number of molecules,Total pot energy,Host-Ade energy,Ade-Ade energy
+
+    fprintf(FilePtr,"%lld,%s,%d,%s,%d,% 22.10lf,% 22.10lf,% 22.10lf",
+            CurrentCycle,
+            Components[0].Name,
+            Components[0].NumberOfMolecules[CurrentSystem],
+            Components[1].Name,
+            Components[1].NumberOfMolecules[CurrentSystem],
             (double)(UTotal[CurrentSystem]*ENERGY_TO_KELVIN),
             (double)(UHostAdsorbate[CurrentSystem]*ENERGY_TO_KELVIN),
             (double)(UAdsorbateAdsorbate[CurrentSystem]*ENERGY_TO_KELVIN));

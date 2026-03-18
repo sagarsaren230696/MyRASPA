@@ -11,7 +11,7 @@ FrameworkName MFI_SI
 UnitCells 2 2 2
 HeliumVoidFraction 0.29
 ExternalTemperature 300.0
-ExternalPressure 100000
+ExternalPressure 1000000
 
 Movies yes
 WriteMoviesEvery 10
